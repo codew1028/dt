@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>🤖 AI 日报</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #060814;
+    color: #e8eaf0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+}
+
+a { color: #9ecca0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-wrap {
+    width: 100%;
+    max-width: 860px;
+    padding: 48px 40px 80px;
+}
+
+.hero {
+    padding-bottom: 36px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hero-vol { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #30d498; margin-bottom: 10px; }
+.hero-title { font-size: 38px; font-weight: 800; line-height: 1.15; color: #fff; margin-bottom: 10px; }
+.hero-date { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; }
+.hero-stats { display: flex; gap: 28px; }
+.stat-item { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; color: #fff; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section { margin-bottom: 40px; }
+.section-head {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-num { font-size: 28px; font-weight: 800; color: #30d498; line-height: 1; }
+.section-title { font-size: 18px; font-weight: 700; color: #fff; }
+.section-count {
+    margin-left: auto; font-size: 12px; font-weight: 600; color: #6ea0ff;
+    background: rgba(110,160,255,0.12); padding: 2px 10px; border-radius: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 10px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.card:hover { border-color: rgba(48,212,152,0.25); background: rgba(48,212,152,0.03); }
+
+.card-title {
+    font-size: 15px; font-weight: 700; color: #fff;
+    margin-bottom: 8px; line-height: 1.5;
+}
+.card-title a { color: inherit; }
+.card-title a:hover { color: #30d498; text-decoration: none; }
+
+.card-summary {
+    font-size: 14px; color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+}
+.card-summary p { margin-bottom: 6px; }
+.card-summary p:last-child { margin-bottom: 0; }
+
+.card-meta { margin-top: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.source-tag {
+    font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.06); padding: 2px 8px; border-radius: 4px;
+    white-space: nowrap;
+}
+.source-text { font-size: 11px; color: rgba(255,255,255,0.3); }
+
+pre { background: rgba(0,0,0,0.4); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 13px; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 0.88em; }
+p code { background: rgba(48,212,152,0.1); color: #7ed8a6; padding: 1px 6px; border-radius: 4px; }
+
+.footer {
+    text-align: center; font-size: 12px; color: rgba(255,255,255,0.2);
+    padding: 30px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-wrap { padding: 28px 20px 60px; }
+    .hero-title { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<div class="main-wrap">
+    <div class="hero">
+        <div class="hero-vol">VOL.20261203</div>
+        <h1 class="hero-title">🤖 AI 日报</h1>
+        <div class="hero-date">2026年12月03日 · 星期四 · 6 个板块 · 19 条内容</div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">19</span><span class="stat-label">条内容</span></div>
+            <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">个板块</span></div>
+        </div>
+    </div>
+
+    <div class="section"><div class="section-head"><span class="section-num">01</span><span class="section-title">⚡ 精选快讯</span><span class="section-count">7 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://openrouter.ai/blog/insights/rag-vs-cag/" target="_blank">OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">OpenRouter</span><span class="source-text">Announcements（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank">Gemini 任务代办功能免费扩展至 184 个国家和地区</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Josh Woodward (@joshwoodward, Google Labs VP)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/addyosmani/status/2128026328871952420" target="_blank">Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Addy Osmani (@addyosmani)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://mistral.ai/news/content-authenticity/" target="_blank">Mistral 发布生成内容标记与检测工具</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Mistral AI</span><span class="source-text">News（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/adocomplete/status/2128161673454489903" target="_blank">Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/" target="_blank">CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">CMU</span><span class="source-text">Machine Learning Blog</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/finkd/status/2127817557554143561" target="_blank">Meta 发布 Muse Charm 硬件产品</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Mark Zuckerberg (@finkd)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">02</span><span class="section-title">模型发布/更新</span><span class="section-count">1 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://allenai.org/blog/molmoweb2" target="_blank">Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力</a></div>
+  <div class="card-summary"><p>Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。</p></div>
+  <div class="card-meta"><span class="source-tag">Ai2 / Allen Institute for AI（RSS）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">03</span><span class="section-title">产品发布/更新</span><span class="section-count">4 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/GoogleAI/status/2128176366466093527" target="_blank">Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端</a></div>
+  <div class="card-summary"><p>Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Google AI (@GoogleAI)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank">OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力</a></div>
+  <div class="card-summary"><p>OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。</p></div>
+  <div class="card-meta"><span class="source-tag">OpenAI 官网动态</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://mistral.ai/news/glm-5-4/" target="_blank">GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入</a></div>
+  <div class="card-summary"><p>Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。</p></div>
+  <div class="card-meta"><span class="source-tag">Mistral AI</span><span class="source-text">News（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.lmsys.org/blog/2026-12-02-paged-experts" target="_blank">SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理</a></div>
+  <div class="card-summary"><p>SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。</p></div>
+  <div class="card-meta"><span class="source-tag">LMSYS Blog</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">04</span><span class="section-title">行业动态</span><span class="section-count">2 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/perplexity_ai/status/2128207233553186972" target="_blank">Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击</a></div>
+  <div class="card-summary"><p>Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Perplexity (@perplexity_ai)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/" target="_blank">Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文</a></div>
+  <div class="card-summary"><p>Latent Space 的 AINews 期刊汇总 12 月 1 日动态。</p></div>
+  <div class="card-meta"><span class="source-tag">Latent Space（RSS）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">05</span><span class="section-title">论文研究</span><span class="section-count">4 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor" target="_blank">英国 AISI 报告：AI 系统的推理正变得越发难以监控</a></div>
+  <div class="card-summary"><p>英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。</p></div>
+  <div class="card-meta"><span class="source-tag">英国 AI Security Institute</span><span class="source-text">Blog（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="http://bair.berkeley.edu/blog//2026/12/02/fcs2/" target="_blank">BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码</a></div>
+  <div class="card-summary"><p>BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。</p></div>
+  <div class="card-meta"><span class="source-tag">BAIR</span><span class="source-text">Berkeley AI Research Blog</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/research/wellbeing-ai-use" target="_blank">Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感</a></div>
+  <div class="card-summary"><p>Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。</p></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Research（发表成果 · 网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/rohanpaul_ai/status/2128186713512267863" target="_blank">Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为</a></div>
+  <div class="card-summary"><p>Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Rohan Paul (@rohanpaul_ai)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">06</span><span class="section-title">技巧与观点</span><span class="section-count">1 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/" target="_blank">OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%</a></div>
+  <div class="card-summary"><p>OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。</p></div>
+  <div class="card-meta"><span class="source-tag">OpenRouter</span><span class="source-text">Announcements（RSS）</span></div>
+</div></div>
+
+    <div class="footer">AI 日报 · 自动生成</div>
+</div>
+
+</body>
+</html>
