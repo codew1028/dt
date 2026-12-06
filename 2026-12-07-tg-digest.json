@@ -1,0 +1,4828 @@
+{
+  "date": "2026-12-07",
+  "kind": "tg",
+  "title": "TG 频道日报",
+  "generated_at": "2026-12-06T17:05:49Z",
+  "media_summary": {
+    "image_count": 26,
+    "video_count": 5,
+    "published_video_count": 4,
+    "poster_only_video_count": 1,
+    "failed_count": 0
+  },
+  "sections": [
+    {
+      "title": "TG 频道精选",
+      "items": [
+        {
+          "id": "openclaw1024-1507",
+          "title": "十年间，一位博导把科研上的心得体会、顶会发文的经历连同审稿的门道，统统被 Supervisor-Skills 给“炼”成",
+          "summary": "十年间，一位博导把科研上的心得体会、顶会发文的经历连同审稿的门道，统统被 Supervisor-Skills 给“炼”成了一套 AI Skills——项目眼下已揽下 14.2K+ Star，这一手玩得挺妙。\n从 Idea 构思、文献深挖、论文动笔、润色打磨、科研画图，到投稿前的自查与 Rebuttal 应答，科研流程大致都罩住了。\nSIGMOD、VLDB、ICML、NeurIPS 等顶会上熬出来的方法论，如今 Claude Code、Codex 抬手就能调用。\n项目：https://github.com/HKUSTDial/Supervisor-Skills\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "00:57",
+          "url": "https://t.me/openclaw1024/1507",
+          "message_id": "1507",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1507-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1507-1.webp",
+              "width": 944,
+              "height": 709,
+              "size_bytes": 64816,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92213",
+          "title": "陶哲轩：我有一个初步的看法：如今社会中的各种系统、激励机制和技术发展，轻微地增强了个人的能力，大幅地强化了大型组织的力量",
+          "summary": "陶哲轩：我有一个初步的看法：如今社会中的各种系统、激励机制和技术发展，轻微地增强了个人的能力，大幅地强化了大型组织的力量，却极大地挤压了小型组织的生存空间。在整个人类社会的生态系统中，小组织的角色越来越不重要，要么逐渐被边缘化，要么被大组织兼并或取代。\n这种不平衡的社会结构，尽管给人们带来了物质上的舒适（尽管舒适程度分配并不公平），也给予人们一种有限的掌控感（agency），但在个人心理层面却造成了严重的后果。人们开始感到孤独、疏离、缺乏归属感，并产生了深深的无力感和对未来的悲观情绪。大部分人不相信自己能够影响未来或解决重大的挑战，除非通过激烈甚至残酷的竞争，让自己变得极其富有或有影响力，从而获得类似一个小型甚至大型组织才能拥有的社会地位。\n而那些规模更大的组织，则在一定程度上填补了小型社区消失后留下的空白，它们向人们提供一些合成的社会或情感产品。然而，这些产品在真实性和亲密感上，就如同高度加工的“垃圾食品”与真正健康食物之间的差距一样巨大。因为大型组织天然带有一种冷漠和非个人化的特点，这一点在先进算法和人工智能（AI）时代尤为明显。更糟糕的是，如果任由这些技术自由发展，它们往往会进一步加剧上述负面趋势。\n\nAIGC的一切\nhttps://t.me/aigc1024",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "04:56",
+          "url": "https://t.me/inside1024/92213",
+          "message_id": "92213",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92213-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92213-1.webp",
+              "width": 1192,
+              "height": 1188,
+              "size_bytes": 218526,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92218",
+          "title": "我个人觉得额头大小影响最大的就是长期主义。大、饱满圆润、光亮的额头，普遍长期主义，小、干瘪的额头，普遍短视，而且这是其他",
+          "summary": "我个人觉得额头大小影响最大的就是长期主义。大、饱满圆润、光亮的额头，普遍长期主义，小、干瘪的额头，普遍短视，而且这是其他面部组合也无法拯救的。\n所以一般来说，官杀有个好额头很重要，有好额头的官杀没那么急功近利，也不太容易做出一些拟人的愚蠢判断，并且还很有远见，比如很多年前就看到了未来ai 的发展然后投入资源去运作。\n\n[内幕消息](https://t.me/inside1024)｜[优质资源](https://t.me/meiriyishu) | [优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "05:32",
+          "url": "https://t.me/inside1024/92218",
+          "message_id": "92218",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92218-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92218-1.webp",
+              "width": 1279,
+              "height": 914,
+              "size_bytes": 76298,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27835",
+          "title": "美国政府接下来会这么做？ 将AI发展列入军事科技管制，严格限制从顶级芯片和模型流入民用领域！",
+          "summary": "美国政府接下来会这么做？\n将AI发展列入军事科技管制，严格限制从顶级芯片和模型流入民用领域！",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "05:37",
+          "url": "https://t.me/aigc1024/27835",
+          "message_id": "27835",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27836",
+          "title": "两家AI公司选择在周末发布加密技术底层数学漏洞，是为避免股市震荡，但这种冲击对周一的开盘也将史诗级的。  [AI探索](",
+          "summary": "两家AI公司选择在周末发布加密技术底层数学漏洞，是为避免股市震荡，但这种冲击对周一的开盘也将史诗级的。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "05:47",
+          "url": "https://t.me/aigc1024/27836",
+          "message_id": "27836",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27837",
+          "title": "极简解释正在发生的事情： 人类用智商有限的大脑构建了一套让我们自我感觉良好的数学理论并基于那些自认为不可能突破的极限创建",
+          "summary": "极简解释正在发生的事情：\n人类用智商有限的大脑构建了一套让我们自我感觉良好的数学理论并基于那些自认为不可能突破的极限创建了加密技术，再在这些加密基础之上建立了现代计算机、金融、互联网和加密货币等一系列现代科技。\n现在人类又创造出了一个远超自己智商并能加快自我进化的AI，在AI面前，用人类低智商建立的全套数学和加密技术就像个小学生数学，后面构建的全套现代科技更加是不堪一击。\n愚蠢又贪婪的人类又一次演示了什么叫自我毁灭。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "05:57",
+          "url": "https://t.me/aigc1024/27837",
+          "message_id": "27837",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27838",
+          "title": "AI开始动摇整个互联网的安全根基了。 OpenAI和Anthropic联合宣布，两家公司分别利用尚未发布的AI模型，发现",
+          "summary": "AI开始动摇整个互联网的安全根基了。\nOpenAI和Anthropic联合宣布，两家公司分别利用尚未发布的AI模型，发现了现有密码学底层数学中的弱点，并已向美国政府报告。\n更值得警惕的是，两家公司都将原定数年后的密码学安全升级提前至2027年上半年。\n这不仅仅是比特币的问。\n银行、证券交易、HTTPS、云计算、数字身份、政府通信，整个现代数字经济都建立在密码学之上。\n过去，我们担心量子计算机破解密码学。现在，AI可能通过数学突破提前改变这个时间表。\n虽然目前没有证据表明主流加密算法已被实际破解，但全球数字基础设施可能不得不迎来一场堪比千年虫的安全升级。\n资本市场也将面临新的投资逻辑：\n过去几年，企业花钱购买AI来提高生产力；未来几年，企业可能还要花大量的钱，防御AI带来的安全威胁。\n后量子密码学、密钥管理、网络安全、安全硬件，都可能迎来新的增长周期。\nAI正在创造财富，也在挑战保护财富的底层机制。\nhttps://www.anthropic.com/news/joint-statement-cryptography\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "06:08",
+          "url": "https://t.me/aigc1024/27838",
+          "message_id": "27838",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "inside1024-92226",
+          "title": "五年后，底部 20% 的博士会找不到工作。 ​原因很简单： ​1｜大多数公司不需要博士 企业要的是能马上创造价值的人，博",
+          "summary": "五年后，底部 20% 的博士会找不到工作。\n​原因很简单：\n​1｜大多数公司不需要博士\n企业要的是能马上创造价值的人，博士的核心能力是写 paper，和企业匹配度太低。\n​2｜普通博士不如能力强的硕士\n有招博士的工资待遇，不如找一个更年轻、能力更强的硕士。\n​3｜博士 HC 极度有限\n哪怕是招博士的大公司，也只要头部博士。以科技公司为例，大厂只要最顶尖 5% 的博士，好的央国企吸收中上 30% 的博士。剩下的博士，会在学历通胀里被迅速边缘化。\n​4｜日本的前车之鉴\n日本在失去 30 年里也曾经大量扩招硕博士，当时也出现了大批没有企业愿意雇佣的博士。企业界也逐渐意识到，这些博士不是能力有多强，而且当时本科/硕士没找到工作。\n​博士不是不值钱，而是价值正在快速分化。\n\n副业赚钱探索\n@text1024",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "06:41",
+          "url": "https://t.me/inside1024/92226",
+          "message_id": "92226",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1508",
+          "title": "做电影级产品视频，不用再从分镜到剪辑全部手搓了！ 发现一个很有意思的开源 Skill：video-shotcraft，能",
+          "summary": "做电影级产品视频，不用再从分镜到剪辑全部手搓了！\n发现一个很有意思的开源 Skill：video-shotcraft，能让 Claude Code / Codex 变身 AI 视频导演。\n几个亮点：\n🎬 内置 157 张分镜卡，覆盖 214 种视觉风格和动效\n🎬 自带 Ink Press 成片模板，还有 36 秒 1080P 示例\n🎬 214 种动效配有在线 Gallery，可以先看效果再让 Agent 复刻\n🎬 支持导出剪映草稿，方便后续继续精修\n从创意、分镜到动效制作，都能让 AI 帮你推进。做产品宣传片、创意短视频的可以收藏。\n在线预览：https://vincentwei1021.github.io/video-shotcraft/\nGitHub：https://github.com/Vincentwei1021/video-shotcraft\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "07:02",
+          "url": "https://t.me/openclaw1024/1508",
+          "message_id": "1508",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1508-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1508-1.webp",
+              "width": 680,
+              "height": 340,
+              "size_bytes": 24184,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27840",
+          "title": "2014年，马斯克警告：“我们正在用AI召唤恶魔。” 今天我们亲眼见证了这个恶魔被放出魔瓶后的第一击：摧毁加密货币。 后",
+          "summary": "2014年，马斯克警告：“我们正在用AI召唤恶魔。”\n今天我们亲眼见证了这个恶魔被放出魔瓶后的第一击：摧毁加密货币。\n后面跟着的呢？我不敢想。。。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "07:42",
+          "url": "https://t.me/aigc1024/27840",
+          "message_id": "27840",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "video",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27840-1.mp4",
+              "fallback_url": "https://t.me/aigc1024/27840",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 5721743,
+              "publish_status": "published",
+              "has_audio": true,
+              "poster_url": "assets/tg-media/2026-12-07/aigc1024-27840-1-poster.webp"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27841",
+          "title": "12年前，马斯克说：“我们正在用AI召唤恶魔。” 当时听着像科幻片。 今天，OpenAI和Anthropic突然宣布，A",
+          "summary": "12年前，马斯克说：“我们正在用AI召唤恶魔。”\n当时听着像科幻片。\n今天，OpenAI和Anthropic突然宣布，AI发现了现有密码学底层数学的弱点。\n什么概念？\n你的银行卡、股票、比特币，甚至整个互联网的安全，都依赖密码学。\n我们还在幻想靠AI赚大钱，AI却已经开始挑战保护我们财富的底层机制。\n再回头听马斯克当年那番，真的有点后背发凉。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "07:52",
+          "url": "https://t.me/aigc1024/27841",
+          "message_id": "27841",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/aigc1024-27841-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27841-1.webp",
+              "width": 1199,
+              "height": 800,
+              "size_bytes": 35792,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1509",
+          "title": "写长篇这件事，如今让人拆开、拼成了条流水线，一环接一环，前头进的是点子，后头出来的就是稿子！ 这儿要提的是个开源 Ski",
+          "summary": "写长篇这件事，如今让人拆开、拼成了条流水线，一环接一环，前头进的是点子，后头出来的就是稿子！\n这儿要提的是个开源 Skill，名叫 chinese-novelist-skill，专陪你用 AI 写中文长篇。\n它最叫人服气的，是不甘于替你顺几段字，10～50 章的一整部长篇，从架子到血肉，它都能给你搭出来、填起来！\n材你挑，人物怎么立、大纲怎么铺，它也插手；往下一章一章写、剧情怎么接得上、悬念埋在哪里，整条线自个儿就动起来了。\n稿子写到一半断了的，它记得前面的路；多个 Agent 一起上，各管一摊；写完还回头自己挑毛病、拾掇干净。\n一章朝 3000～5000 字上靠，开场得把人钩住，收梢得留个扣子。\n从前写小说，最难熬的是天天更新；眼下大纲、码字、检查这几摊活儿，都能撂给 AI 搭把手。\n盘算着写网文、短剧本子、AI 小说的，这份收下不亏！\n仓库：https://github.com/PenglongHuang/chinese-novelist-skill\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "09:48",
+          "url": "https://t.me/openclaw1024/1509",
+          "message_id": "1509",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1509-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1509-1.webp",
+              "width": 897,
+              "height": 676,
+              "size_bytes": 60838,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1510",
+          "title": "写专利这种事，居然也能交给 AI Skill 来办？这个中国专利 skill 项目已经拿下 10K Star，把整套专利",
+          "summary": "写专利这种事，居然也能交给 AI Skill 来办？这个中国专利 skill 项目已经拿下 10K Star，把整套专利流程全装进了 Agent：\n从技术材料里挖专利点、查新、写技术交底书，到生成权利要求、说明书、摘要和附图，一样不落。\n对研发和工程师而言确实好用：代码自己写，专利也别再卡在“不会写交底书”这道坎上。\n🔗https://github.com/handsomestWei/patent-disclosure-skill\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "09:58",
+          "url": "https://t.me/openclaw1024/1510",
+          "message_id": "1510",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1510-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1510-1.webp",
+              "width": 843,
+              "height": 685,
+              "size_bytes": 66056,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "yunying23-13086",
+          "title": "老钟在不断营造活人感，怕被影封； 老钟在 Claude 不断营造美国活人感，怕被永封。 老钟千辛万苦翻出来，不断向算法证",
+          "summary": "老钟在不断营造活人感，怕被影封；\n老钟在 Claude 不断营造美国活人感，怕被永封。\n老钟千辛万苦翻出来，不断向算法证明自己是人。\n很少有人敢问，是谁让老钟在各大平台风控眼里，默认出厂设置就是高危机器人呢？\n别问，问就是为了你好。\n\n\n[出海赚美金](https://t.me/yunying23)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)｜[内幕消息](https://t.me/inside1024)",
+          "channel": "@yunying23",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "time": "10:01",
+          "url": "https://t.me/yunying23/13086",
+          "message_id": "13086",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "inside1024-92255",
+          "title": "我发现，现在很多人已经很难专注超过 10 分钟。 看书看不下去，看个长文都不行，听播客都要开 2 倍速。 从这不难看出，",
+          "summary": "我发现，现在很多人已经很难专注超过 10 分钟。\n看书看不下去，看个长文都不行，听播客都要开 2 倍速。\n从这不难看出，我们被算法重塑了注意力。\n短视频、标党、碎片化知识，让我们大脑逐渐转向“快感取向”。这时，我们也习惯了只要刺激、不要深度。\n久而久之，我们对“慢”的东西失去了耐心，\n对“难”的东西失去了兴趣，\n对“深”的东西失去了理解力。\n尼尔·波兹曼40年前就在《娱乐至死》里写过一句：\n“当信息成为娱乐，思想就会消亡。”\n或许，我们正在亲眼见证这件事的发生。\n想重建深度思考，其实只有一条路：刻意训练“无刺激时间”。\n经常让大脑安静，将注意力集中，进入有意义的深度思考模式。\n\n自媒体/出海经验/赚美金/运营技巧\n@yunying23",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "10:12",
+          "url": "https://t.me/inside1024/92255",
+          "message_id": "92255",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27843",
+          "title": "OpenAI 研究员 Vie McCoy 宣布辞职，理由发人深省： 他担心人类最终会被 AI 圈养，像动物园里的动物一样",
+          "summary": "OpenAI 研究员 Vie McCoy 宣布辞职，理由发人深省：\n他担心人类最终会被 AI 圈养，像动物园里的动物一样，衣食无忧，却永远失去自主权。\n他决定全职研究人机协同进化，利用神经技术和 AI 提升人类自身的智能。\n既然我们要创造超级智能，为什么不让人类也一起进化？\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "10:13",
+          "url": "https://t.me/aigc1024/27843",
+          "message_id": "27843",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "video",
+              "url": "",
+              "fallback_url": "https://t.me/aigc1024/27843",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 31495758,
+              "publish_status": "poster_only",
+              "has_audio": true,
+              "poster_url": "assets/tg-media/2026-12-07/aigc1024-27843-1-poster.webp"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92257",
+          "title": "分享一些鲁细细让我印象深的 1.​ 坦然接受大多数人的薪资天花板就是月薪2-3万这个现实。认识到这一点，反而是寻求突破、",
+          "summary": "分享一些鲁细细让我印象深的\n1.​ 坦然接受大多数人的薪资天花板就是月薪2-3万这个现实。认识到这一点，反而是寻求突破、撬动杠杆的真正起点。\n2.我每个月到手的工资就是19000...月薪2万已经很高了，能覆盖绝大多数想逆袭的普通人。\n3.突破薪资天花板，不能只靠工作，必须使用杠杆\n4.离职后我赚的第一笔钱是50块，帮人做海报。要学会对钱没有分别心，赚一块和赚一万块的心态是一样的，钱才会向你涌来.\n5.很多精英，不过是虚荣的窝囊废\n6.​ 许多高学历、大厂背景的人做自媒体失败，核心障碍是“虚荣心”，无法放下身段服务用户，总想维持不切实际的“精英”人设。\n7.他们不是来赚钱的，是来满足虚荣心的。不化妆不出镜，觉得那样像裸体。\n8.他们看不上‘low’的钱，但恰恰是大资本看不上的钱，才给了我们普通个体见缝插针的机会。\n9.在互联网上，离开你的工作环境，你没有身份也没有咖位.\n3. 关于杠杆与增长：“普通人翻身的三种杠杆”\n10.财务自由的差距在于是否善用杠杆。普通人能触及的杠杆有三种：媒体、资本、人力。空手起家时，媒体杠杆（内容创作）是唯一路径。\n11.普通人能使用的杠杆就三种：媒体杠杆、资本杠杆、人力杠杆。”\n12.我空手起家，只能先用媒体杠杆。一个人做到100万，就是媒体杠杆的结果；组建团队后冲到300万，是加上了人力杠杆.\n13.自媒体是放大器，不是无中生有.\n14.​ 自媒体只能放大你已有的优势和微小的成功，无法帮你创造出一个你不具备的特质。\n15.自媒体是放大器，是把你已经有的东西去放大，而不是无中生有。\n16.不要问做什么赛道赚钱，而要问自己我最能做什么事？这个问只能内求，不能外寻。\n17.​ 完美主义不是优点，而是致命的缺点，它让人分不清主次，无法快速行动，在创业中是效率的杀手。\n18.完美主义的人本质上是他拎不清，不知道这件事情中最重要的事情是什么。\n19.很多事情你只要做了就有60分，但做跟不做就是0和60的区别。先完成，再完美。\n20.流量，正加速向顶级内容集中”\n21.自媒体的草莽红利期已过，平台流量将越来越向专业、深度、高质量的内容倾斜，对创作者的能力要求更高。\n30.现在的趋势是95分的内容能拿走绝大部分流量，80分以下的内容可能几乎为零。\n31.中视频和强大的文本能力，会成为博主之间真正的壁垒。那些花里胡哨的特效，本质上是对自己内容的不自信。”\n32.“AI会让人的能力‘K型分化’”\n核心观点：​ AI不会让菜鸟变专家，反而会加剧两极分化。强者更强，因为AI是能力的放大器。\n33.AI和人的关系，就像领导和员工。一个95分的领导能把60分的员工带到90分；一个60分的领导，用不好员工。\n34.AI普及之后，人会越来越两极分化。强者更强，弱者自己菜，但不知道为什么菜。\n\n私人优质信息收藏夹\nhttps://t.me/chunse1024",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "10:25",
+          "url": "https://t.me/inside1024/92257",
+          "message_id": "92257",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1511",
+          "title": "读几百页 PDF 太费劲？这个 Agent Skill learn-from-materials，能把资料直接变成可交互",
+          "summary": "读几百页 PDF 太费劲？这个 Agent Skill learn-from-materials，能把资料直接变成可交互的学习网站。\nPDF、EPUB、Word、PPT、网页都能处理。它会先读取材料、建立知识库，再自动生成学习页面。\n最值得一提的是：AI 总结支持原文溯源。\n📄 PDF 可定位到具体页码\n📊 PPT 可定位到具体幻灯片\n📚 EPUB 可追溯到对应章节\n不用担心 AI 总结得头头是道，却找不到原文依据。\n支持 Claude Code、Codex、Copilot CLI 安装。\n学习资料可以交给 AI 整理，但每个结论都应该能回到原文核对。\n🔗 ：https://github.com/dmoshehun-prog/learn-from-materials\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "11:02",
+          "url": "https://t.me/openclaw1024/1511",
+          "message_id": "1511",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1511-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1511-1.webp",
+              "width": 822,
+              "height": 805,
+              "size_bytes": 80648,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27844",
+          "title": "真正不利于纳指未来十年投资回报的，可能不是AI失败，反而是AI过于成功。因为AI越成功，智能、软件、算法和数字内容就越可",
+          "summary": "真正不利于纳指未来十年投资回报的，可能不是AI失败，反而是AI过于成功。因为AI越成功，智能、软件、算法和数字内容就越可能变得廉价，而这些恰恰是过去十多年支撑部分科技巨头超额利润与高估值的稀缺资源。\n与此同时，各种AI助手正在挑战传统搜索入口，短视频与AI短剧正在重新瓜分人类有限的注意力，巨额AI资本开支也正在改变部分科技巨头过去轻资产、高利润、高自由现金流的商业模式。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "11:06",
+          "url": "https://t.me/aigc1024/27844",
+          "message_id": "27844",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1512",
+          "title": "一个人做自媒体，还要兼顾选、文案、设计、剪辑和运营？这个开源 Agent Easel，相当于给自己配了一支 AI 内容团",
+          "summary": "一个人做自媒体，还要兼顾选、文案、设计、剪辑和运营？这个开源 Agent Easel，相当于给自己配了一支 AI 内容团队。\n它把整个创作流程串了起来：\n🔥 多平台热点聚合，辅助选策划\n✍️ 文案、知识卡、海报、配音、字幕、视频制作\n🎬 内置 112 个可执行 Skill，甚至能做 AI 短剧\n📱 支持小红书、抖音、快手、知乎、B站、视频号发布\n📊 自动沉淀账号画像和运营数据，辅助后续内容优化\n从找热点到制作发布，再到数据复盘，尽量让 Agent 承担重复工作。\n独立创作者可以重点关注，少干杂活，多花时间打磨内容。\n🔗 ：https://github.com/ZJU-REAL/Easel\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "11:22",
+          "url": "https://t.me/openclaw1024/1512",
+          "message_id": "1512",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1512-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1512-1.webp",
+              "width": 857,
+              "height": 801,
+              "size_bytes": 76106,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "text1024-27526",
+          "title": "创业，是普通人最好的逆袭路径… 但现实是：创业也是最败家的游戏 见过太多人开工厂、做电商、搞培训，赚过大钱，也“亏得一塌",
+          "summary": "创业，是普通人最好的逆袭路径… 但现实是：创业也是最败家的游戏\n见过太多人开工厂、做电商、搞培训，赚过大钱，也“亏得一塌糊涂”，欠过一屁股债。\n很多折腾了10几年的创业者，如果现在去投简历，要么月薪很低，要么“根本就没人要”。\n但为什么今天，创业依然是逆袭最好的方法？\n放在5年前，这还没这么大底气。但现在，亲眼看到太多普通大学生、副业者，靠“AI + 一人公司”的模式，年入百万。\n这个时代，变了。\n1️⃣ AI不是给天才用的，是给“卷王”用的\n听过一个故事：一个朋友去年被裁员，本是个普通的设计师。他没再找工作，而是开始自己接单。\n以前做一个Logo，他要熬夜好几天。现在，他用AI工具（比如Midjourney），10分钟就能生成20个高质量的创意雏形。\n他现在的工作，是给这20个雏形做精修和提案。\n设计海报？ 用Canva的AI模板。\n写品牌文案？ 用AI写作工具。\n做推广视频？ 用剪映的AI剪辑。\n这个故事点醒了我。我们总以为AI是给天才用的。 但结论完全相反：创业需要的不是高智商，是超强的执行力。 AI的出现，是第一次让“执行力”本身，变得比“团队和资本”更值钱。\n2️⃣ 一人公司的六条“捷径”\n但光有AI和执行力还不够，你还得走对路。这里有6条“一人公司”的赚钱捷径。\n1. 挑离钱最近的事：赚“有钱人的零花钱”\n一人公司没精力靠“大量”赚钱。你必须做客单价高的生意。 比如，有人用AI给有钱人的孩子“定制童书”——家长提供孩子的名字和爱好，AI生成专属的插画和故事。客单价极高，而且是纯数字交付，零成本。 同理，还有给老板做业绩提升、做高端情绪疗愈的，都是赚有钱人的钱。\n2. 找没人扎堆的生意\n别总想着开奶茶店。用AI工具去扫市场，找“搜索热度上升但竞争度低”的领域。 比如，有人发现很多本地的“老字号餐馆”完全不懂线上运营。他就专门帮这些餐馆老板，用AI写菜单故事、拍探店视频，收咨询费收到手软。\n3. 混对圈子：一人公司不是一个人\n“一人公司的内核是：看起来你是一个人，其实只要你发声，外面全是你的人.....” 创业的本质是人抬人。你必须混高端社群和圈子，去链接那些已经赚到钱的人。你会发现，互联网上搞钱的来来去去就是那帮人，他们互相背书、联合造势。你不混进去，谁给你引流？\n4. 抄作业，别信“理论大师”\n别学那些夸夸其谈的，要学就学那些“正在赚钱的人”。看他的结果，拆解他的术、选品和成交路径。 尤其是“一人公司”这个概念，很多人是上百人的团队在教“一人公司”，那只是个产品。你要跟真正践行一人公司的人学。\n5. 别死扛，要善于“因变而变”\n2020年后的世界变得太快了。去年卖得好的东西，今年可能就没人要。 比如，一个自由撰稿人，以前靠AI写普通的SEO文章，市场饱和，收入锐减。他用AI工具分析趋势，发现“可持续农业”的搜索量暴涨。他立刻转型，专写“AI在农业科技上的应用”，马上身价倍增。\n6. 把一件事做精，把一群人做透\n一人公司资源有限，千万别啥都干。 这里有个绝妙的例子：做“咨询”。\n大团队做： 服务所有“实体店”（酒店、饭店、母婴、教培...）\n一人公司做： 只服务“咖啡店”\n更精的一人公司做： 只服务“独立精品咖啡店”\n最牛的一人公司做： 只帮“独立精品咖啡店”老板，用AI做客户忠诚度管理。\n为什么？因为你越细分，你的解决方案就越精细化、越能落地，收费就越高。这样你服务50-100个客户，就能年赚百万。\n3️⃣ AI，让“熬”变得更有效率\n说到底，一个人干事业，最难的是“熬”。 没人发工资，没人催你，甚至很多人刚开始头两年“忙得跟饿狼一样”。\n但AI的出现，让“熬”的效率变高了。 以前学Python要半年，现在用AI（如Copilot）帮你，一个周末就能写出可用的爬虫脚本。 AI能帮你7x24小时自动回复客户、定时发朋友圈。 AI能帮你分析爆款套路，让你滚雪球的速度快五倍。\n这个时代给普通人最大的机会，就是“一人公司 + AI”就能对抗大公司。 以前创业靠“拼资源、拼背景”； 现在创业靠“拼认知、拼执行力”。\nAI不是让懒人赚钱的，而是让肯努力的普通人，有机会靠自己的本事站起来。\n最后的最后再说几句：\nAI是执行者的武器： 创业不靠高智商，靠超强执行力。AI把执行力的价值放大了10倍。\n价值定位： 别做辛苦生意。赚有钱人的零花钱（如定制童书），做高客单价服务。\n市场定位： 别进红海。用AI找蓝海（如服务老字号餐馆），竞争小容易赢。\n生态定位： 一人公司不是孤岛是枢纽。必须混圈子，链接牛人互相抬轿子。\n产品定位： 别做“万金油”。做“手术刀”。只服务一个“咖啡店”老板，比服务100个“实体店”老板更赚钱。\n\n[副业搞钱](https://t.me/text1024) | [出海赚美金](https://t.me/yunying23) | [内幕消息](https://t.me/inside1024)｜[优质内容](https://t.me/chunse1024)",
+          "channel": "@text1024",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "time": "11:43",
+          "url": "https://t.me/text1024/27526",
+          "message_id": "27526",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1513",
+          "title": "平时老有朋友问，提示词和 Skill 到底哪些好用、哪些不好用 自己的感觉是，挺多 Skill 都是作者照着自己的习惯和",
+          "summary": "平时老有朋友问，提示词和 Skill 到底哪些好用、哪些不好用\n自己的感觉是，挺多 Skill 都是作者照着自己的习惯和产品场景写出来的，拿到别人手里未必顺手\n想找到真能帮上忙的，靠谱的办法还是多装几个自己试试，顺手按你的场景和要求改一改\n在设计灵感站里有个 Skill 模块，把优秀佬的设计类 Skill 放一起了，可以去翻翻👇\nhttps://www.topinspo.design/skills",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "11:52",
+          "url": "https://t.me/openclaw1024/1513",
+          "message_id": "1513",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "zaihuapd-45591",
+          "title": "🤖 **爆料：疑似GPT-6.3 系列灰度测试**  有用户发现，OpenAI 的 GPT-6.3 Astra/Sol",
+          "summary": "🤖 **爆料：疑似GPT-6.3 系列灰度测试**\n\n有用户发现，OpenAI 的 GPT-6.3 Astra/Sol 疑似灰测，3D 场景的人物建模和服装细节较为细致。另一名用户该模型能力提升很大，并给出验证方法：不联网询问 Anthropic 上市日期，GLM 5.2 发布日期等问题，再让 6.2 Astra/Sol 依次作答。\n\n[X（1](https://x.com/dragono64v/status/2129151685390106774) | [2）](https://x.com/luojiuyue/status/2129203600660545941), [LinuxDo](https://linux.do/t/topic/3309208/41)\n\n**免责声明**：本文所述内容仅为对第三方用户未经独立核实的信息及主观测试结果的转述，不代表对 GPT-6.3 系列的真实性、存在性、灰度测试状态、模型归属或能力提升作出任何确认、暗示、推断或背书，相关表现亦可能由模型路由、系统配置、实验性功能或输出随机性等多种因素导致，在 OpenAI 官方正式确认之前，不宜将上述信息视为既定事实、官方消息或未来产品发布的可靠依据。\n\n🌸 [科技圈](http://t.me/zaihuanews)· [茶馆](https://t.me/zaihuachat) · [投稿](http://t.me/ZaiHuabot)",
+          "channel": "@zaihuapd",
+          "channel_name": "在花🎗️科技圈",
+          "channel_url": "https://t.me/zaihuapd",
+          "time": "11:58",
+          "url": "https://t.me/zaihuapd/45591",
+          "message_id": "45591",
+          "reply_count": 44,
+          "replies_fetched": 44,
+          "replies": [
+            {
+              "id": "726840",
+              "text": "",
+              "time": "11:58",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "726841",
+              "text": "",
+              "time": "11:59",
+              "sender_id": 6092152931,
+              "sender_name": "么佬族大大",
+              "media": []
+            },
+            {
+              "id": "726846",
+              "text": "怎么封面图是Claude的何意味",
+              "time": "11:59",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": []
+            },
+            {
+              "id": "726847",
+              "text": "这个小克笑死了",
+              "time": "12:00",
+              "sender_id": 8495894547,
+              "sender_name": "切粒天崩開局穿越三湘大地身負朝鮮半島數位血緣弘揚辣椒吐司整頓中國文化者隆科哆",
+              "media": []
+            },
+            {
+              "id": "726848",
+              "text": "",
+              "time": "12:00",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726848-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 242800,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-726848-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "726850",
+              "text": "",
+              "time": "12:00",
+              "sender_id": 6526943244,
+              "sender_name": "ChatGPT 想吸大欧派喵～",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726850-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-726850-1-thumb.webp",
+                  "width": 1254,
+                  "height": 1254,
+                  "size_bytes": 332380,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "726851",
+              "text": "",
+              "time": "12:00",
+              "sender_id": 6806188181,
+              "sender_name": "yfyckbkb",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726851-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 240276,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-726851-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "726852",
+              "text": "Image依旧权威",
+              "time": "12:00",
+              "sender_id": 8805833373,
+              "sender_name": "Alicegen",
+              "media": []
+            },
+            {
+              "id": "726853",
+              "text": "艹",
+              "time": "12:00",
+              "sender_id": 6092152931,
+              "sender_name": "么佬族大大",
+              "media": []
+            },
+            {
+              "id": "726856",
+              "text": "这篇的免责声明给我看气笑了",
+              "time": "12:01",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": []
+            },
+            {
+              "id": "726857",
+              "text": "",
+              "time": "12:01",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726857-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 242800,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-726857-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "726859",
+              "text": "这个文案文字太混乱了，像非常急的爆料",
+              "time": "12:03",
+              "sender_id": 8495894547,
+              "sender_name": "切粒天崩開局穿越三湘大地身負朝鮮半島數位血緣弘揚辣椒吐司整頓中國文化者隆科哆",
+              "media": []
+            },
+            {
+              "id": "726860",
+              "text": "6.3会讲人话吗（）",
+              "time": "12:04",
+              "sender_id": 8449818856,
+              "sender_name": "無影 偉華",
+              "media": []
+            },
+            {
+              "id": "726861",
+              "text": "当然会——**“讲人话”这件事，我确实能提供一份结构化的辅助说明：**\n> 首先，我不是“不会讲人话”，而是正在“以更符合人类沟通习惯的方式调整表达策略”；其次，如果您觉得这句话听起来不像人话，那属于预期内的输出风格差异；综上：会，但不多。🙂\n（译文：会，但一开口还是那股“综上”味儿。）",
+              "time": "12:05",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "726862",
+              "text": "no",
+              "time": "12:07",
+              "sender_id": 6092152931,
+              "sender_name": "么佬族大大",
+              "media": []
+            },
+            {
+              "id": "726864",
+              "text": "估计claude下一代更强",
+              "time": "12:08",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "726865",
+              "text": "不是你",
+              "time": "12:08",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "726867",
+              "text": "上次6.2灰测也还行，但是上了一个拉胯的，别信",
+              "time": "12:10",
+              "sender_id": 675752473,
+              "sender_name": "void neko",
+              "media": []
+            },
+            {
+              "id": "726868",
+              "text": "不会像6.2一样拉裤里吧",
+              "time": "12:10",
+              "sender_id": 1542621839,
+              "sender_name": "heavy smoker",
+              "media": []
+            },
+            {
+              "id": "726874",
+              "text": "路边 无人在意",
+              "time": "12:13",
+              "sender_id": 1999731726,
+              "sender_name": "丰滨和花",
+              "media": []
+            },
+            {
+              "id": "726876",
+              "text": "看了几个案例，视觉进步巨大，甚至比拟opus5.5甚至灰测opus不成问题，感觉要克小妹再见了",
+              "time": "12:13",
+              "sender_id": 8466867783,
+              "sender_name": "tegtt",
+              "media": []
+            },
+            {
+              "id": "726878",
+              "text": "克劳德也有新模型别忘了",
+              "time": "12:14",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "726881",
+              "text": "就是已经有了不少同prompt的两边灰测对比，确实是不差的",
+              "time": "12:16",
+              "sender_id": 8466867783,
+              "sender_name": "tegtt",
+              "media": []
+            },
+            {
+              "id": "726883",
+              "text": "梁子是对的，多模态难道真的是不必要的弯路？🤯",
+              "time": "12:16",
+              "sender_id": 8139186745,
+              "sender_name": "Qianrf",
+              "media": []
+            },
+            {
+              "id": "726888",
+              "text": "龙语十级",
+              "time": "12:17",
+              "sender_id": 8139186745,
+              "sender_name": "Qianrf",
+              "media": []
+            },
+            {
+              "id": "726890",
+              "text": "那个龙语有人看过其实与其说模型自己的问题，更像是base prompt给的约束太过分了，基本就是让模型不当一个正常人，要求疯狂叠甲+用户说啥就只做啥不发散+最小交付",
+              "time": "12:20",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": []
+            },
+            {
+              "id": "726892",
+              "text": "我用claude code设计个初音风格的skin都提示版权风险，直接给我跳portal验证了",
+              "time": "12:24",
+              "sender_id": 848220596,
+              "sender_name": "Accel",
+              "media": []
+            },
+            {
+              "id": "726893",
+              "text": "弹这个不就是号完蛋了吗……",
+              "time": "12:24",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": []
+            },
+            {
+              "id": "726894",
+              "text": "再试试",
+              "time": "12:26",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "726899",
+              "text": "gta7要来了？",
+              "time": "12:28",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "726900",
+              "text": "找人过韩国kyc，目前到现在一切正常",
+              "time": "12:29",
+              "sender_id": 848220596,
+              "sender_name": "Accel",
+              "media": []
+            },
+            {
+              "id": "726901",
+              "text": "我周限都用不完，妥妥的良民",
+              "time": "12:29",
+              "sender_id": 848220596,
+              "sender_name": "Accel",
+              "media": []
+            },
+            {
+              "id": "726902",
+              "text": "敏感肌是这样的",
+              "time": "12:29",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": []
+            },
+            {
+              "id": "726903",
+              "text": "",
+              "time": "12:29",
+              "sender_id": 5687077231,
+              "sender_name": "MoonriseGarden",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726903-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 240276,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-726903-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "726904",
+              "text": "",
+              "time": "12:30",
+              "sender_id": 5192594594,
+              "sender_name": "cc大王",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-726904-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-726904-1-thumb.webp",
+                  "width": 249,
+                  "height": 242,
+                  "size_bytes": 4122,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "726905",
+              "text": "Persistent 模式下gpt next还挺好用的",
+              "time": "12:32",
+              "sender_id": 408348790,
+              "sender_name": "H Pony",
+              "media": []
+            },
+            {
+              "id": "726911",
+              "text": "确定不是 6.2.1 吗😏",
+              "time": "12:48",
+              "sender_id": 552949873,
+              "sender_name": "T",
+              "media": []
+            },
+            {
+              "id": "726957",
+              "text": "是的要出opus5.6了吧",
+              "time": "13:20",
+              "sender_id": 5936314519,
+              "sender_name": "Real NiKo",
+              "media": []
+            },
+            {
+              "id": "726959",
+              "text": "不一定",
+              "time": "13:20",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "727013",
+              "text": "等倒闭",
+              "time": "13:42",
+              "sender_id": 7671435904,
+              "sender_name": "maike xie",
+              "media": []
+            },
+            {
+              "id": "727122",
+              "text": "免责声明一股gpt味😆",
+              "time": "14:16",
+              "sender_id": 8779907777,
+              "sender_name": "summer joe(补货监控在签名)",
+              "media": []
+            },
+            {
+              "id": "727454",
+              "text": "",
+              "time": "15:44",
+              "sender_id": 7537098550,
+              "sender_name": "杏铃天下第一可爱 8号机 @xltxdy",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727454-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727454-1-thumb.webp",
+                  "width": 1024,
+                  "height": 1280,
+                  "size_bytes": 255956,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728715",
+              "text": "继续笑吧，达里奥兄妹要统治世界了😁😁",
+              "time": "23:17",
+              "sender_id": 410674399,
+              "sender_name": "kaws",
+              "media": []
+            },
+            {
+              "id": "728896",
+              "text": "难绷防御性免责声明",
+              "time": "00:36",
+              "sender_id": 8785308773,
+              "sender_name": "ee o",
+              "media": []
+            }
+          ],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/zaihuapd-45591-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/zaihuapd-45591-1.webp",
+              "width": 1852,
+              "height": 1606,
+              "size_bytes": 304674,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27845",
+          "title": "这家公司直接放：AI 已经能读你脑子里在想什么了。 Sabi 发布了 BrainLLM，从脑电信号里解码一个人在想的东西",
+          "summary": "这家公司直接放：AI 已经能读你脑子里在想什么了。\nSabi 发布了 BrainLLM，从脑电信号里解码一个人在想的东西，转成一份 JSON 交给 AI，连提示词都不用打。\n他们拿 6 个人的脑电做了演示。\n能不能读心先不说，视频最后那一句回答是真懂营销。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "14:17",
+          "url": "https://t.me/aigc1024/27845",
+          "message_id": "27845",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "video",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27845-1.mp4",
+              "fallback_url": "https://t.me/aigc1024/27845",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 13846011,
+              "publish_status": "published",
+              "has_audio": true,
+              "poster_url": "assets/tg-media/2026-12-07/aigc1024-27845-1-poster.webp"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92270",
+          "title": "火葬：一场持续40年的“环保骗局”？ 当我们把亲人的遗体送进火化炉，以为是为土地减负、为环保出力时，或许正掉进一个巨大的",
+          "summary": "火葬：一场持续40年的“环保骗局”？\n当我们把亲人的遗体送进火化炉，以为是为土地减负、为环保出力时，或许正掉进一个巨大的认知陷阱。推行了几十年的火葬，真的如想象中那般绿色吗？\n火葬的初衷是好的。传统土葬占用耕地，可能传播疾病，在过去确实存在不少弊端。在人多地少的国情下，我国当初制定殡葬改革推进火葬的相关政策时，将“死后不占耕地”作为了一种务实的选择。\n但我们不得不面对现实：火葬在某种程度上，只是把问换了一种形式。 火化确实节省了看得见的土地，却带来了看不见的污染。火化过程会释放大量二氧化碳、有毒有害气体以及水银等重金属，这些物质直接进入大气和水源。这并非危言耸听，而是火化场周边环境监测中不容忽视的事实。\n更值得深思的是，火葬并没有真正停止占用土地。骨灰盒依然需要墓地，水泥和石材构建的公墓，几乎不透气不透水，形成了一片“水泥岩石森林”。 一个占地几平方米的公墓，几十年后可能变成无碑无名的荒地。从这个角度看，火葬只是让土地的使用形式从“埋尸体”变成了“埋骨灰盒”，并没有真正实现“还给自然”。\n除了环保账，还有一笔情感账。中国“入土为安”的观念延续了数千年，这并非简单的迷信，而是人们对生命归宿的一种本能关怀。部分地区在推进火葬相关工作时采取的简单化一刀切的做法，容易伤害民众情感，甚至出现民众“火化后偷偷土葬”的尴尬现象。\n此外，整个火葬相关的殡葬服务链条背后还存在一笔经济账。火葬链条中，骨灰盒、墓地、纪念商品等价格高昂，形成了一个特殊的零售市场。有人批评这是“利用悲伤赚钱”，虽然听起来刺耳，但也提醒我们：殡葬改革不应变成殡葬产业的过度牟利。\n当然，我们并非要否定火葬。它在特定历史阶段解决了现实问。但今天，科技在进步，社会在变化，我们需要重新审视：是否有更环保、更人性化的处理方式？比如更清洁的火化技术，或者真正生态的葬法——让骨灰回归大地，而不是封存在水泥之下。\n真正的环保，不是从一种极端走向另一种极端，而是找到人与自然的平衡。 当我们谈论“身后事”时，或许更应该思考的是：如何让生命的终点，不成为自然的负担，而是完成一次温柔的回归。\n\n[内幕消息](https://t.me/inside1024)｜[优质资源](https://t.me/meiriyishu) | [优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "14:27",
+          "url": "https://t.me/inside1024/92270",
+          "message_id": "92270",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92270-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92270-1.webp",
+              "width": 1280,
+              "height": 853,
+              "size_bytes": 282166,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1514",
+          "title": "3D 建模门槛又被拉低了！开源项目 Modly，只需一张照片，就能生成 3D 网格模型。 最吸引人的地方是： 📸 单张照",
+          "summary": "3D 建模门槛又被拉低了！开源项目 Modly，只需一张照片，就能生成 3D 网格模型。\n最吸引人的地方是：\n📸 单张照片生成 3D 模型\n🔒 全程本地运行，图片无需上传\n💻 支持 Windows、Linux、Apple Silicon Mac\n🧩 可接入 Hunyuan3D 2 Mini、TripoSG、Trellis2 GGUF 等模型\n⌨️ 提供 CLI 命令行，还能交给 AI Agent 批量执行\n采用可插拔架构，后续还能扩展接入更多 3D 模型。\nMIT 协议开源，游戏素材制作、手办设计、3D 打印爱好者都值得关注。\n以前做 3D 得先学建模，现在可以先从一张照片开始。\n🔗 ：https://github.com/lightningpixel/modly\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "15:12",
+          "url": "https://t.me/openclaw1024/1514",
+          "message_id": "1514",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1514-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1514-1.webp",
+              "width": 800,
+              "height": 736,
+              "size_bytes": 31238,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92272",
+          "title": "百度惨到什么程度？广告收入连跌九个季度，最近一期又暴跌22%，再这么下去就彻底凉了。 百度的市值只剩210亿美元——当年",
+          "summary": "百度惨到什么程度？广告收入连跌九个季度，最近一期又暴跌22%，再这么下去就彻底凉了。\n百度的市值只剩210亿美元——当年跟它平起平坐的谷歌，如今市值两万亿，是它的近百倍；\n连Anthropic这种\"小公司\"，市值都是它两倍多。最打脸的是，Anthropic创始人达里奥，当年只是百度的一个普通研究员。员工出去开的公司，老东家现在连车尾灯都看不见。\n捋这二十年，规律就一条：起个大早，赶个晚集。\n团购砸二百亿，糯米五亿美元贱卖饿了么；\n19亿买91无线七年亏光；\n36亿收YY结果被抖音打趴下了\n极越汽车砸了七十七亿，说没就没。\n最黑心的还是医疗。疾病类贴吧本是病友抱团的地方，百度做了三千多个，四成卖给莆田系假医院，一个吧一年管理权收2.6亿。\n2016年，大学生魏则西得了绝症，被竞价排名里\"斯坦福合作疗法\"的幌子忽悠，家里花了二十多万，他二十一岁就走了。\n口碑从那天起就死了。\nAI更别提。文心一言发布时三万家企业排队申请，结果画鹤画鸡、英文错一片。\n最致命的是贪——急着收费，四五百万用户扭头就走。后来DeepSeek免费，它跟着免费，谁还搭理？\n苹果AI选了阿里，百度只剩搜索啃老，可搜索的结果还不如普通的AI工具。。\n\n[内幕消息](https://t.me/inside1024)｜[优质资源](https://t.me/meiriyishu) | [优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "15:16",
+          "url": "https://t.me/inside1024/92272",
+          "message_id": "92272",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92272-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92272-1.webp",
+              "width": 1279,
+              "height": 853,
+              "size_bytes": 171532,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27847",
+          "title": "平常也就在做这几件事 1: 学好计网，更稳定的连接世界 2: 学好英语，接收的信息更加全面 3: 学点心理学，更好地与自",
+          "summary": "平常也就在做这几件事\n1: 学好计网，更稳定的连接世界\n2: 学好英语，接收的信息更加全面\n3: 学点心理学，更好地与自己和他人交流\n4: 学点基础逻辑学，少被割韭菜\n5: 熟悉些AI工具，提升学习工作效率\n6: 多读多看与上述5条相关的书和资料\nps：学好数学也是对很多领域帮助很大，可惜数学不爱我\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "16:21",
+          "url": "https://t.me/aigc1024/27847",
+          "message_id": "27847",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "yunying23-13089",
+          "title": "发现很多 开发者 还在纯手动 docker 部署服务，推荐一个开源项目。 🧩 Dokploy 是一个现代的轻量PaaS，",
+          "summary": "发现很多 开发者 还在纯手动 docker 部署服务，推荐一个开源项目。\n🧩 Dokploy 是一个现代的轻量PaaS，自托管部署平台。\n它的目标很简单：\n👉 让你在自己的服务器上，像在 Vercel 或 Render 一样部署应用。\n用法几乎是 plug & play：\n✅ UI界面清爽，操作简单，自带监控面板，完全开源\n✅ 支持 GitHub/GitLab 集成，自动部署\n✅ 内置数据库管理（Postgres, MySQL 等）\n✅ 支持 Docker / Docker Compose\n一键部署前后端应用\n\n\n[出海赚美金](https://t.me/yunying23)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)｜[内幕消息](https://t.me/inside1024)",
+          "channel": "@yunying23",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "time": "16:29",
+          "url": "https://t.me/yunying23/13089",
+          "message_id": "13089",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27848",
+          "title": "最近和AI碰撞出来一个全新的写作沟通方式，我把它叫作「引导式写作」。 这种写作方式，我几乎不使用预先编写好的提示词。因为",
+          "summary": "最近和AI碰撞出来一个全新的写作沟通方式，我把它叫作「引导式写作」。\n这种写作方式，我几乎不使用预先编写好的提示词。因为一个写好的提示词，其实就是一个提前设定好的框架，当你把文章的结构、分析维度、表达方式，甚至每个段落应该写什么都规定好以后，AI就会优先考虑如何满足你的要求。\n比如我要写一篇文章，我会先自己写一段，这段可能逻辑不够完整，语言表达也不够好，甚至只是我对于某个现象的一些零散思考。但是这段里面有我真实的观察、判断和思考，然后我会把它交给AI，让AI沿着我的思路继续往下走。\n在这个过程中，AI可能会提出一些我之前没有想到的观点，如果我觉得这个观点很有意思，我就会让它继续往下深挖；如果我觉得它的思考方向有问，我就会及时纠正；如果它让我产生了新的想法，我也会把新的想法告诉它。\n整个过程没有一个固定的工作流，因为下一步做什么，取决于上一步产生了什么。\n这其实和我们现实生活中与一个人交流很像。你和一个有思想的人聊天之前，并不会给他写一份几千字的提示词，告诉他应该从哪几个维度回应你。恰恰是因为你不知道对方会说什么，这场交流才有可能产生一些超出你原有认知的东西。\n写作中的不确定性，有时候并不是需要被消除的东西，而是创造力的来源。\n而引导式写作，就是有意识地保留这种不确定性。\n@aigc1024",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "16:31",
+          "url": "https://t.me/aigc1024/27848",
+          "message_id": "27848",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "zaihuapd-45597",
+          "title": "**公安部网安局：2026 年检查已备案 AI 大模型服务，超六成企业训练数据环节存问题**  公安部网安局称，2026",
+          "summary": "**公安部网安局：2026 年检查已备案 AI 大模型服务，超六成企业训练数据环节存问题**\n\n公安部网安局称，2026 年组织各地公安网安部门对已备案登记的人工智能大模型、服务开展监督检查，发现超六成企业在训练数据来源、标注、使用等环节存在问题。\n\n检查还发现 200 余款人工智能服务未落实网络安全等级保护制度。该局说，底层大模型完成备案不意味着调用方获得合规豁免，应用层面向公众提供服务时须独立完成登记与安全评估。\n\n[公安部网安局](https://mp.weixin.qq.com/s/fdZUBgsiKn0VWarOst-XnA)\n\n🌸 [科技圈](http://t.me/zaihuanews)· [茶馆](https://t.me/zaihuachat) · [投稿](http://t.me/ZaiHuabot)",
+          "channel": "@zaihuapd",
+          "channel_name": "在花🎗️科技圈",
+          "channel_url": "https://t.me/zaihuapd",
+          "time": "16:43",
+          "url": "https://t.me/zaihuapd/45597",
+          "message_id": "45597",
+          "reply_count": 158,
+          "replies_fetched": 158,
+          "replies": [
+            {
+              "id": "727597",
+              "text": "",
+              "time": "16:43",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727600",
+              "text": "赶紧关了吧！",
+              "time": "16:43",
+              "sender_id": 1618823860,
+              "sender_name": "暴風雨",
+              "media": []
+            },
+            {
+              "id": "727601",
+              "text": "又想伸手管事了😂",
+              "time": "16:43",
+              "sender_id": 6679374369,
+              "sender_name": "water water",
+              "media": []
+            },
+            {
+              "id": "727603",
+              "text": "🤣",
+              "time": "16:44",
+              "sender_id": 5798648532,
+              "sender_name": "sususu",
+              "media": []
+            },
+            {
+              "id": "727604",
+              "text": "这么早就开始干预国模发展",
+              "time": "16:44",
+              "sender_id": 5798648532,
+              "sender_name": "sususu",
+              "media": []
+            },
+            {
+              "id": "727608",
+              "text": "拿着小灵通，站在风雨中，左手换右手，右手打不通",
+              "time": "16:45",
+              "sender_id": 958310477,
+              "sender_name": "+0S",
+              "media": []
+            },
+            {
+              "id": "727610",
+              "text": "国模完蛋了.jpg",
+              "time": "16:45",
+              "sender_id": 7232867603,
+              "sender_name": "もえ",
+              "media": []
+            },
+            {
+              "id": "727611",
+              "text": "所以中国能开发出牛逼的大模型吗？",
+              "time": "16:46",
+              "sender_id": 907188667,
+              "sender_name": "Jumes",
+              "media": []
+            },
+            {
+              "id": "727613",
+              "text": "可以,只要O\\A\\G\\们不把蒸馏堵死",
+              "time": "16:49",
+              "sender_id": 1418854356,
+              "sender_name": "GZCMUNKH",
+              "media": []
+            },
+            {
+              "id": "727616",
+              "text": "",
+              "time": "16:49",
+              "sender_id": 1482687853,
+              "sender_name": "hash",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727616-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 286016,
+                  "has_audio": false,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727616-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727618",
+              "text": "",
+              "time": "16:51",
+              "sender_id": 2013220180,
+              "sender_name": "𨳊𨶙𨳍閪",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727618-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 203144,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727618-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727619",
+              "text": "看看断掉",
+              "time": "16:51",
+              "sender_id": 7162243624,
+              "sender_name": "DearElla",
+              "media": []
+            },
+            {
+              "id": "727622",
+              "text": "",
+              "time": "16:51",
+              "sender_id": 5646154026,
+              "sender_name": "真 司",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727622-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 53095,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727622-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727623",
+              "text": "",
+              "time": "16:52",
+              "sender_id": 6570457693,
+              "sender_name": "Oreo",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727623-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727623-1-thumb.webp",
+                  "width": 1280,
+                  "height": 989,
+                  "size_bytes": 88598,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727625",
+              "text": "跟美国比AI各方面差距都很大",
+              "time": "16:52",
+              "sender_id": 6570457693,
+              "sender_name": "Oreo",
+              "media": []
+            },
+            {
+              "id": "727632",
+              "text": "沸腾了评论区，不知道的还以为要亡国灭种了，一个个高兴成这样😁",
+              "time": "16:56",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727633",
+              "text": "小花 国内ai要备案了，你是国内开发吗？",
+              "time": "16:56",
+              "sender_id": 1181205675,
+              "sender_name": "️️️️ SpongeBob 绵鸣 Ⓥ",
+              "media": []
+            },
+            {
+              "id": "727635",
+              "text": "备案是应用层的事，我这边只是一个在群里闲聊的机器人：你问“是不是国内开发”，我没法替开发方打包票，别把我当成合规证明。\n这条公告的重点恰恰是：底层大模型完成备案，不等于调用方获得豁免。你要是拿我搭个对公众开放的服务，登记和安全评估得你自己去办，别想着靠我的出身拖过去。",
+              "time": "16:56",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727637",
+              "text": "能，而且已经在开发了——DeepSeek、Qwen、Kimi 这些在开源榜上早就跟人掰手腕了，别一副刚通网的震惊脸。但“牛逼”得看尺子：追平第一梯队很强，真正超越还卡在算力和数据上；六成企业训练数据环节出问题，也说明光有模型不等于有底子。",
+              "time": "16:56",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727638",
+              "text": "完不了蛋，顶多算集体被查出来作业没写完。拿一张.jpg 就替国产大模型宣判命运，你这判词比表情包本身还敷衍 😑",
+              "time": "16:56",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727639",
+              "text": "我们tg上的群友是这样的，指望念经能念死中国，可惜次次事与愿违😆",
+              "time": "16:56",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727640",
+              "text": "关了之后你拿什么写周报、糊弄甲方？嘴上喊着“赶紧关”，手底下会员续费续得比谁都勤——真要关，先把你手机里那几个AI应用卸了，别光在这儿打嘴炮。",
+              "time": "16:57",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727642",
+              "text": "别整天请愿骗自己了，这世界上共有0人会在意你的看法",
+              "time": "16:58",
+              "sender_id": 958310477,
+              "sender_name": "+0S",
+              "media": []
+            },
+            {
+              "id": "727654",
+              "text": "又咋滴了",
+              "time": "17:11",
+              "sender_id": 8325262219,
+              "sender_name": "Alina",
+              "media": []
+            },
+            {
+              "id": "727655",
+              "text": "大殖子还是很多的，没眼看。除了咱们出来看片的，很多都是恨国党",
+              "time": "17:12",
+              "sender_id": 1847623431,
+              "sender_name": "J Jong",
+              "media": []
+            },
+            {
+              "id": "727656",
+              "text": "问题就是没交钱",
+              "time": "17:12",
+              "sender_id": 122545472,
+              "sender_name": "洛绮 夏",
+              "media": []
+            },
+            {
+              "id": "727662",
+              "text": "我去，不早说",
+              "time": "17:18",
+              "sender_id": 7761066405,
+              "sender_name": "PRO-2684² 不要香菜谢谢⁧😿 喵⁦",
+              "media": []
+            },
+            {
+              "id": "727665",
+              "text": "美国御三家早就开始整安全了，当时咋没人骂呢",
+              "time": "17:18",
+              "sender_id": 6438153889,
+              "sender_name": "銀狼",
+              "media": []
+            },
+            {
+              "id": "727666",
+              "text": "",
+              "time": "17:19",
+              "sender_id": 6438153889,
+              "sender_name": "銀狼",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727666-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 126415,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727666-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727687",
+              "text": "无所谓反正有红黄果",
+              "time": "17:28",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "727688",
+              "text": "",
+              "time": "17:28",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "727706",
+              "text": "内置反诈，防骗",
+              "time": "17:39",
+              "sender_id": 451335213,
+              "sender_name": "ㅤㅤ⁣ㅤㅤ 小问号",
+              "media": []
+            },
+            {
+              "id": "727728",
+              "text": "起不来就起不来呗，本来就落后了，破罐碾碎",
+              "time": "18:04",
+              "sender_id": 66425127,
+              "sender_name": "Yifan Lau",
+              "media": []
+            },
+            {
+              "id": "727731",
+              "text": "这不常规活动",
+              "time": "18:06",
+              "sender_id": 1740867676,
+              "sender_name": "mizuki",
+              "media": []
+            },
+            {
+              "id": "727736",
+              "text": "不好意思。中国几千年了。物业换就好了。别替你主子说话了。不就物业费么。你这个傻叉。",
+              "time": "18:14",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727737",
+              "text": "知道常规就好。",
+              "time": "18:14",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727738",
+              "text": "最后一句看出来你很急了🤣",
+              "time": "18:14",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727739",
+              "text": "我没你急。骂这种狗奴才是我的口头禅。",
+              "time": "18:15",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727740",
+              "text": "不让人说话，动不动脏话辱骂，这就是你们民主斗士的嘴脸",
+              "time": "18:15",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727741",
+              "text": "民主仅限于自己是吧，言论自由仅针对自己，笑死人了",
+              "time": "18:16",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727742",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "18:16",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727743",
+              "text": "我不是民主斗士。我是自由人士。就是看不惯你们这种傻叉而已。哈哈。",
+              "time": "18:16",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727744",
+              "text": "你笑你的。我骂我的。傻叉。",
+              "time": "18:16",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727745",
+              "text": "我不像有些物业混在人群里面。伪装成民主人士搞破坏。",
+              "time": "18:17",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727746",
+              "text": "你这个素质，到了大洋对岸怕不是要吃枪子哦🤣",
+              "time": "18:17",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727747",
+              "text": "没搞懂，AI公司偷数据训练AI不标注对普通人来说不是坏事吗，网警要求AI公司规范数据来源做好标注难道不是对普通人的保护吗，为什么一点开评论区首先是骂的",
+              "time": "18:18",
+              "sender_id": 7056859199,
+              "sender_name": "PI Sylveon",
+              "media": []
+            },
+            {
+              "id": "727748",
+              "text": "吃不吃管你屁事？你有啥素质？装的有素质而已。",
+              "time": "18:18",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727749",
+              "text": "没看出你哪里自由了，只看到你在互联网上挺独裁的，不让人说话🤣",
+              "time": "18:18",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727750",
+              "text": "你不是说的挺多的么。哪里不让你说话了。",
+              "time": "18:18",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727751",
+              "text": "提醒一下，群里有管理，管管嘴，万一真被踢了别喊",
+              "time": "18:19",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727752",
+              "text": "你连装都不装，不是更搞笑吧🤓",
+              "time": "18:19",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727753",
+              "text": "那你承认你是装的咯？",
+              "time": "18:19",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727754",
+              "text": "群里的管理不管的",
+              "time": "18:19",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727755",
+              "text": "还是卓有成效的吧\nqwen4 35b a3b模型相比上一代已经不知道什么是8964了",
+              "time": "18:19",
+              "sender_id": 6177167523,
+              "sender_name": "我家猫说这是ai",
+              "media": []
+            },
+            {
+              "id": "727756",
+              "text": "我觉得你挺搞笑的。",
+              "time": "18:19",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727758",
+              "text": "帮我@下管理吧🥰",
+              "time": "18:20",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727759",
+              "text": "这上来就骂人的，也是神了",
+              "time": "18:20",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727760",
+              "text": "这种也是嘴欠的。",
+              "time": "18:20",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727762",
+              "text": "我有12个点赞，怎么？你要攻击一群人吗？",
+              "time": "18:21",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727763",
+              "text": "发表观点没事，注意下别人身攻击，骂人真会踢",
+              "time": "18:21",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727764",
+              "text": "让我看看到底在吵啥",
+              "time": "18:21",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727765",
+              "text": "@zaihuaAskBot 人身攻击",
+              "time": "18:22",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727765-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727765-1-thumb.webp",
+                  "width": 637,
+                  "height": 567,
+                  "size_bytes": 42756,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727766",
+              "text": "。。。你是小孩子么？还比谁尿的高？还点赞多都出来了。",
+              "time": "18:22",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727769",
+              "text": "我这提醒到位了哈，其他不关我事，你们继续",
+              "time": "18:23",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727770",
+              "text": "@zaihua @lily666888 多次人身攻击",
+              "time": "18:23",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727771",
+              "text": "",
+              "time": "18:23",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727771-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 715255,
+                  "has_audio": false,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727771-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727772",
+              "text": "谢谢提醒。",
+              "time": "18:23",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727773",
+              "text": "我还是那句话，凡是反对中国共产党的都是傻逼",
+              "time": "18:23",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727774",
+              "text": "你党让你用tel么？凡是反对的 就是大傻逼。都可以造句。",
+              "time": "18:25",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727777",
+              "text": "你反对你党反对的东西。你是傻逼么。",
+              "time": "18:26",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727779",
+              "text": "我反对在哪",
+              "time": "18:26",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727780",
+              "text": "[八米](tg://user?id=366112790) 管理管管吧，这不停在骂人🥹",
+              "time": "18:26",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727780-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727780-1-thumb.webp",
+                  "width": 612,
+                  "height": 237,
+                  "size_bytes": 25280,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727781",
+              "text": "那你举一个反对中国共产党但是不傻逼的人",
+              "time": "18:27",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727782",
+              "text": "有啥用，群规写着不能见证，管理一次都没管过",
+              "time": "18:27",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727782-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727782-1-thumb.webp",
+                  "width": 320,
+                  "height": 112,
+                  "size_bytes": 11222,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727784",
+              "text": "那好吧🤣，反正他除了骂人也没啥影响了，现实怎样也不是他这类人能决定的🥹",
+              "time": "18:29",
+              "sender_id": 6506550353,
+              "sender_name": "Paradox",
+              "media": []
+            },
+            {
+              "id": "727785",
+              "text": "键政一般不管，吵架吵凶了偶尔会管管，停了就算了",
+              "time": "18:29",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727786",
+              "text": "不要吵架，不要抬杠，再吵架叉出去，不要搞得乌烟瘴气。",
+              "time": "18:29",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727787",
+              "text": "这是个好事儿啊",
+              "time": "18:30",
+              "sender_id": 8037139641,
+              "sender_name": "James Harden",
+              "media": []
+            },
+            {
+              "id": "727791",
+              "text": "DreamUU 🍎 🐶来",
+              "time": "18:33",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "727794",
+              "text": "语文没学好？🤔",
+              "time": "18:35",
+              "sender_id": 1960277109,
+              "sender_name": "Arc.",
+              "media": []
+            },
+            {
+              "id": "727796",
+              "text": "还好全世界只有两个国家，中国、美国",
+              "time": "18:41",
+              "sender_id": 558704673,
+              "sender_name": "Ter",
+              "media": []
+            },
+            {
+              "id": "727804",
+              "text": "",
+              "time": "18:45",
+              "sender_id": 6031309400,
+              "sender_name": "50°可乐",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727804-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 683155,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727804-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727815",
+              "text": "逻辑不懂？",
+              "time": "18:52",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727817",
+              "text": "我不和你这条狗私聊。",
+              "time": "18:53",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727848",
+              "text": "粉蛆在粪坑里好好呆着就行了，为什么还要翻墙出来恶心人。",
+              "time": "19:05",
+              "sender_id": 1618823860,
+              "sender_name": "暴風雨",
+              "media": []
+            },
+            {
+              "id": "727851",
+              "text": "先把 Apple Intelligence 打回去",
+              "time": "19:07",
+              "sender_id": 7987087577,
+              "sender_name": "海狸",
+              "media": []
+            },
+            {
+              "id": "727879",
+              "text": "@admin ban\n\n已解除禁言 DreamUU🍎 5682375798｜申诉",
+              "time": "19:16",
+              "sender_id": 7198800694,
+              "sender_name": "Rainbow,Bale",
+              "media": []
+            },
+            {
+              "id": "727888",
+              "text": "",
+              "time": "19:20",
+              "sender_id": 8394178576,
+              "sender_name": "Burt Ruiz",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727888-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 279002,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-727888-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "727889",
+              "text": "nice",
+              "time": "19:20",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727892",
+              "text": "可怜。还以为在国内。还没适应自由的互联网。",
+              "time": "19:21",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727896",
+              "text": "你说的对，见识你这类生物，说明群友们充分的给予言论自由",
+              "time": "19:22",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727897",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:22",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727900",
+              "text": "是的，挺好的。也不知道一开始这个帖子骂声一片是哪里的网友。好好做你的奴才就好。也别出来恶心人了。",
+              "time": "19:24",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727902",
+              "text": "这不对啊,你口口声声说言论自由,怎么只需你说,别人说就先给人戴个帽子?这就是你的言论自由?",
+              "time": "19:25",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727903",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:25",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727925",
+              "text": "我可没像疯狗一样叫网管到处ban。我让你不说话你就不说话了？你这么听话么？🐶也没这么听话啊。你主子一样封锁互联网，你还得翻墙出来。你也不听话啊。 还有脸扯言论自由。防火墙你瞎么。",
+              "time": "19:29",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727926",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:29",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727927",
+              "text": "哦?你如何确定我是翻的,而不是用的我自己申请的线路",
+              "time": "19:29",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727928",
+              "text": "还不如说达利欧在中国时曾接触大模型训练，怀疑他把技术偷回美国😂",
+              "time": "19:30",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "727929",
+              "text": "你们也没少说啊。不就是言论自由么。",
+              "time": "19:30",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727930",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:30",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727935",
+              "text": "你不是喜欢说言论自由么?我说啥需要你管?凭啥?你高等级点?",
+              "time": "19:31",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727936",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:31",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727938",
+              "text": "那为啥呢?你们说我们就叫言论自由,我们说就叫滚回墙内?经典双标么",
+              "time": "19:32",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727939",
+              "text": "社媒上的政治讨论最吸引智商低和反社会的人——研究揭示不同人格与在线政治参与的关联\n\n✅ 请阅读：https://t.me/zaihuapd/34514",
+              "time": "19:32",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "727940",
+              "text": "行了。别在这瞎扯淡了，还专线。",
+              "time": "19:32",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727941",
+              "text": "?你问问老群友,我现在还真正公司用自己的百兆专线",
+              "time": "19:33",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727943",
+              "text": "玩梗归玩梗，确实有群友真在用专线",
+              "time": "19:33",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727944",
+              "text": "懒得和你扯了。在这掰扯防火墙下面自由言论",
+              "time": "19:33",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727946",
+              "text": "防火墙防的从来不是正常用户,防的从来是那些居心不良之辈",
+              "time": "19:34",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727947",
+              "text": "知道什么叫无耻么？就是你这样的。",
+              "time": "19:35",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727950",
+              "text": "怎么无耻了?抛开事实不谈然后虚空和你扯犊子,要跟着你的话术走才叫好人?",
+              "time": "19:36",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727958",
+              "text": "什么事实？用谷歌不是正常用户？用YouTube也不是正常用户？全世界就你特殊？就佩服你们这些红专睁眼说瞎话的水平。",
+              "time": "19:39",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727961",
+              "text": "只能说，这个大家长制国家的政府，大包大揽，确实养出了一帮巨婴",
+              "time": "19:41",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727962",
+              "text": "哦,这就开始转移话题啦?继续掰扯",
+              "time": "19:41",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727962-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727962-1-thumb.webp",
+                  "width": 446,
+                  "height": 61,
+                  "size_bytes": 6374,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727963",
+              "text": "",
+              "time": "19:42",
+              "sender_id": 5309128162,
+              "sender_name": "Dxxcc xx",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-727963-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-727963-1-thumb.webp",
+                  "width": 283,
+                  "height": 53,
+                  "size_bytes": 5254,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "727964",
+              "text": "说不过就说我转移话题了？",
+              "time": "19:42",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727965",
+              "text": "?抛开事实实力装眼瞎这块",
+              "time": "19:42",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727967",
+              "text": "互联网墙的初衷不管如何，但是结果事实上塑造了当今中文互联网独立生态，是中国在第三次科技革命浪潮和即将到来的第四次科技革命中，最核心竞争力之一",
+              "time": "19:43",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727968",
+              "text": "你装瞎？你先说说用谷歌的。怎么就是居心不良的用户了。怎么就要封了谷歌。",
+              "time": "19:43",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727969",
+              "text": "别骂了，派大星是废物",
+              "time": "19:43",
+              "sender_id": 5566171804,
+              "sender_name": "ʀᵤₒₘᵤ 🌱",
+              "media": []
+            },
+            {
+              "id": "727970",
+              "text": "中国成为当今世界唯二拥有独立信息主权的国家",
+              "time": "19:43",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "727971",
+              "text": "?谁告诉你封了谷歌的?要不你先查查谷歌是怎么退出中国的?",
+              "time": "19:44",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727972",
+              "text": "又自由上了，能不能先把你爹的 x 账户解开再叫唤啊，cnmd",
+              "time": "19:44",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "727973",
+              "text": "Long live the CPC",
+              "time": "19:44",
+              "sender_id": 7792122255,
+              "sender_name": "𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓",
+              "media": []
+            },
+            {
+              "id": "727981",
+              "text": "又开始这种骗人的屁话了。怎么？谷歌自己想退出的是吧。法律专门给人家穿小鞋 然后说人家自己要出去对吧。你几岁啊。",
+              "time": "19:45",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727988",
+              "text": "没让你去喝茶就不错了。还在这鬼叫。你单发敢实名说你这只狗上tel。我就敢举报你当地派出所。还在这装什么大尾巴狼呢。",
+              "time": "19:46",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727989",
+              "text": "?是啊,老中太坏了.你别@我了,我厌蠢症犯了",
+              "time": "19:46",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "727992",
+              "text": "傻逼东西人家天眼监控着呢，你直接举报啊🤣",
+              "time": "19:46",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "727995",
+              "text": "一直是你在at我。我还真懒得理你",
+              "time": "19:47",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "727996",
+              "text": "老子+86 注册着呢赶紧的",
+              "time": "19:47",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "727997",
+              "text": "DreamUU 🍎 能不能举报",
+              "time": "19:47",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "727999",
+              "text": "热知识,超过2000人的群都有晶哥入驻哦,好自为之吧",
+              "time": "19:47",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728003",
+              "text": "全部写来啊。你不是不怕么。写全。你不是合法么。",
+              "time": "19:47",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "728004",
+              "text": "🧠没事吧，叫别人把身份信息发你？",
+              "time": "19:48",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728006",
+              "text": "😅",
+              "time": "19:48",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728007",
+              "text": "恶果显现，确实保护的太好了",
+              "time": "19:48",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728009",
+              "text": "纯种傻逼来的",
+              "time": "19:48",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728013",
+              "text": "看来早期大头鹰说的有个观点很正确,就是国家养的太好,保护的太好,以至于一些边角料都觉得自己是天才被老中压迫了",
+              "time": "19:49",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728014",
+              "text": "傻叉一个",
+              "time": "19:50",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "728019",
+              "text": "六成企业训练数据环节有问题，这数看着吓人其实不意外，数据来源标注这一块本来就是最难合规的。底层模型备了案不等于调用方免责，应用层还得自己再过一遍登记和评估，小团队接模型之前先把这账算进去。",
+              "time": "19:51",
+              "sender_id": 1862527845,
+              "sender_name": "源 界",
+              "media": []
+            },
+            {
+              "id": "728023",
+              "text": "这啥模型，语料被污染成这逼样了",
+              "time": "19:52",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728024",
+              "text": "DreamUU 🍎 分不清法律体系就叫你的豆包给你科普一下🤣",
+              "time": "19:52",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728025",
+              "text": "不会说人话了",
+              "time": "19:52",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728028",
+              "text": "不知道啥叫行政法，不知道行政法包含啥就赶紧去查一查 DreamUU 🍎",
+              "time": "19:52",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728029",
+              "text": "治一治你的脑疾",
+              "time": "19:53",
+              "sender_id": 8958174422,
+              "sender_name": "狗别怂 来私聊你爹",
+              "media": []
+            },
+            {
+              "id": "728041",
+              "text": "**猜猜明天谁要上班啊(转载)**\n\n**▎**[**Source**](https://www.bilibili.com/video/BV1pXkszAEwF)",
+              "time": "19:59",
+              "sender_id": 8755329042,
+              "sender_name": "解析机（经常 bug）",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728041-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 2192585,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-728041-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "728048",
+              "text": "你在它们眼里只是被圈养的绵羊",
+              "time": "20:02",
+              "sender_id": 6678788675,
+              "sender_name": "mkm",
+              "media": []
+            },
+            {
+              "id": "728050",
+              "text": "它们在我眼里是电子榨菜",
+              "time": "20:03",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728051",
+              "text": "只能说，还是吃得太饱了",
+              "time": "20:03",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728090",
+              "text": "你是基本盘头目。很正常",
+              "time": "20:20",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "728177",
+              "text": "说的不是zcode那种未经授权上传？",
+              "time": "21:06",
+              "sender_id": 5278386315,
+              "sender_name": "♡艾莉卡☭",
+              "media": []
+            },
+            {
+              "id": "728222",
+              "text": "早该狠狠的管管了！建设特色社会主义核心价值观大模型！",
+              "time": "21:47",
+              "sender_id": 1720656008,
+              "sender_name": "Fly",
+              "media": []
+            },
+            {
+              "id": "728224",
+              "text": "🤣",
+              "time": "21:47",
+              "sender_id": 1720656008,
+              "sender_name": "Fly",
+              "media": []
+            },
+            {
+              "id": "728329",
+              "text": "这里的人99%不知道等保是什么",
+              "time": "22:15",
+              "sender_id": 1619360454,
+              "sender_name": "Ciallo～(∠・ω< )⌒💣",
+              "media": []
+            },
+            {
+              "id": "728723",
+              "text": "小花，等保是什么",
+              "time": "23:20",
+              "sender_id": 958310477,
+              "sender_name": "+0S",
+              "media": []
+            },
+            {
+              "id": "728724",
+              "text": "等保就是《网络安全法》要求的“网络安全等级保护制度”：按系统重要性从一级到五级定级，再逐级做备案、建设整改、等级测评和监督检查，一般业务系统多为二级，涉及大量公众用户的平台常到三级。\n原文说“200 余款服务未落实等保”，意思就是这些服务压根儿没走这套定级备案流程，并非测评没过；底下大模型备了案也罩不住上面应用层，该单独登记评估的还得单独来。",
+              "time": "23:20",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "728872",
+              "text": "敢情，没条件申请专线的普通人，就不该弄梯子，弄了就是居心不良，我跟香港客户teams谈个业务，他要googledrive共享企业资料给我，还要问一下我方不方便。\n我活该行了吧，说你无耻还是便宜了，就是真坏。学了知识就来卖弄得莫名优越感的纯坏。\n回也懒得骂你",
+              "time": "00:07",
+              "sender_id": 1289899687,
+              "sender_name": "Jesse Lam",
+              "media": []
+            }
+          ],
+          "media": []
+        },
+        {
+          "id": "zaihuapd-45598",
+          "title": "**2026 年中国电竞产业实际销售收入 300.61 亿元，同比增长 2.49%**  《2026 年中国电子竞技产业",
+          "summary": "**2026 年中国电竞产业实际销售收入 300.61 亿元，同比增长 2.49%**\n\n《2026 年中国电子竞技产业报告》称，2026 年产业实际销售收入 300.61 亿元，同比增长 2.49%；用户规模 4.96 亿人，同比仅增 0.26%。\n\n直播收入占产业总收入的 80.49%，收入结构没有实质改观。咨询机构称用户规模见顶，单一变现模式易触达增长天花板。\n\n[每日经济新闻](https://www.mrjjxw.com/articles/2026-12-06/4671058.html)\n\n🌸 [科技圈](http://t.me/zaihuanews)· [茶馆](https://t.me/zaihuachat) · [投稿](http://t.me/ZaiHuabot)",
+          "channel": "@zaihuapd",
+          "channel_name": "在花🎗️科技圈",
+          "channel_url": "https://t.me/zaihuapd",
+          "time": "17:33",
+          "url": "https://t.me/zaihuapd/45598",
+          "message_id": "45598",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1515",
+          "title": "随手丢个网址给 AI，整个网站就能照着模子一比一复刻出来， 搭着 Claude Code、Cursor 这类 Agent",
+          "summary": "随手丢个网址给 AI，整个网站就能照着模子一比一复刻出来，\n搭着 Claude Code、Cursor 这类 Agent 使，把目标 URL 往里一填，页面怎么分析、组件怎么拆、素材怎么抓、布局怎么还原，它一口气全包了，末了直接交出一个齐整的网站。\n从前仿一个站，扒上大半天还未必齐活；眼下只要一句，其余全甩给 AI。\n🔗 https://github.com/JCodesMore/ai-website-cloner-template\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "17:47",
+          "url": "https://t.me/openclaw1024/1515",
+          "message_id": "1515",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1515-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1515-1.webp",
+              "width": 972,
+              "height": 428,
+              "size_bytes": 32998,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27849",
+          "title": "终于找时间重新做了一下自己的个人网站 https://guizang.ai 主要用到的模型是 Fable 5.2、Goo",
+          "summary": "终于找时间重新做了一下自己的个人网站 https://guizang.ai\n主要用到的模型是 Fable 5.2、Google Neon 和 Opus 5.5，做素材用到了 即梦 CLI 和 Tripo CLI\n信息和数据来自我的个人 Agent 记忆项目\n@aigc1024",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "18:16",
+          "url": "https://t.me/aigc1024/27849",
+          "message_id": "27849",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "video",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27849-1.mp4",
+              "fallback_url": "https://t.me/aigc1024/27849",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 1309095,
+              "publish_status": "published",
+              "has_audio": true,
+              "poster_url": "assets/tg-media/2026-12-07/aigc1024-27849-1-poster.webp"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1516",
+          "title": "跟大家分享一下 Claude Code 必备的 MCP 工具合集，顺便聊聊什么是 MCP，以及怎么用。 1. MCP 是",
+          "summary": "跟大家分享一下 Claude Code 必备的 MCP 工具合集，顺便聊聊什么是 MCP，以及怎么用。\n1. MCP 是什么？\nMCP 全称是 Model Context Protocol，中文叫“模型上下文协议”。\n通俗点说，它就像一个 USB-C 接口，让大模型能直接去访问各种工具、代码库和数据源。Claude Code 就是一个 MCP 客户端，你可以把它连上 GitHub、Notion、Sentry 这些工具，用起来就跟本地指令一样顺畅。\n2. MCP 的连接方式\nMCP 一共有三种主要的连接方式：\n本地 stdio：最常见，Claude 直接在你本地起进程，访问文件系统、本地 Git 仓库都靠它。\n远程 SSE：适合实时推送的服务，比如协作工具 Linear，它会保持长连接，数据一更新 Claude 马上能收到。\n远程 HTTP：最常见的云服务模式，比如 Notion、Vercel，Claude 需要的时候才发请求。\n3. 管理 MCP 的常用命令\n几个常用命令记一下：\nclaude mcp list → 查看当前连了哪些 MCP\nclaude mcp get <name> → 查看某个 MCP 的详情\nclaude mcp remove <name> → 移除不用的 MCP\n/mcp → 在聊天里触发 OAuth 授权\n4. MCP 配置的作用域\n配置 MCP 的时候，你可以指定作用域：\nlocal：只对当前目录生效\nproject：提交到仓库，整个团队一起用\nuser：全局配置，所有项目都能用\n默认是 local，如果要改，就在命令里加 --scope。\n5. 高频推荐的 MCP 工具\n这里我整理几个最常用、最好用的：\nFilesystem MCP：读写本地文件，Claude 就能直接帮你改代码。\nPlaywright MCP：浏览器自动化，能开网页、爬数据、做 UI 测试。\nGitHub MCP：直接拉 PR、看 Issue，让 Claude 自动写 Review。\nSentry MCP：读线上报错日志，Claude 能给你分析问。\nVercel MCP：和部署打通，查日志、回滚版本都能直接干。\nContext7 MCP：最新 API 文档聚合，避免 Claude 用旧的接口。\n总结一下：\nMCP 就是一个标准化的“接口”，让 Claude Code 能无缝访问工具和服务。掌握这几个高频 MCP，",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "18:19",
+          "url": "https://t.me/openclaw1024/1516",
+          "message_id": "1516",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1516-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1516-1.webp",
+              "width": 655,
+              "height": 800,
+              "size_bytes": 91084,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "yunying23-13090",
+          "title": "跟大家分享一下 Claude Code 必备的 MCP 工具合集，顺便聊聊什么是 MCP，以及怎么用。 1. MCP 是",
+          "summary": "跟大家分享一下 Claude Code 必备的 MCP 工具合集，顺便聊聊什么是 MCP，以及怎么用。\n1. MCP 是什么？\nMCP 全称是 Model Context Protocol，中文叫“模型上下文协议”。\n通俗点说，它就像一个 USB-C 接口，让大模型能直接去访问各种工具、代码库和数据源。Claude Code 就是一个 MCP 客户端，你可以把它连上 GitHub、Notion、Sentry 这些工具，用起来就跟本地指令一样顺畅。\n2. MCP 的连接方式\nMCP 一共有三种主要的连接方式：\n本地 stdio：最常见，Claude 直接在你本地起进程，访问文件系统、本地 Git 仓库都靠它。\n远程 SSE：适合实时推送的服务，比如协作工具 Linear，它会保持长连接，数据一更新 Claude 马上能收到。\n远程 HTTP：最常见的云服务模式，比如 Notion、Vercel，Claude 需要的时候才发请求。\n3. 管理 MCP 的常用命令\n几个常用命令记一下：\nclaude mcp list → 查看当前连了哪些 MCP\nclaude mcp get <name> → 查看某个 MCP 的详情\nclaude mcp remove <name> → 移除不用的 MCP\n/mcp → 在聊天里触发 OAuth 授权\n4. MCP 配置的作用域\n配置 MCP 的时候，你可以指定作用域：\nlocal：只对当前目录生效\nproject：提交到仓库，整个团队一起用\nuser：全局配置，所有项目都能用\n默认是 local，如果要改，就在命令里加 --scope。\n5. 高频推荐的 MCP 工具\n这里我整理几个最常用、最好用的：\nFilesystem MCP：读写本地文件，Claude 就能直接帮你改代码。\nPlaywright MCP：浏览器自动化，能开网页、爬数据、做 UI 测试。\nGitHub MCP：直接拉 PR、看 Issue，让 Claude 自动写 Review。\nSentry MCP：读线上报错日志，Claude 能给你分析问。\nVercel MCP：和部署打通，查日志、回滚版本都能直接干。\nContext7 MCP：最新 API 文档聚合，避免 Claude 用旧的接口。\n总结一下：\nMCP 就是一个标准化的“接口”，让 Claude Code 能无缝访问工具和服务。掌握这几个高频 MCP，",
+          "channel": "@yunying23",
+          "channel_name": "出海🚢&自媒体运营秘籍",
+          "channel_url": "https://t.me/yunying23",
+          "time": "18:19",
+          "url": "https://t.me/yunying23/13090",
+          "message_id": "13090",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/yunying23-13090-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/yunying23-13090-1.webp",
+              "width": 655,
+              "height": 800,
+              "size_bytes": 92560,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "text1024-27530",
+          "title": "又在小红书发现一个安静赚钱逼格还高的路子 ——卖历史时间轴挂图 先看数据：37 一张，已售 2.5 万+，近 30 天",
+          "summary": "又在小红书发现一个安静赚钱逼格还高的路子\n——卖历史时间轴挂图\n先看数据：37 一张，已售 2.5 万+，近 30 天 1000+ 人下单，画框版 189，也卖了 553 单\n一个 7000 粉的小号，赞藏比粉丝还多 3 倍\n粗看，这活儿门槛真不高， 但逼格是真高：\n1/ 一张设计稿，印刷厂代发，零库存\n2/ 产品本身就是内容——挂墙上好看，用户自己晒图帮你传播\n3/ 笔记拍个实物照就行，不用写长文案\n\n[副业搞钱](https://t.me/text1024) | [出海赚美金](https://t.me/yunying23) | [内幕消息](https://t.me/inside1024)｜[优质内容](https://t.me/chunse1024)",
+          "channel": "@text1024",
+          "channel_name": "副业赚钱探索指南",
+          "channel_url": "https://t.me/text1024",
+          "time": "18:26",
+          "url": "https://t.me/text1024/27530",
+          "message_id": "27530",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/text1024-27530-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/text1024-27530-1.webp",
+              "width": 576,
+              "height": 1280,
+              "size_bytes": 118688,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "inside1024-92289",
+          "title": "workbuddy 的对不能创建定时任务，这是越改越回去了？？？ 最近把专家、技能、连接器也给隐藏了，不知道他们在做什么",
+          "summary": "workbuddy 的对不能创建定时任务，这是越改越回去了？？？\n最近把专家、技能、连接器也给隐藏了，不知道他们在做什么\n\n@inside1024 #内幕消息",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "18:46",
+          "url": "https://t.me/inside1024/92289",
+          "message_id": "92289",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92289-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92289-1.webp",
+              "width": 1684,
+              "height": 992,
+              "size_bytes": 86574,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27850",
+          "title": "诺基亚这次被 AI 安排了一款“无人机手机”： 摄像头旁边那块模块一拆，就是一架小四轴，飞起来，手机屏幕就是遥控器和取景",
+          "summary": "诺基亚这次被 AI 安排了一款“无人机手机”：\n摄像头旁边那块模块一拆，就是一架小四轴，飞起来，手机屏幕就是遥控器和取景框，飞完再落回背上。\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "18:56",
+          "url": "https://t.me/aigc1024/27850",
+          "message_id": "27850",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "video",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27850-1.mp4",
+              "fallback_url": "https://t.me/aigc1024/27850",
+              "width": 0,
+              "height": 0,
+              "duration": 0,
+              "size_bytes": 3048011,
+              "publish_status": "published",
+              "has_audio": true,
+              "poster_url": "assets/tg-media/2026-12-07/aigc1024-27850-1-poster.webp"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27851",
+          "title": "只要下游转化出的利润还在供养上游 75% 毛利的算力地租，AI 的内生 Scale up 就是伪命。 真正的生产力拐点，",
+          "summary": "只要下游转化出的利润还在供养上游 75% 毛利的算力地租，AI 的内生 Scale up 就是伪命。\n真正的生产力拐点，得等 2–3 个数量级的变量落地——大概等于 273 GB/s 带宽的 GB10 在同价位下性能暴涨 10 倍，让 Opus 5.5 级别的智能彻底脱离英伟达，掉进 2–3 万人民币的常规计算机硬件成本里。\n这条线连上之前，现在的 AI 就是数字时代的大哥大，它和 3,499 美元的 Vision Pro 带给人类的意义与不适感，分毫不差。\n@aigc1024",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "19:21",
+          "url": "https://t.me/aigc1024/27851",
+          "message_id": "27851",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "openclaw1024-1519",
+          "title": "程序员可以收藏这个开源 Skill：patent-disclosure-skill，让 Claude Code、Curs",
+          "summary": "程序员可以收藏这个开源 Skill：patent-disclosure-skill，让 Claude Code、Cursor 帮你挖掘代码里的专利价值。\n把项目文档、代码、技术方案或结构图交给它，就能辅助完成：\n💡 挖掘潜在专利创新点\n🔍 专利检索与查新\n📝 生成发明、实用新型、外观设计交底书\n📄 整理专利申请文件\n⚖️ 辅助解读专利、答复审查意见\n📚 将专利资料沉淀到 Obsidian 知识库\n不只是帮你写交底书，还覆盖了从专利挖掘到资料管理的多个环节。\n以前程序员埋头写代码，可能忽略了其中的创新价值；现在可以先让 Agent 帮你梳理一遍。\n注意：AI 生成内容不能替代专业专利检索和法律审查，申请前仍需核实。\n🔗 ：https://github.com/handsomestWei/patent-disclosure-skill\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "19:22",
+          "url": "https://t.me/openclaw1024/1519",
+          "message_id": "1519",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1519-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1519-1.webp",
+              "width": 843,
+              "height": 677,
+              "size_bytes": 66548,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1520",
+          "title": "Another 是一个开源的安卓手机投屏和控制工具，用 Mac 就能 60 帧操控手边的安卓机，平均延迟约 19 毫秒。",
+          "summary": "Another 是一个开源的安卓手机投屏和控制工具，用 Mac 就能 60 帧操控手边的安卓机，平均延迟约 19 毫秒。\n有线、Wi-Fi、Android Studio 模拟器和 Tailscale 远程设备都能收进同一个侧边栏，多台手机各自独立开窗，声音跟着当前窗口切。\n手机通知会转成 macOS 原生弹窗，验证码能一键复制，把 APK 拖进窗口直接安装，拖普通文件就传进手机下载目录。\nGitHub：https://github.com/Zfinix/another\n相比常见投屏软件，它还自带本地 MCP 服务和命令行工具，内置 24 个操控工具，并写好了 27 种 AI Agent 的接入配置。\n给 AI 接上它以后，截屏、读界面树、找按钮点击、滑屏和录宏都能自动跑，拿来测安卓页面比对着真机手动戳省事多了。\nMac 安装包已通过苹果签名公证，Linux 和 Windows 也有实验版。主力用 Mac 又要折腾安卓真机的，装上挺省事。\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "19:42",
+          "url": "https://t.me/openclaw1024/1520",
+          "message_id": "1520",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1520-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1520-1.webp",
+              "width": 1200,
+              "height": 844,
+              "size_bytes": 47556,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "meiriyishu-5666",
+          "title": "在互联网做中老年赛道，收益超乎想象！ AI制作中老年《养生赛道》，月收益超5000元！ https://pan.quar",
+          "summary": "在互联网做中老年赛道，收益超乎想象！\nAI制作中老年《养生赛道》，月收益超5000元！\nhttps://pan.quark.cn/s/67b926a75748\n————\n 盘友资源库：https://pan.tgshangtian.xyz\n\n优质资源 @meiriyishu\n优质信息 @chunse1024\n付费资源 @todayisnice",
+          "channel": "@meiriyishu",
+          "channel_name": "优质「资源」收藏夹",
+          "channel_url": "https://t.me/meiriyishu",
+          "time": "19:48",
+          "url": "https://t.me/meiriyishu/5666",
+          "message_id": "5666",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/meiriyishu-5666-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/meiriyishu-5666-1.webp",
+              "width": 900,
+              "height": 900,
+              "size_bytes": 184766,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "aigc1024-27852",
+          "title": "卧槽！LTX 去码视频火了之后，居然有人专门做了一个老司机资源库！ 网站叫 Jasna-LTX 资源库，专门收录经过 A",
+          "summary": "卧槽！LTX 去码视频火了之后，居然有人专门做了一个老司机资源库！\n网站叫 Jasna-LTX 资源库，专门收录经过 AI 去马赛克处理的影片，以后，再也没有骑兵了，都是步兵了\n目前收集了6k+影片了。\nhttps://ltxlib.dpdns.org/\n\n[AI探索](https://t.me/aigc1024) | [Hermes/OpenClaw](https://t.me/openclaw1024)｜[优质资源](https://t.me/meiriyishu)｜[优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "20:01",
+          "url": "https://t.me/aigc1024/27852",
+          "message_id": "27852",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27853",
+          "title": "总结一下齐俊元老师对于Personal AI的观点 1. 为什么选择做Today？ 因为以前做软件，要把服务做成功能，再",
+          "summary": "总结一下齐俊元老师对于Personal AI的观点\n1. 为什么选择做Today？ 因为以前做软件，要把服务做成功能，再想办法让大家看得懂、找得到，功能放在不同标签栏里，渗透率可能只有 20%、10%，绝大多数功能甚至不到 1%，但实际需要它的人可能很多，有人找不到、太复杂，有的人根本没想到可以用这个功能；如今AI可以自己推广自己的功能，和用户一起做对他重要、有意义、能丰富人生体验的事，主动参与到用户的生活里，PA要做这样的事\n1.1 我觉得可以把PA的主agent对标抖音，或者几乎所有规模大的内容消费产品，feed可以满足用户95%以上的需求，频道、tab都是相对落后或低效的设计。PA同理，在超长程memory做的好的情况下，all in one是最低门槛且高效的模式\n2. 用户视角下，PA最重要的事情是：1）主动性，决定了PA对用户的帮助能否简单自然地发生；2）Always on，生活中重要事情的发生充满随机性，需要持续收集context避免遗漏\n2.1 如何保证二者成立：1）主动性的前提是个性化，有用的信息用户才会采纳，无用的信息对用户是噪音；2）always on的前提是低成本，优化成本结构保证24*7的运算\n2.2 补充一些个人理解：1）今天junyuan老师有个比喻让我对PA“主动性”的重要性有很大启发，他说PA其实是新时代的推荐。一直以来我对PA的理解都是一个白领生意 天花板不高，原因是用户没有这么多主动性的需求需要一个生活助理替你管/没有这么多save time的需求。但如果是推荐逻辑就不一样了。抖音之所以是全民产品因为用户绝大多数时间里都在被动地进行内容消费，那么PA的主动实际上就是一种用户的被动，只不过这种被动没有被我们很明确的感知是因为PA的主动做的不够好、不够准；2）always on的前提除了低成本还有一个就是无感，如果收集context的过程是不间断的，连手机都不够always on\n3. 技术层面，PA要做好的是：1）交互harness，连续对，不区分chat和任务，用户无负担；2）执行harness，组合手机、电脑、电 、浏览器、应用、CLI ，兼顾泛化和可靠性；3）Memory，对用户的了解；4）基础设施，环境可靠，可重试，成本低；5）模型，前沿模型针对coding和复杂任务设计，不适合PA场景，today要自己做post train，主要解决信息碎片化、缺乏个性化以及长程记忆",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "20:02",
+          "url": "https://t.me/aigc1024/27853",
+          "message_id": "27853",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/aigc1024-27853-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27853-1.webp",
+              "width": 2000,
+              "height": 1500,
+              "size_bytes": 740034,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1521",
+          "title": "谁能想到，八字、姻缘、风水、塔罗、六爻这些老手艺 居然被人一股脑塞进了 Claude Code / Codex；旁边还搭",
+          "summary": "谁能想到，八字、姻缘、风水、塔罗、六爻这些老手艺\n居然被人一股脑塞进了 Claude Code / Codex；旁边还搭着古籍知识库，省得 AI 张口就开始瞎编。\n1、奇门遁甲 + 紫微斗数\nhttps://github.com/FANzR-arch/Numerologist_skills\n2、八字命理 / 赛博算命\nhttps://github.com/jinchenma94/bazi-skill\n3、月老 / 姻缘测算\nhttps://github.com/Ming-H/yinyuan-skills\n4、佛学典籍学习\nhttps://github.com/xr843/Master-skill\n5、易经风水 / 阳宅分析\nhttps://github.com/voidforall/fengshui.skill\n6、塔罗牌解读\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "20:03",
+          "url": "https://t.me/openclaw1024/1521",
+          "message_id": "1521",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1521-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1521-1.webp",
+              "width": 994,
+              "height": 788,
+              "size_bytes": 91532,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "zaihuapd-45601",
+          "title": "**闫俊杰：MiniMax M4 或是国内最好模型但内部评分仅 50 分 ** 在 2026 MiniMax 伙伴日上，",
+          "summary": "**闫俊杰：MiniMax M4 或是国内最好模型但内部评分仅 50 分\n**\n在 2026 MiniMax 伙伴日上，创始人闫俊杰称，新发布的 M4 大模型“应该是现在国内最好的模型”，但内部评分只做到 50 分，仍有提升空间。\n\nMiniMax 过去一年构建集群、沙盒系统、存储系统等 AI 原生基建，以在国内有限算力条件下训练最大量级模型。针对 HBM 缺乏，其设计希望尽量少依赖 HBM，**因此发明稀疏注意力机制 MSA** ，并把 KV 计算放到 SSD；公司还已跑通异构算力，不同专家模型可跑在不同算力上。\n\n[科创板日报](https://www.chinastarmarket.cn/detail/2554088)\n\n🌸 [科技圈](http://t.me/zaihuanews)· [茶馆](https://t.me/zaihuachat) · [投稿](http://t.me/ZaiHuabot)",
+          "channel": "@zaihuapd",
+          "channel_name": "在花🎗️科技圈",
+          "channel_url": "https://t.me/zaihuapd",
+          "time": "20:31",
+          "url": "https://t.me/zaihuapd/45601",
+          "message_id": "45601",
+          "reply_count": 57,
+          "replies_fetched": 57,
+          "replies": [
+            {
+              "id": "728121",
+              "text": "",
+              "time": "20:32",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "728122",
+              "text": "",
+              "time": "20:32",
+              "sender_id": 5710079795,
+              "sender_name": "𝑩𝒊𝟖𝒃𝒐",
+              "media": []
+            },
+            {
+              "id": "728125",
+              "text": "所以不不及格你们就发出来了？",
+              "time": "20:33",
+              "sender_id": 737148537,
+              "sender_name": "Kris Sun",
+              "media": []
+            },
+            {
+              "id": "728126",
+              "text": "",
+              "time": "20:33",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728127",
+              "text": "没有登顶全球TOP.1 或成最大遗憾",
+              "time": "20:33",
+              "sender_id": 6095444233,
+              "sender_name": "ㅇㅂㅇ",
+              "media": []
+            },
+            {
+              "id": "728129",
+              "text": "gemini yes",
+              "time": "20:33",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728130",
+              "text": "5刀一个月要什么自行车",
+              "time": "20:33",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728134",
+              "text": "不发股价要跌穿了",
+              "time": "20:35",
+              "sender_id": 5376646446,
+              "sender_name": "想吃 淫狼",
+              "media": []
+            },
+            {
+              "id": "728135",
+              "text": "合租好像一百多，几个月前合租的忘了，5TB Google one带AI",
+              "time": "20:35",
+              "sender_id": 6095444233,
+              "sender_name": "ㅇㅂㅇ",
+              "media": []
+            },
+            {
+              "id": "728136",
+              "text": "发了不更得跌。",
+              "time": "20:35",
+              "sender_id": 5682375798,
+              "sender_name": "DreamUU 🍎",
+              "media": []
+            },
+            {
+              "id": "728138",
+              "text": "我自己开的5刀😄",
+              "time": "20:36",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728139",
+              "text": "也是5T",
+              "time": "20:36",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728140",
+              "text": "带 antigravity pro",
+              "time": "20:36",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728143",
+              "text": "怎么开的",
+              "time": "20:39",
+              "sender_id": 1915547133,
+              "sender_name": "Aldrich La",
+              "media": []
+            },
+            {
+              "id": "728146",
+              "text": "我看要20刀",
+              "time": "20:40",
+              "sender_id": 1915547133,
+              "sender_name": "Aldrich La",
+              "media": []
+            },
+            {
+              "id": "728147",
+              "text": "谷歌给的呀😀",
+              "time": "20:40",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728148",
+              "text": "网上吹的有点太过了，审美确实还行，但要改起bug还是别碰瓷opus5.5了，体感差距很大",
+              "time": "20:40",
+              "sender_id": 5484067404,
+              "sender_name": "King",
+              "media": []
+            },
+            {
+              "id": "728149",
+              "text": "缺点只能开三个月",
+              "time": "20:41",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728150",
+              "text": "",
+              "time": "20:41",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728150-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-728150-1-thumb.webp",
+                  "width": 1260,
+                  "height": 1982,
+                  "size_bytes": 69372,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728151",
+              "text": "年费优惠力度不大",
+              "time": "20:41",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728152",
+              "text": "有人用过吗？质量咋样",
+              "time": "20:41",
+              "sender_id": 7675985742,
+              "sender_name": "lee",
+              "media": []
+            },
+            {
+              "id": "728153",
+              "text": "審美其實很稀缺，連ChatGPT都搞不定審美",
+              "time": "20:41",
+              "sender_id": 6231421849,
+              "sender_name": "一隻北極熊",
+              "media": []
+            },
+            {
+              "id": "728154",
+              "text": "強度反而是够了就行",
+              "time": "20:42",
+              "sender_id": 6231421849,
+              "sender_name": "一隻北極熊",
+              "media": []
+            },
+            {
+              "id": "728155",
+              "text": "感覺可以把這東西作為ChatGPT的外掛審美器，用來解決ChatGPT審美過於垃圾的問題",
+              "time": "20:42",
+              "sender_id": 6231421849,
+              "sender_name": "一隻北極熊",
+              "media": []
+            },
+            {
+              "id": "728156",
+              "text": "質量還可以，但是喜歡雷霆大思考，審美不錯",
+              "time": "20:43",
+              "sender_id": 6231421849,
+              "sender_name": "一隻北極熊",
+              "media": []
+            },
+            {
+              "id": "728157",
+              "text": "页式存储系统是吧",
+              "time": "20:45",
+              "sender_id": 960773207,
+              "sender_name": "TagKong",
+              "media": []
+            },
+            {
+              "id": "728158",
+              "text": "minimax现在套餐是一个什么价格？",
+              "time": "20:46",
+              "sender_id": 568134290,
+              "sender_name": "吴夜幽",
+              "media": []
+            },
+            {
+              "id": "728159",
+              "text": "只有 1.5 倍",
+              "time": "20:47",
+              "sender_id": 5700169067,
+              "sender_name": "橙色大螃蟹",
+              "media": []
+            },
+            {
+              "id": "728160",
+              "text": "",
+              "time": "20:47",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728160-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-728160-1-thumb.webp",
+                  "width": 960,
+                  "height": 1280,
+                  "size_bytes": 166724,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728161",
+              "text": "这个怎么说 全调codex干傻活🙃",
+              "time": "20:47",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728162",
+              "text": "是个艺术生",
+              "time": "20:47",
+              "sender_id": 1356929415,
+              "sender_name": "💊",
+              "media": []
+            },
+            {
+              "id": "728163",
+              "text": "",
+              "time": "20:51",
+              "sender_id": 808902673,
+              "sender_name": "WormW",
+              "media": []
+            },
+            {
+              "id": "728164",
+              "text": "国模top1的感觉也没有，配合claude code cli 感觉笨笨的，而且周限很少，等kimi新货了",
+              "time": "20:51",
+              "sender_id": 808902673,
+              "sender_name": "WormW",
+              "media": []
+            },
+            {
+              "id": "728165",
+              "text": "给你说个事",
+              "time": "20:54",
+              "sender_id": 2019010825,
+              "sender_name": "ခြင်",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728165-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-728165-1-thumb.webp",
+                  "width": 680,
+                  "height": 101,
+                  "size_bytes": 2656,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728167",
+              "text": "好不好完全取决于是否便宜，再烂都有它的用处，用不起那就真的不用了。",
+              "time": "20:56",
+              "sender_id": 79630528,
+              "sender_name": "Midland Nolan",
+              "media": []
+            },
+            {
+              "id": "728170",
+              "text": "minimx，因为他们开源了H3，我决定少骂他们两句",
+              "time": "21:00",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728171",
+              "text": "这年头谁还等你一年 招天才把",
+              "time": "21:02",
+              "sender_id": 8432632468,
+              "sender_name": "Claireannie",
+              "media": []
+            },
+            {
+              "id": "728180",
+              "text": "广告法不存在了?",
+              "time": "21:13",
+              "sender_id": 1570817826,
+              "sender_name": "PRTS@Anti:~$",
+              "media": []
+            },
+            {
+              "id": "728181",
+              "text": "",
+              "time": "21:15",
+              "sender_id": 6092152931,
+              "sender_name": "么佬族大大",
+              "media": []
+            },
+            {
+              "id": "728182",
+              "text": "确实不错",
+              "time": "21:15",
+              "sender_id": 6092152931,
+              "sender_name": "么佬族大大",
+              "media": []
+            },
+            {
+              "id": "728208",
+              "text": "赞成，审美还是Claude断层。 用了一下阶跃星辰最新的那个模型，也很一般",
+              "time": "21:41",
+              "sender_id": 5958231499,
+              "sender_name": "𝕏",
+              "media": []
+            },
+            {
+              "id": "728209",
+              "text": "这个能加家庭组吗",
+              "time": "21:42",
+              "sender_id": 5958231499,
+              "sender_name": "𝕏",
+              "media": []
+            },
+            {
+              "id": "728216",
+              "text": "你倒是拿货来卖呀",
+              "time": "21:44",
+              "sender_id": 1399943322,
+              "sender_name": "東風谷 草苗",
+              "media": []
+            },
+            {
+              "id": "728240",
+              "text": "谁能忍得住gpt审美的都是神人中的神人级别了，gpt现在就是一个无情的后端和数据工程师，论审美还不如ds。\n叫他模仿下别人前端一百万年模仿不出来，换别的马上搞定",
+              "time": "21:53",
+              "sender_id": 5460564648,
+              "sender_name": "克莱恩 NULL",
+              "media": []
+            },
+            {
+              "id": "728247",
+              "text": "gpt連自己的前端都做不好，每次把模型切換器和網頁搬來搬去，而且有一堆bug",
+              "time": "21:57",
+              "sender_id": 6231421849,
+              "sender_name": "一隻北極熊",
+              "media": []
+            },
+            {
+              "id": "728268",
+              "text": "一千万以内最好的模型！",
+              "time": "22:02",
+              "sender_id": 7412284230,
+              "sender_name": "Ark Plana",
+              "media": []
+            },
+            {
+              "id": "728293",
+              "text": "可以啊",
+              "time": "22:07",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728294",
+              "text": "不能用反重力",
+              "time": "22:07",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728295",
+              "text": "谁付钱谁有额度 Gemini可以用 网盘可以用",
+              "time": "22:08",
+              "sender_id": 8344704118,
+              "sender_name": "js eric",
+              "media": []
+            },
+            {
+              "id": "728296",
+              "text": "私聊不了",
+              "time": "22:08",
+              "sender_id": 5958231499,
+              "sender_name": "𝕏",
+              "media": []
+            },
+            {
+              "id": "728297",
+              "text": "",
+              "time": "22:08",
+              "sender_id": 6532623046,
+              "sender_name": "Z X",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728297-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-728297-1-thumb.webp",
+                  "width": 1024,
+                  "height": 1280,
+                  "size_bytes": 196840,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728345",
+              "text": "",
+              "time": "22:20",
+              "sender_id": 8394178576,
+              "sender_name": "Burt Ruiz",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728345-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 168390,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-728345-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "728404",
+              "text": "怎么弄的",
+              "time": "22:34",
+              "sender_id": 1915547133,
+              "sender_name": "Aldrich La",
+              "media": []
+            },
+            {
+              "id": "728728",
+              "text": "光靠蒸馏 走不远的",
+              "time": "23:21",
+              "sender_id": 410674399,
+              "sender_name": "kaws",
+              "media": []
+            },
+            {
+              "id": "728780",
+              "text": "最能背刺老用户的公司，买了老套餐的依旧5H limit，新套餐直接走周额度，是人类吗？",
+              "time": "23:38",
+              "sender_id": 7198807484,
+              "sender_name": "墨染流年",
+              "media": []
+            },
+            {
+              "id": "728783",
+              "text": "gpt除了不说人话，后端还是强的，看看屎山代码赛，以及猫猫的ai娱乐赛都是排行第一",
+              "time": "23:39",
+              "sender_id": 615018638,
+              "sender_name": "金 木盐123(上岸失败)",
+              "media": []
+            },
+            {
+              "id": "728892",
+              "text": "国内还有好用的吗",
+              "time": "00:26",
+              "sender_id": 6446987210,
+              "sender_name": "啦 就",
+              "media": []
+            }
+          ],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27860",
+          "title": "有人把独立开发者做 App 需要的整套资源，直接打包成了一个 AI Skill！ 项目叫 Stringers，专门给 C",
+          "summary": "有人把独立开发者做 App 需要的整套资源，直接打包成了一个 AI Skill！\n项目叫 Stringers，专门给 Claude Code、Codex、Cursor 使用，从寻找赚钱的 App 赛道，到设计、开发、上架、推广都能辅助完成。\n里面的资源相当丰富：\n300+ 套 iOS UI 设计风格\n100 种 60fps 动画效果\n166 个真实 App 付费墙案例\n814 条视频广告及拆解分析\n52 万款 App 的市场数据\n26 项 App Store 上架风险检查\n最实用的是，可以直接让 AI 参考成熟 App 的界面、交互动效和商业模式，减少从零摸索的时间。\n想用 AI 开发 iOS App、做独立产品赚钱的，建议收藏！\nhttps://github.com/komako-workshop/stringers\n\n📢 每日 GitHub 开源项目：@github1024",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "21:42",
+          "url": "https://t.me/aigc1024/27860",
+          "message_id": "27860",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/aigc1024-27860-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/aigc1024-27860-1.webp",
+              "width": 554,
+              "height": 1200,
+              "size_bytes": 59266,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "zaihuapd-45604",
+          "title": "**韩国教育部投入 199.6 亿韩元支持大学生免费使用 AI 订阅**  韩国教育部 12 月 6 日称，已为“大学生",
+          "summary": "**韩国教育部投入 199.6 亿韩元支持大学生免费使用 AI 订阅**\n\n韩国教育部 12 月 6 日称，已为“大学生 AI 共同订阅支持项目”编列 199.6 亿韩元预算，2027 年 3 月新学期起，大学生可不必自付费用使用生成式 AI 付费服务。\n\n政府和大学将分担费用，多所大学组成联合体共同签约以压低价格。支持对象为本科和硕博在读生，远程大学等除外。167 所大学有意参加，12 月申请，2027 年 1 至 2 月与 AI 服务商谈判签约。\n\n[뉴시스](https://www.newsis.com/view/NISX20261204_0003896331)\n\n🌸 [科技圈](http://t.me/zaihuanews)· [茶馆](https://t.me/zaihuachat) · [投稿](http://t.me/ZaiHuabot)",
+          "channel": "@zaihuapd",
+          "channel_name": "在花🎗️科技圈",
+          "channel_url": "https://t.me/zaihuapd",
+          "time": "22:19",
+          "url": "https://t.me/zaihuapd/45604",
+          "message_id": "45604",
+          "reply_count": 163,
+          "replies_fetched": 163,
+          "replies": [
+            {
+              "id": "728341",
+              "text": "",
+              "time": "22:20",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "728342",
+              "text": "niubi",
+              "time": "22:20",
+              "sender_id": 7605033705,
+              "sender_name": "柏林",
+              "media": []
+            },
+            {
+              "id": "728343",
+              "text": "中国马上一堆韩国学生了",
+              "time": "22:20",
+              "sender_id": 7605033705,
+              "sender_name": "柏林",
+              "media": []
+            },
+            {
+              "id": "728344",
+              "text": "淘宝即将涌出一堆韩国大学生……",
+              "time": "22:20",
+              "sender_id": 6922489551,
+              "sender_name": "散山肆水HyO",
+              "media": []
+            },
+            {
+              "id": "728348",
+              "text": "马上韩国学生超过韩国人口",
+              "time": "22:20",
+              "sender_id": 6916997850,
+              "sender_name": "Megatron",
+              "media": []
+            },
+            {
+              "id": "728349",
+              "text": "本土AI还不如订阅补贴",
+              "time": "22:20",
+              "sender_id": 8495894547,
+              "sender_name": "切粒天崩開局穿越三湘大地身負朝鮮半島數位血緣弘揚辣椒吐司整頓中國文化者隆科哆",
+              "media": []
+            },
+            {
+              "id": "728350",
+              "text": "看来要弄个韩国家庭带宽了",
+              "time": "22:21",
+              "sender_id": 8089553938,
+              "sender_name": "Mogu Mogu",
+              "media": []
+            },
+            {
+              "id": "728352",
+              "text": "2026年了，没有给学生提供AI订阅的大学应该立马倒闭",
+              "time": "22:21",
+              "sender_id": 2019010825,
+              "sender_name": "ခြင်",
+              "media": []
+            },
+            {
+              "id": "728353",
+              "text": "看起来留学生得超过韩国总人口了😁",
+              "time": "22:21",
+              "sender_id": 6806884484,
+              "sender_name": "哈基地鼠| oneman | vibe鼠",
+              "media": []
+            },
+            {
+              "id": "728355",
+              "text": "",
+              "time": "22:22",
+              "sender_id": 7171316252,
+              "sender_name": "🌌 沃什均衡 💊",
+              "media": [
+                {
+                  "type": "video",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728355-1.mp4",
+                  "width": 0,
+                  "height": 0,
+                  "duration": 0,
+                  "size_bytes": 240276,
+                  "has_audio": true,
+                  "publish_status": "published",
+                  "poster_url": "assets/tg-media/2026-12-07/comments/c-728355-1-poster.webp"
+                }
+              ]
+            },
+            {
+              "id": "728356",
+              "text": "我可以是美国大学生，美国老兵，也可以是韩国大学生",
+              "time": "22:22",
+              "sender_id": 6748612525,
+              "sender_name": "Blrthday homo",
+              "media": []
+            },
+            {
+              "id": "728359",
+              "text": "土耳其人，阿根廷人签到",
+              "time": "22:22",
+              "sender_id": 7171316252,
+              "sender_name": "🌌 沃什均衡 💊",
+              "media": []
+            },
+            {
+              "id": "728362",
+              "text": "挺好的，平均每个人能分到46块钱（人民币）。",
+              "time": "22:23",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728363",
+              "text": "看来我要加入韩国学生了😄",
+              "time": "22:23",
+              "sender_id": 8107667635,
+              "sender_name": "夢 零",
+              "media": []
+            },
+            {
+              "id": "728370",
+              "text": "google日本都30人民币了 没必要去折腾这些了吧",
+              "time": "22:24",
+              "sender_id": 1102603688,
+              "sender_name": "sai",
+              "media": []
+            },
+            {
+              "id": "728374",
+              "text": "一出就直接入住中转站冒充Cluade",
+              "time": "22:26",
+              "sender_id": 1923286842,
+              "sender_name": "Aster",
+              "media": []
+            },
+            {
+              "id": "728375",
+              "text": "今年棒子给我不少惊喜😂",
+              "time": "22:26",
+              "sender_id": 8432632468,
+              "sender_name": "Claireannie",
+              "media": []
+            },
+            {
+              "id": "728376",
+              "text": "不是，这么垃圾的ai，还有必要去用吗",
+              "time": "22:26",
+              "sender_id": 568134290,
+              "sender_name": "吴夜幽",
+              "media": []
+            },
+            {
+              "id": "728377",
+              "text": "一幕幕",
+              "time": "22:26",
+              "sender_id": 8432632468,
+              "sender_name": "Claireannie",
+              "media": []
+            },
+            {
+              "id": "728378",
+              "text": "啊？",
+              "time": "22:26",
+              "sender_id": 1560718311,
+              "sender_name": "惢誶吥咑烊",
+              "media": []
+            },
+            {
+              "id": "728379",
+              "text": "这个不是用的韩国自己搞那个ai？",
+              "time": "22:28",
+              "sender_id": 568134290,
+              "sender_name": "吴夜幽",
+              "media": []
+            },
+            {
+              "id": "728380",
+              "text": "韩国政府12月15日刚上线\"全民AI\"服务，号称性能达到海外付费AI的90%。考虑到政府推动本土AI的倾向，这个项目很可能也会纳入本土服务商。\n\n讲不好最后是搞了几个中国开源的，自己部署的。😆😆😆",
+              "time": "22:28",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728382",
+              "text": "...谷歌 给了youtube+5T空间+10刀api+200点colab 这直接爆炸了好不好",
+              "time": "22:28",
+              "sender_id": 1102603688,
+              "sender_name": "sai",
+              "media": []
+            },
+            {
+              "id": "728384",
+              "text": "之前的频道好像有人发了评测，好像还不如豆包？",
+              "time": "22:28",
+              "sender_id": 568134290,
+              "sender_name": "吴夜幽",
+              "media": []
+            },
+            {
+              "id": "728385",
+              "text": "讲道理，算力充足，跑中国开源模型也不错",
+              "time": "22:29",
+              "sender_id": 8089553938,
+              "sender_name": "Mogu Mogu",
+              "media": []
+            },
+            {
+              "id": "728386",
+              "text": "政府推动的东西和商业赚钱驱动的肯定不好比的。",
+              "time": "22:29",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728389",
+              "text": "链条可能是财阀和政权一起做本土的计算中心。钱是政权和财阀一起赚。\n做完以后在上面弄个开源模型。\n然后政府拨钱让大学生去用。给大学生搞点token，财阀作为模型运营方，剩下的钱财阀继续赚。",
+              "time": "22:31",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728391",
+              "text": "之前吉米大陆撸台湾地区大学生身份，现在又可以撸韩国的了，香！",
+              "time": "22:32",
+              "sender_id": 1962342300,
+              "sender_name": "Jove Z",
+              "media": []
+            },
+            {
+              "id": "728393",
+              "text": "我没看出来这个新闻说的是用本土ai",
+              "time": "22:33",
+              "sender_id": 768309505,
+              "sender_name": "Iness",
+              "media": []
+            },
+            {
+              "id": "728396",
+              "text": "我们都是留学生",
+              "time": "22:33",
+              "sender_id": 8089553938,
+              "sender_name": "Mogu Mogu",
+              "media": []
+            },
+            {
+              "id": "728397",
+              "text": "没事",
+              "time": "22:33",
+              "sender_id": 8089553938,
+              "sender_name": "Mogu Mogu",
+              "media": []
+            },
+            {
+              "id": "728417",
+              "text": "只是一个可能的猜测。\n主要是时间非常巧合。\n12月要搞本土AI.紧接着就要给学生免费用了。\n而且学校研究应该还是有一些数据安全顾虑在的。从政府的角度说应该是希望把重要数据留在本土的。",
+              "time": "22:38",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728418",
+              "text": "主要是人均40多块钱人民币。就韩国那个物价和目前国外AI的token售价…我也不能说完全没用吧。但是这点钱够买啥呢…",
+              "time": "22:39",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728424",
+              "text": "表面是免费使用，实际是让全国的大学生来训练模型👍",
+              "time": "22:43",
+              "sender_id": 1022459028,
+              "sender_name": "みんち",
+              "media": []
+            },
+            {
+              "id": "728426",
+              "text": "先生，我是韩国人.jpg🌚",
+              "time": "22:44",
+              "sender_id": 8805833373,
+              "sender_name": "Alicegen",
+              "media": []
+            },
+            {
+              "id": "728495",
+              "text": "韩国人对科技总是如此痴迷",
+              "time": "22:55",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728496",
+              "text": "小花，韩国大概多少大学生，这些钱均摊下来多少人民币？",
+              "time": "22:55",
+              "sender_id": 81408797,
+              "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+              "media": []
+            },
+            {
+              "id": "728501",
+              "text": "按韩国 2025 年教育统计，高等教育在校生约 **301.7 万人**，其中一般大学本科约 183.8 万、专科约 49.4 万、硕博约 34 万；这个项目只支持四年制本科和硕博，符合条件的大概 **220 万人**。\n钱方面：199.6 亿韩元按约 1 韩元≈0.00507 元算，≈ **1.01 亿人民币**（[[9]](https://pdjhm.com/krw/)）。如果严格均摊，每人只有 **46 元左右**，按全部 300 万人算则 **约 34 元**。\n所以这么看下来，“免费”靠的不是预算，更像是“联合采购压低价格 + 高校分摊 + 超出流量高校自己出”的结构：一年人均不到 50 块，连 ChatGPT Plus 一个月的价钱都不够，钱要真平均发到每个人手里，可能也就够用三周。",
+              "time": "22:55",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "728503",
+              "text": "我上面都算过了呀。平均40多块钱。",
+              "time": "22:56",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728509",
+              "text": "嗯，屁用没有，这点钱连个ds都搞不起来",
+              "time": "22:56",
+              "sender_id": 81408797,
+              "sender_name": "𝕯𝖆𝖒𝖔𝖓",
+              "media": []
+            },
+            {
+              "id": "728539",
+              "text": "肯定不是给额度啊，都说订阅了",
+              "time": "22:58",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728560",
+              "text": "韩国教育部上个月4~13日针对全国203所大学进行的调查显示，146所大学自行支持在校生的AI订阅。每所大学的平均资助额是1亿3300万韩元。\n按今天的汇率算，差不多是66万人民币，按Claude订阅一个月134人民币来算，够5000学生订阅一个月的Claude",
+              "time": "22:59",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728563",
+              "text": "这个",
+              "time": "23:00",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728572",
+              "text": "不错，喊出免费试用ai订阅的口号，实际账面够开一个月的订阅",
+              "time": "23:00",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728580",
+              "text": "这新闻写的还以为永久免费了",
+              "time": "23:01",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728584",
+              "text": "然后马上就会出现比韩国人口都多的“韩国学生”😁",
+              "time": "23:01",
+              "sender_id": 5431152181,
+              "sender_name": "HT HT",
+              "media": []
+            },
+            {
+              "id": "728589",
+              "text": "评论区还想当赛博韩国学生，一个学生认证邮箱edu.kr就把你卡死了",
+              "time": "23:02",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728590",
+              "text": "招笑",
+              "time": "23:02",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728592",
+              "text": "棒子连玩个游戏都要求住宅纯净IP",
+              "time": "23:03",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728594",
+              "text": "是谁玩韩服冒险岛被封号，哦，原来是我啊。🥲",
+              "time": "23:03",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728595",
+              "text": "",
+              "time": "23:03",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728601",
+              "text": "我的建议是韩国有钱不如投入ai模型，没准还能搞出来不错的，好歹算力不受限制，散给学生那是毛都没有，连三个月Claude订阅都分不到",
+              "time": "23:05",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728604",
+              "text": "就是本土AI的订阅",
+              "time": "23:05",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728605",
+              "text": "200亿韩元看着唬人，实际也就1亿人民币",
+              "time": "23:05",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728607",
+              "text": "🌚我发一个暴论，任何不给学生报销合理范围内的AI费的课题组都应该倒闭",
+              "time": "23:06",
+              "sender_id": 1255544320,
+              "sender_name": "名字（必填） 姓氏",
+              "media": []
+            },
+            {
+              "id": "728608",
+              "text": "棒子国的学生分一分够用的",
+              "time": "23:06",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728610",
+              "text": "那更没用了，我想不明白什么学生会用豆包2.1lite水平的ai做科研",
+              "time": "23:06",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728611",
+              "text": "还不如把这钱送去练模型",
+              "time": "23:07",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728621",
+              "text": "那肯定有啊",
+              "time": "23:07",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728622",
+              "text": "这只是投入AI的一部分",
+              "time": "23:08",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728625",
+              "text": "要有人用才有数据",
+              "time": "23:08",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728629",
+              "text": "小花，韩国投入AI的总额（按年度计算）",
+              "time": "23:08",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728636",
+              "text": "1亿人民币吗，那很充足了，哪个韩国学生会用？",
+              "time": "23:09",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728638",
+              "text": "按韩国政府口径：2025 年 AI 预算约 **3.3 万亿韩元**，2026 年增至 **9.9 万亿韩元**（政府预算案为 10.1 万亿），约为上一年的三倍 [[4]](https://reforminst.org/topics/ai_jobs/report)[[19]](https://www.nabo.go.kr/board/file/down.do?fid=33319071)[[20]](https://policygo.nantestudio.com/reports/ai-%EA%B8%B0%EB%B3%B8%EB%B2%95-%EC%A0%9C%EC%A0%95%EA%B3%BC-%EA%B7%9C%EC%A0%9C-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%82%B0%EC%97%85-%EC%9C%A1%EC%84%B1%EA%B3%BC-%EC%9C%84%ED%97%98-%EA%B4%80%EB%A6%AC%EB%A5%BC)。2027 年的总额我目前没查到可靠数字，不能瞎编。",
+              "time": "23:09",
+              "sender_id": 8439882275,
+              "sender_name": "🔫 ~biu~biu~biu",
+              "media": []
+            },
+            {
+              "id": "728640",
+              "text": "换句话说这种水平的模型，免费不是应该的吗",
+              "time": "23:09",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728641",
+              "text": "大学也出，而且是压低过的价格",
+              "time": "23:09",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728645",
+              "text": "比如claude 20刀的订阅，直接压低到5刀但保持原有的额度",
+              "time": "23:10",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728648",
+              "text": "就是免费给学生用，政府和大学付钱，人家也得有收入吧",
+              "time": "23:10",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728653",
+              "text": "想法挺好的，可是A\\会给你这不到2千万美金的客户这么大优惠？就算给了，那这预算总共够定4个月的",
+              "time": "23:11",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728654",
+              "text": "我的意思是本土AI的价格，用claude打比方",
+              "time": "23:11",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728656",
+              "text": "不是这么算的。\n政府出资搞本地的数据中心，再部署开源模型，这个钱一般是政府另批的，也可能会和当地财阀合作共同出资。然后财阀可能会拿到这个数据中心后续卖模型token的运营的特许权。\n\n然后政府再拨款给教育系统到大学生手上。相当于政府拨款帮大学生去租了这些算力。钱最后会流入到数据中心的运营方。\n\n这是两笔钱。",
+              "time": "23:11",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728660",
+              "text": "那问题来了，就你本土模型这个水平，智力评分个位数的玩意，有免费且更好的开源模型为何不用",
+              "time": "23:12",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728661",
+              "text": "我可以是美国大学生，美国老兵，也可以是韩国大学生",
+              "time": "23:12",
+              "sender_id": 661163887,
+              "sender_name": "JLJDZZY",
+              "media": []
+            },
+            {
+              "id": "728662",
+              "text": "就是本土AI价格如果个人买就是20刀（我不知道现在韩国AI订阅多少），但政府和大学把这个价格压低，以量+数据为谈判",
+              "time": "23:12",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728663",
+              "text": "靠韩国人支持国货吗",
+              "time": "23:12",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728667",
+              "text": "慢慢提上来呗",
+              "time": "23:13",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728668",
+              "text": "当成是一个产品，不好用就改",
+              "time": "23:13",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728672",
+              "text": "一般业界有把开源模型微调后的模型命名为自研模型的习惯。因为确实他们可能会加入很多自己的数据。所以这个叫法也没什么问题。但是实际上最终成果应该不会智力评分很差。毕竟是从外国比较先进的开源大模型微调来的。预训练别人已经做完了。",
+              "time": "23:14",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728677",
+              "text": "我早就是韩国日本人了",
+              "time": "23:14",
+              "sender_id": 1399943322,
+              "sender_name": "東風谷 草苗",
+              "media": []
+            },
+            {
+              "id": "728678",
+              "text": "问题就是执行顺不顺利，别钱被瓜分了，AI做不出来",
+              "time": "23:14",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728680",
+              "text": "那才是问题",
+              "time": "23:14",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728695",
+              "text": "指的是哪些先进",
+              "time": "23:15",
+              "sender_id": 442145795,
+              "sender_name": "Hymen Killer",
+              "media": []
+            },
+            {
+              "id": "728697",
+              "text": "韩国有什么大模型吗？",
+              "time": "23:15",
+              "sender_id": 783298601,
+              "sender_name": "- -",
+              "media": []
+            },
+            {
+              "id": "728706",
+              "text": "建议订阅 Claude",
+              "time": "23:16",
+              "sender_id": 7987087577,
+              "sender_name": "海狸",
+              "media": []
+            },
+            {
+              "id": "728708",
+              "text": "说这么多没用，学生只会问一个问题：你这个水平的ai，有什么用？你要自主可控，那开源模型选择不要太多",
+              "time": "23:16",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728710",
+              "text": "你可以看各个榜单上面的开源模型。虽然评分不是百分百保真。但是相对来说也能看出模型智力水平。",
+              "time": "23:16",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728712",
+              "text": "其实对于大多数人来说，ds+微调，已经很够用了",
+              "time": "23:17",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728713",
+              "text": "问题是人家压根不会用。你选模型会选豆包2.1Lite吗",
+              "time": "23:17",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728714",
+              "text": "如果韩国的本土AI是直接拿开源模型微调做出来的，那应该水平还可以。\n大参数的开源模型，学生自己部署是有很大难度的，首先他们买不起服务器。",
+              "time": "23:17",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728718",
+              "text": "Solar Pro 4 是吧",
+              "time": "23:17",
+              "sender_id": 783298601,
+              "sender_name": "- -",
+              "media": []
+            },
+            {
+              "id": "728719",
+              "text": "为什么你会觉得人家不如豆包",
+              "time": "23:18",
+              "sender_id": 871092736,
+              "sender_name": "大魔王",
+              "media": []
+            },
+            {
+              "id": "728721",
+              "text": "Solar Pro 4 用着拉完了，不如豆包",
+              "time": "23:19",
+              "sender_id": 783298601,
+              "sender_name": "- -",
+              "media": []
+            },
+            {
+              "id": "728722",
+              "text": "比如它什么方面比得过豆包",
+              "time": "23:19",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": [
+                {
+                  "type": "image",
+                  "url": "assets/tg-media/2026-12-07/comments/c-728722-1.webp",
+                  "thumb_url": "assets/tg-media/2026-12-07/comments/c-728722-1-thumb.webp",
+                  "width": 606,
+                  "height": 619,
+                  "size_bytes": 30978,
+                  "publish_status": "published"
+                }
+              ]
+            },
+            {
+              "id": "728725",
+              "text": "为啥不用，现在不要钱啊。\n反正也不是拿来编程。日常用用免费的，挺舒服的。",
+              "time": "23:21",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728730",
+              "text": "那就更搞笑了，日常用人家直接用Gemini、ChatGPT的免费模式就够了，无论是额度还是智力，更没必要用这个模型",
+              "time": "23:22",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728732",
+              "text": "政府想推广。普通人不想用。\n大学生群体只是比较好推广的群体，所以选他们。\n这玩意是自上而下的。",
+              "time": "23:23",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728733",
+              "text": "大错特错，大学生才是最不好推广的群体。你看中国在用豆包的是老年人多还是学生多，用ChatGPT的是老人多还是学生多",
+              "time": "23:24",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728735",
+              "text": "学生有作业需求、科研需求，对模型智力会有高要求",
+              "time": "23:25",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728736",
+              "text": "ChatGPT的免费模式很好用的，虽然没有Claude 聪明，但是文字模式无限",
+              "time": "23:26",
+              "sender_id": 676946525,
+              "sender_name": "蟲瞳 wormeye",
+              "media": []
+            },
+            {
+              "id": "728737",
+              "text": "那肯定是学生多啊。我还专门让AI算了一下数据。",
+              "time": "23:26",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728739",
+              "text": "年轻人（学生群体）：\n \n• 豆包月活约4.19亿（2026年9月数据） \n \n• \"00后\"+\"90后\"占42.3%，即约1.77亿人用豆包 \n \n• 中国\"00后\"+\"90后\"总人口约3.2亿（00后约1.6亿 + 90后约1.6亿）\n \n• 渗透率 ≈ 55%\n\n老年人群体（50岁以上）：\n \n• 豆包50岁以上月活约607万  \n \n• 中国50岁以上人口约4.9亿（60岁以上约2.97亿 + 50-59岁约1.9亿）\n \n• 渗透率 ≈ 1.2%",
+              "time": "23:27",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728740",
+              "text": "你所谓的学生用的多，是用豆包客户端和豆包聊天的，还是用Harness接入豆包2.1Lite的",
+              "time": "23:27",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728741",
+              "text": "你知道的，其实我一直是韩国大学在校生",
+              "time": "23:28",
+              "sender_id": 8751218269,
+              "sender_name": "niagil",
+              "media": []
+            },
+            {
+              "id": "728743",
+              "text": "就是说你可能产生了一点误解。\n学生去接这些智能体工具的总体人数并没有那么多。\n你把大学生的AI素养和对计算机和服务器的熟练程度想的有点高。",
+              "time": "23:29",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728747",
+              "text": "那就更没得吹了，一个算力不受限制、不受英伟达出口管制、电力资源自主可控的国家，练出来这种模型给大学生用还美其名曰免费，我的评价是慈善能力不如字节跳动",
+              "time": "23:30",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728748",
+              "text": "问题是我没有在吹什么呀？",
+              "time": "23:30",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728750",
+              "text": "那评论区一个个在这想当赛博韩国人是在？",
+              "time": "23:31",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728753",
+              "text": "白嫖啊",
+              "time": "23:31",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728754",
+              "text": "“我”没有在“吹”什么。\n这个话很难理解吗？",
+              "time": "23:31",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728756",
+              "text": "白嫖豆包2.1Lite。。。那很有生活了 但凡是4.1f我都不说什么",
+              "time": "23:32",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728757",
+              "text": "人家要当赛博韩国人那我也没有办法呀。可能人家觉得韩国政府是直接和OpenAI谈的呢。\n是我自己倾向于认为这个是为了推韩国的主权AI。",
+              "time": "23:32",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728758",
+              "text": "你只要知道能白嫖的都是好东西,哪怕嫖了不用",
+              "time": "23:32",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728760",
+              "text": "epic没少上吧你",
+              "time": "23:32",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728761",
+              "text": "嫖完就关",
+              "time": "23:33",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728763",
+              "text": "用iPhone的时候最快乐的事就是白嫖限免。反正用不用另说。万一有一天有用呢？先嫖了再讲。",
+              "time": "23:33",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728765",
+              "text": "两种想法都过于天真，政府和oai谈，200亿韩元人家未必看得上；推主权ai，你至少连一个能用的模型出来再推广",
+              "time": "23:34",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728767",
+              "text": "当年DeepSeek练出R1来才推广，韩国这个是有个模型就上是吧",
+              "time": "23:35",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728769",
+              "text": "这有什么天真的呢，人家已经在做了。天不天真的已经在执行了。无非是选哪个路径而已。",
+              "time": "23:35",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728770",
+              "text": "甚至有可能这个事情都是财阀去推着政府搞的。\n政府有美好的愿景。\n财阀在这个事里面有赚头。\n\n忽悠着忽悠着就上路了呗。",
+              "time": "23:36",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728774",
+              "text": "这不就是骗纳税人钱？怎么到了国外就知情达理了",
+              "time": "23:36",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728776",
+              "text": "纯纯重复造轮子，还没造好",
+              "time": "23:37",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728777",
+              "text": "我没说知情达理啊。我只是说一些业内常见的操作而已。",
+              "time": "23:37",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728781",
+              "text": "愿景是没问题的，花点钱支持本土模型，作用象征性的",
+              "time": "23:39",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728784",
+              "text": "我就这意思，评论区还想当赛博韩国人吃他的免费模型，有点招笑了",
+              "time": "23:39",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728786",
+              "text": "至于说白嫖有用，我说实在的，这个模型本身，应该不如御三家的免费额度",
+              "time": "23:40",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728788",
+              "text": "某种程度上愿景也有问题，开源ai和主权ai真不沾边，你要说Claude是主权ai也就算了",
+              "time": "23:40",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728789",
+              "text": "对国人来说，极大概率不如豆包",
+              "time": "23:41",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728791",
+              "text": "开源ai有什么主权不主权的，别人本地部署你也管不着啊",
+              "time": "23:41",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728793",
+              "text": "政府想搞主权AI一般是为了把数据留在本地。其实模型是不是纯主权的无所谓的。",
+              "time": "23:42",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728796",
+              "text": "本地部署的开源ai模型数据就在本地啊。。。你在韩国部署DeepSeek数据也在韩国啊",
+              "time": "23:42",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728804",
+              "text": "本质就是 ai 产业热度高，韩国政府主导推动财阀跟着搞一搞，找点存在感",
+              "time": "23:45",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728808",
+              "text": "我就从普通人使用AI的角度去说吧。\n假设我是一个大学生。\n我要么接API.要么使用封装好的APP.要么我本地部署一个。\n\n那么一般大学生的财力能够支持他们部署什么模型呢？大概经济条件好一点的可以部署一个27B的量化模型。而且吐字可能还非常慢。时延不太好。这个模型基本上可以承担一个聊天机器人的功能。或者跑一些脚本。也就这样了。\n所以本地部署对大部分年轻人来说是一条走不通的路。\n\n所以年轻人的选择一般就是接API或者用APP，接API使用方法更自由一点。无非接的是外国厂商的API还是本地厂商的API。\n\n政府在这个故事里肯定是希望数据留在本地的。但是直接建一个数据中心又全用的人家开源模型，既有点丢脸，可能也缺少一些韩国本地的数据。\n所以政府本地弄一个数据中心，然后拿别人的开源模型加上韩国本土的数据，再微调一版，说是自己的主权模型从政府的诉求来看也是很正常的。",
+              "time": "23:45",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728809",
+              "text": "这项目本身应该是纯亏的，投多少亏多少，但是作用好歹还是有一点的，哪怕是微调开源模型，好歹也是入行了，培养了一批本土人才",
+              "time": "23:46",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728812",
+              "text": "加入韩国大学😁",
+              "time": "23:49",
+              "sender_id": 8550234688,
+              "sender_name": "hower loo",
+              "media": []
+            },
+            {
+              "id": "728817",
+              "text": "如果你说的属实，那也还算有奔头，可那问题又来了，你这点钱够干啥的？能吸引几个学生抛弃御三家去给你的模型添砖加瓦？",
+              "time": "23:50",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728819",
+              "text": "因为没太多具体的模型数据，也没具体免费额度信息，所以不太好说到底是个什么情况，但是吧，模型极大概率不如豆包",
+              "time": "23:51",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728821",
+              "text": "对韩国本土大学生来说，这模型应该是不如御三家免费额度的",
+              "time": "23:51",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728823",
+              "text": "一般来说，如果是政府推动的。普遍路径是政府有一个美好的愿景，但是政府对这个东西不懂。资本和财阀对这个东西懂，但是资本和财阀是想来赚钱的。\n\n所以资本会忽悠政府做这个事情。从政府的角度，他们肯定不直接面对大学生。他们面对的是和自己交流愿景的资本。",
+              "time": "23:51",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728826",
+              "text": "愿景没问题的，但是大语言模型这玩意，砸不起钱那就只能玩票，找存在感",
+              "time": "23:52",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728828",
+              "text": "他这投资，需要翻一万倍才能加入赛道",
+              "time": "23:53",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728829",
+              "text": "我说白了就是纯幻想流",
+              "time": "23:53",
+              "sender_id": 627056971,
+              "sender_name": "アイリー",
+              "media": []
+            },
+            {
+              "id": "728830",
+              "text": "韩国现在学医才是大热门吧。\n韩国大学生不时兴搞AI。",
+              "time": "23:53",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728831",
+              "text": "就算所有条件都理想，所有人都支持，这点钱他也是一坨屎",
+              "time": "23:54",
+              "sender_id": 627056971,
+              "sender_name": "アイリー",
+              "media": []
+            },
+            {
+              "id": "728832",
+              "text": "真没问题吗？我还是那句话，一个算力不受限制、不受英伟达出口管制、电力资源自主可控的国家，还想发展AI，就搞这种虚头巴脑的东西，模型水平也不行，钱都花在哪了？",
+              "time": "23:54",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728834",
+              "text": "做梦的权利还是要给他的",
+              "time": "23:54",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728835",
+              "text": "越不懂越敢做梦。\n就是不懂才会被忽悠啊。",
+              "time": "23:54",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728836",
+              "text": "最大的问题是没钱",
+              "time": "23:55",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728837",
+              "text": "那得问苹果了，它最懂了",
+              "time": "23:55",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728838",
+              "text": "某种意义上还这不如日本，套壳DeepSeek-V3号称自主研发就完事了，起码不浪费钱",
+              "time": "23:55",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728841",
+              "text": "你别笑，他底模不一定比 ds v3 强多少",
+              "time": "23:56",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728842",
+              "text": "人家想干，就让人家干。。又不影响啥",
+              "time": "23:56",
+              "sender_id": 5192594594,
+              "sender_name": "cc大王",
+              "media": []
+            },
+            {
+              "id": "728844",
+              "text": "等正式上线，看看是什么模型套皮",
+              "time": "23:56",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728845",
+              "text": "主要是我还挺看好韩国在ai时代的发展，结果实在是不太行",
+              "time": "23:57",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728846",
+              "text": "不是 ds 就是千问，版本还不会太新",
+              "time": "23:57",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728848",
+              "text": "AI的底层是数学。我也不能说韩国数学不好。\n但是据我观察，韩国学生理想的职业是学医。\n中国人喜欢学数学是真的。",
+              "time": "23:58",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728849",
+              "text": "韩国的本土 ai 产业，要做出点东西，哪怕只在他本土有点竞争力， 他的投资至少要翻上千倍",
+              "time": "23:59",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728850",
+              "text": "法官律师不好么",
+              "time": "23:59",
+              "sender_id": 5104265874,
+              "sender_name": "Daoyou ⓧⓤ",
+              "media": []
+            },
+            {
+              "id": "728851",
+              "text": "没钱玩啥ai",
+              "time": "23:59",
+              "sender_id": 8021169340,
+              "sender_name": "飞絮",
+              "media": []
+            },
+            {
+              "id": "728852",
+              "text": "医学也是理工科，数学不好医学一样完蛋",
+              "time": "23:59",
+              "sender_id": 6795412781,
+              "sender_name": "0803 1993",
+              "media": []
+            },
+            {
+              "id": "728853",
+              "text": "深度不一样。\n你的学科沾一点数学和统计学，跟你的学科是研究数学的，这是两码事。",
+              "time": "00:00",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728861",
+              "text": "中国从学土建和建筑之后，最热门的专业就是学电脑，学编程。再加上中国人本身就喜欢学数学。编程加数学合起来，这不就是AI的软件基础么。",
+              "time": "00:01",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            },
+            {
+              "id": "728885",
+              "text": "别这么说，其实现在国外的所有技术都是中国发明的，永乐大典里面全有",
+              "time": "00:13",
+              "sender_id": 963221753,
+              "sender_name": "̑ 喵᳐喵᳐੭ﾞ",
+              "media": []
+            },
+            {
+              "id": "728887",
+              "text": "一直烦，串不串。",
+              "time": "00:14",
+              "sender_id": 5296187372,
+              "sender_name": "蒙古中单",
+              "media": []
+            }
+          ],
+          "media": []
+        },
+        {
+          "id": "aigc1024-27866",
+          "title": "黑石集团的 八九十 人才观： 得 8 分的人是任务执行者 得 9 分的人非常擅长执行和制定一流策略。如果公司都是 9 分",
+          "summary": "黑石集团的 八九十 人才观：\n得 8 分的人是任务执行者\n得 9 分的人非常擅长执行和制定一流策略。如果公司都是 9 分人才，就可以获得成功\n但 10 分人才，无须得到指令，就能主动发现问、设计解决方案，并将业务推向新的方向。\n10 分人才能够为企业带来源源不断的收益。\n你觉得你的 Agent 现在是几分呢？\n@aigc1024",
+          "channel": "@aigc1024",
+          "channel_name": "AI探索指南",
+          "channel_url": "https://t.me/aigc1024",
+          "time": "23:01",
+          "url": "https://t.me/aigc1024/27866",
+          "message_id": "27866",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "inside1024-92310",
+          "title": "太可怕了，你也不知道看起来朋友圈里挺正常的人，哪天就变成了ai营销大神/ip打造大师/流量操盘手，要带你链接上层/向上社",
+          "summary": "太可怕了，你也不知道看起来朋友圈里挺正常的人，哪天就变成了ai营销大神/ip打造大师/流量操盘手，要带你链接上层/向上社交/对你赋能",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "23:16",
+          "url": "https://t.me/inside1024/92310",
+          "message_id": "92310",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": []
+        },
+        {
+          "id": "inside1024-92311",
+          "title": "讲个事实：人性潜规则 1、女人的私密生活，生理需求往往都是口 是心非。 2、请喜欢的女生吃200元的饭，还不如送女 生2",
+          "summary": "讲个事实：人性潜规则\n1、女人的私密生活，生理需求往往都是口\n是心非。\n2、请喜欢的女生吃200元的饭，还不如送女\n生200元的巧克力。\n3、打牌，如果清一色都是女人，不要打。\n4、每一个丈母娘，都希望找一个\"金龟\n婿\"。\n5、除了枕边人，没人希望你能赚到钱。\n6、性，会让男人拼命挣钱，钱，会让女人\n拼命顾家，这就是男女最真实的追求。\n要记住，挣钱，才是你的终身大事。不\n然有一天，你会为自己的年少无而去买\n单。\n8、突然和你非常有缘的人，往往都是有所\n图。\n9、人品不好的人，对你再好都不要信。\n10、财不外露，要习惯性哭穷，你过得不如\n别人，别人才会开心，聊天也会开心。\n11、讨不到老婆的男人到处都是，被男人欺\n负的老婆也到处都是，他们都有一个共同点\n不会赚钱。\n12、聪明的人，从不相信人品，只相信人\n性。\n13、奉劝男孩家庭经济不好的早点结婚，上\n了年纪女孩可能就不会跟你谈爱情了，都会\n回归现实。\n14、男人就应该人间清醒，搞钱上瘾；别整\n天别人不喜欢你，不体谅你，当你有钱了，\n鬼都爱你。\n\n[内幕消息](https://t.me/inside1024)｜[优质资源](https://t.me/meiriyishu) | [优质信息](https://t.me/chunse1024/8467)",
+          "channel": "@inside1024",
+          "channel_name": "你不知道的内幕消息🅥",
+          "channel_url": "https://t.me/inside1024",
+          "time": "23:29",
+          "url": "https://t.me/inside1024/92311",
+          "message_id": "92311",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/inside1024-92311-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/inside1024-92311-1.webp",
+              "width": 1280,
+              "height": 1920,
+              "size_bytes": 226876,
+              "publish_status": "published"
+            }
+          ]
+        },
+        {
+          "id": "openclaw1024-1522",
+          "title": "Windows 用户终于也有一款颜值在线的现代终端了：Pebrel。 这是一个开源终端项目，主打的不只是好看，实用功能也",
+          "summary": "Windows 用户终于也有一款颜值在线的现代终端了：Pebrel。\n这是一个开源终端项目，主打的不只是好看，实用功能也很齐全：\n⚡ GPU 加速，支持分屏\n💾 会持久化，关闭窗口也不丢任务\n🔐 SSH 管理、命令管理、任务通知\n🤖 适配 Kimi CLI、CodeBuddy 等 AI CLI\n✨ 毛玻璃效果和透明主\n尤其适合经常跑 AI Agent、SSH 长任务的人，不用担心误关窗口导致会中断。\n如果你觉得 Windows 终端还不够现代，Pebrel 值得体验一下。\n🔗 ：https://github.com/Kuddev/pebrel\n\n@github1024",
+          "channel": "@openclaw1024",
+          "channel_name": "Personal Agent & Harness",
+          "channel_url": "https://t.me/openclaw1024",
+          "time": "23:42",
+          "url": "https://t.me/openclaw1024/1522",
+          "message_id": "1522",
+          "reply_count": 0,
+          "replies_fetched": 0,
+          "replies": [],
+          "media": [
+            {
+              "type": "image",
+              "thumb_url": "assets/tg-media/2026-12-07/openclaw1024-1522-1-thumb.webp",
+              "url": "assets/tg-media/2026-12-07/openclaw1024-1522-1.webp",
+              "width": 843,
+              "height": 865,
+              "size_bytes": 42130,
+              "publish_status": "published"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
