@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>🤖 AI 日报</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #060814;
+    color: #e8eaf0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+}
+
+a { color: #9ecca0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-wrap {
+    width: 100%;
+    max-width: 860px;
+    padding: 48px 40px 80px;
+}
+
+.hero {
+    padding-bottom: 36px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hero-vol { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #30d498; margin-bottom: 10px; }
+.hero-title { font-size: 38px; font-weight: 800; line-height: 1.15; color: #fff; margin-bottom: 10px; }
+.hero-date { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; }
+.hero-stats { display: flex; gap: 28px; }
+.stat-item { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; color: #fff; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section { margin-bottom: 40px; }
+.section-head {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-num { font-size: 28px; font-weight: 800; color: #30d498; line-height: 1; }
+.section-title { font-size: 18px; font-weight: 700; color: #fff; }
+.section-count {
+    margin-left: auto; font-size: 12px; font-weight: 600; color: #6ea0ff;
+    background: rgba(110,160,255,0.12); padding: 2px 10px; border-radius: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 10px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.card:hover { border-color: rgba(48,212,152,0.25); background: rgba(48,212,152,0.03); }
+
+.card-title {
+    font-size: 15px; font-weight: 700; color: #fff;
+    margin-bottom: 8px; line-height: 1.5;
+}
+.card-title a { color: inherit; }
+.card-title a:hover { color: #30d498; text-decoration: none; }
+
+.card-summary {
+    font-size: 14px; color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+}
+.card-summary p { margin-bottom: 6px; }
+.card-summary p:last-child { margin-bottom: 0; }
+
+.card-meta { margin-top: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.source-tag {
+    font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.06); padding: 2px 8px; border-radius: 4px;
+    white-space: nowrap;
+}
+.source-text { font-size: 11px; color: rgba(255,255,255,0.3); }
+
+pre { background: rgba(0,0,0,0.4); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 13px; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 0.88em; }
+p code { background: rgba(48,212,152,0.1); color: #7ed8a6; padding: 1px 6px; border-radius: 4px; }
+
+.footer {
+    text-align: center; font-size: 12px; color: rgba(255,255,255,0.2);
+    padding: 30px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-wrap { padding: 28px 20px 60px; }
+    .hero-title { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<div class="main-wrap">
+    <div class="hero">
+        <div class="hero-vol">VOL.20261208</div>
+        <h1 class="hero-title">🤖 AI 日报</h1>
+        <div class="hero-date">2026年12月08日 · 星期二 · 6 个板块 · 15 条内容</div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">15</span><span class="stat-label">条内容</span></div>
+            <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">个板块</span></div>
+        </div>
+    </div>
+
+    <div class="section"><div class="section-head"><span class="section-num">01</span><span class="section-title">⚡ 精选快讯</span><span class="section-count">3 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://allenai.org/blog/weather-downscaling" target="_blank">Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Ai2 / Allen Institute for AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/adocomplete/status/2129993310014222790" target="_blank">Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/Muse/status/2129940740986098044" target="_blank">Muse 智能体上线欧盟 27 国</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Muse（Meta 个人智能体官方号） (@Muse)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">02</span><span class="section-title">模型发布/更新</span><span class="section-count">1 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/AntLingAGI/status/2129983905034100982" target="_blank">蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型</a></div>
+  <div class="card-summary"><p>蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">蚂蚁百灵 (@AntLingAGI)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">03</span><span class="section-title">产品发布/更新</span><span class="section-count">2 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank">GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一</a></div>
+  <div class="card-summary"><p>GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。</p></div>
+  <div class="card-meta"><span class="source-tag">GitHub Blog</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.goodfire.com/research/kimi-k3-1-monitors" target="_blank">Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统</a></div>
+  <div class="card-summary"><p>Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。</p></div>
+  <div class="card-meta"><span class="source-tag">Goodfire Research（网页）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">04</span><span class="section-title">行业动态</span><span class="section-count">4 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw" target="_blank">AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元</a></div>
+  <div class="card-summary"><p>作者梳理了近期AI与密码学危机的完整时间线。</p></div>
+  <div class="card-meta"><span class="source-tag">公众号</span><span class="source-text">数字生命卡兹克</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" target="_blank">Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶</a></div>
+  <div class="card-summary"><p>TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。</p></div>
+  <div class="card-meta"><span class="source-tag">TechCrunch</span><span class="source-text">AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/" target="_blank">OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录</a></div>
+  <div class="card-summary"><p>OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。</p></div>
+  <div class="card-meta"><span class="source-tag">TechCrunch</span><span class="source-text">AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem" target="_blank">Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章</a></div>
+  <div class="card-summary"><p>Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。</p></div>
+  <div class="card-meta"><span class="source-tag">Suno</span><span class="source-text">Blog（网页）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">05</span><span class="section-title">论文研究</span><span class="section-count">2 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people" target="_blank">英国 AISI 总结 AI 系统影响人类能力的研究发现</a></div>
+  <div class="card-summary"><p>英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。</p></div>
+  <div class="card-meta"><span class="source-tag">英国 AI Security Institute</span><span class="source-text">Blog（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/research/social-science-rct" target="_blank">Anthropic 随机对照试验：Claude Code 能否加速社会科学研究</a></div>
+  <div class="card-summary"><p>Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。</p></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Research（发表成果 · 网页）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">06</span><span class="section-title">技巧与观点</span><span class="section-count">3 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://openrouter.ai/blog/insights/deepseek-vs-claude/" target="_blank">OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量</a></div>
+  <div class="card-summary"><p>OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。</p></div>
+  <div class="card-meta"><span class="source-tag">OpenRouter</span><span class="source-text">Announcements（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents" target="_blank">Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法</a></div>
+  <div class="card-summary"><p>Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。</p></div>
+  <div class="card-meta"><span class="source-tag">Claude</span><span class="source-text">Blog（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/poteto/status/2130046873268334977" target="_blank">Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单</a></div>
+  <div class="card-summary"><p>Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)</span></div>
+</div></div>
+
+    <div class="footer">AI 日报 · 自动生成</div>
+</div>
+
+</body>
+</html>
