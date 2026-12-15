@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TG 频道日报</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #060814;
+    color: #e8eaf0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+}
+
+a { color: #6ea0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-wrap {
+    width: 100%;
+    max-width: 860px;
+    padding: 48px 40px 80px;
+}
+
+.hero {
+    padding-bottom: 36px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hero-vol { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #6ea0ff; margin-bottom: 10px; }
+.hero-title { font-size: 38px; font-weight: 800; line-height: 1.15; color: #fff; margin-bottom: 10px; }
+.hero-date { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; }
+.hero-stats { display: flex; gap: 28px; }
+.stat-item { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; color: #fff; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section { margin-bottom: 40px; }
+.section-head {
+    display: flex; align-items: baseline; gap: 16px;
+    margin-bottom: 20px; padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-num { font-size: 28px; font-weight: 800; color: rgba(255,255,255,0.25); line-height: 1; }
+.section-title { font-size: 17px; font-weight: 700; color: #fff; }
+.section-count {
+    margin-left: auto; font-size: 11px; font-weight: 600; color: #6ea0ff;
+    background: rgba(110,160,255,0.12); padding: 2px 8px; border-radius: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px; padding: 18px 22px; margin-bottom: 12px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.card:hover { border-color: rgba(110,160,255,0.3); background: rgba(110,160,255,0.04); }
+
+.card-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.channel-tag {
+    font-size: 12px; font-weight: 600; color: #fff;
+    background: rgba(110,160,255,0.25); padding: 2px 8px; border-radius: 20px; white-space: nowrap;
+}
+.time-tag { font-size: 12px; color: rgba(255,255,255,0.35); }
+
+.card-title {
+    font-size: 15px; font-weight: 700; color: #fff;
+    margin-bottom: 8px; line-height: 1.5;
+}
+.card-title a { color: inherit; }
+.card-title a:hover { color: #6ea0ff; text-decoration: none; }
+
+.card-summary {
+    font-size: 14px; color: rgba(255,255,255,0.6);
+    line-height: 1.8;
+}
+.card-summary p { margin-bottom: 6px; }
+.card-summary p:last-child { margin-bottom: 0; }
+
+.card-footer {
+    margin-top: 10px; display: flex; align-items: center;
+    gap: 12px; flex-wrap: wrap;
+}
+.source-link { font-size: 12px; color: rgba(255,255,255,0.35); }
+.source-link::before { content: "🔗 "; }
+.channel-links { margin-left: auto; font-size: 11px; color: rgba(255,255,255,0.25); }
+.channel-links a { color: rgba(255,255,255,0.3); margin-right: 6px; }
+.channel-links a:hover { color: #6ea0ff; }
+
+.brief-text { font-size: 15px; color: rgba(255,255,255,0.75); line-height: 1.7; }
+
+pre { background: rgba(0,0,0,0.4); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 13px; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 0.88em; }
+p code { background: rgba(110,160,255,0.1); color: #9ec5ff; padding: 1px 6px; border-radius: 4px; }
+
+.footer {
+    text-align: center; font-size: 12px; color: rgba(255,255,255,0.2);
+    padding: 30px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-wrap { padding: 28px 20px 60px; }
+    .hero-title { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<div class="main-wrap">
+    <div class="hero">
+        <div class="hero-vol">VOL.20261216</div>
+        <h1 class="hero-title">TG 频道日报</h1>
+        <div class="hero-date">2026年12月16日 · 星期三 · 8 个频道 · 81 条内容</div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">81</span><span class="stat-label">条内容</span></div>
+            <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">个频道</span></div>
+        </div>
+    </div>
+
+    <div class="section"><div class="section-head"><span class="section-num">01</span><span class="section-title">TG 频道精选</span><span class="section-count">81 条</span></div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">01:17</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28180)" target="_blank">我估计接下来那几个傻逼中文AI podcast要轮番邀请孙俊涵同学上节目尬聊三个小时了</a></div>
+  <div class="card-summary"><hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28180)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28180">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">01:26</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45770)" target="_blank">🤖 **谷歌 Gemini 应用上线 Gemini 智能体和持续对话功能**</a></div>
+  <div class="card-summary"><p>谷歌为 Gemini 应用新增“Gemini agent”，将其定位为可持续、会主动发消息的对话助手。用户可从侧边栏新增的 Agent 标签页进入，连续提问、分配任务并接续已有线程，也支持 Gemini Live。</p>
+<p>该功能今日起在澳大利亚、加拿大、韩国和美国上线，覆盖 Web、Android、iOS、macOS 和 Windows，所有用户可免费使用；谷歌计划明年初扩展至更多国家。它可调用 Gmail、日历、Drive 等第一方应用，并在美国支持网页浏览、打电话和通过 Google Pay 代购，发送消息或完成购买等关键操作需一键或语音批准。</p>
+<p><a href="https://9to5google.com/2026/12/14/gemini-app-agent/">9to5Google</a>｜<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45770)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45770">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">01:28</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28181)" target="_blank">当正常思维正常说成为稀有品时，就只能刷AI短剧了</a></div>
+  <div class="card-summary"><p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28181)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28181">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">01:38</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28182)" target="_blank">AI让我们重回逝去的年代， Astra6.3只是开始，我们还将看到更多逝去的回忆！ 1899-北京</a></div>
+  <div class="card-summary"><p>写真花絮系列 @xiezhenhuaxu</p>
+<p>优秀設計分享 @jiaohusheji</p>
+<p>出海🚢&amp;自媒体运营秘籍 @yunying23</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28182)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28182">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">01:48</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28183)" target="_blank">卧槽，OpenAI只认黑人的命是命，亚裔和白人的命都不是命！你搞的AI就是这么邪恶吗？Sam Altman！</a></div>
+  <div class="card-summary"><p>美女写真套图-每日更新 @beautyggg</p>
+<p>副业赚钱探索指南 @text1024</p>
+<p>星辰观察站 @web2star</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28183)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28183">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">03:11</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45771)" target="_blank">**OpenAI 推出 Skydive，称 ChatGPT 操控电脑速度提升至 17 倍**</a></div>
+  <div class="card-summary"><p>OpenAI 正在向 ChatGPT macOS 桌面应用推送名为 Skydive 的升级，称其可代用户操作电脑，点击应用、编辑文件并在浏览器中工作，速度可达此前能力的 17 倍。该功能基于 GPT-6.1 Terra 模型，可接收屏幕实时视频并处理语音，在 OSWorld 2.1 评测中完成任务约需 2 分钟，旧方案为 11 分钟。</p>
+<p>Skydive 会以屏幕叠加文字、绘图和标注提示操作，执行发消息或永久删除文件等动作前会请求许可；OpenAI 称其捕获的图像、视频和音频不会被存储或保留，但若安全机制标记风险，可能保存交互转录或操作记录。该功能面向所有 Pro 用户（欧洲经济区、瑞士和英国除外）及商业高级版用户推出。</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">The Verge</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45771)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45771">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">03:12</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92930)" target="_blank">中国传媒大学艺术学</a></div>
+  <div class="card-summary"><p>讲《滕王阁序》背后不为人知的故事</p>
+<p>王勃要是活到60岁，在座的各位都得哭。经典诗句背不完，根本背不完。</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92930)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92930">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">03:32</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27711)" target="_blank">在土运时代，物质是核心，人是被物化的，人们用你拥有多少钱，来定义你是谁，而在火运时代，人是核心，物质只是附属!!</a></div>
+  <div class="card-summary"><p>人们看你这个人本身的“场”有多大，你的形象、你的健康、你的审美、你的谈吐、你的认知，这些“虚”的东西，反而变成了最值钱的硬通货!!!</p>
+<p>所以，当你手里有了底牌(钱)，你最该做的，不是去跟别人比谁的数字更大，而是赶紧去把自己的形象拉满，去把身材练好，去把认知提升，去学会怎么舒服地跟人交流!!</p>
+<p>在火运里，一个全维度的强人，走到哪里都是吸铁石，她不仅能吸引到优质的人脉，还能吸引到更多的财富，而一个满脑子只有钱的单维暴发户，只会被时代慢慢边缘化!!!!</p>
+<p>写真花絮系列 @xiezhenhuaxu</p>
+<p>优秀設計分享 @jiaohusheji</p>
+<p>出海🚢&amp;自媒体运营秘籍 @yunying23</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27711)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27711">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">03:42</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27712)" target="_blank">上班摸鱼，摸出了财富自由的3个大佬：</a></div>
+  <div class="card-summary"><p>1，鲁锦，农行四川分行管服务器</p>
+<p>摸鱼，1999年底手搓windows优化大师（鲁大师）</p>
+<p>注册费5块，3个月后收入10万；自由了！</p>
+<p>2，张小龙，在广州系统集成公司上班</p>
+<p>摸鱼，1997年手搓Foxmail，免费，积累海量用户</p>
+<p>500万美元卖给腾讯，顺带去给小马哥打打工</p>
+<p>——“我不想去深圳，就在广州给我一栋办公楼吧”</p>
+<p>3，蔡旋，在医疗系统上班</p>
+<p>摸鱼，1998年手搓超级兔子魔法设置</p>
+<p>后来再做出安兔兔，1000万卖给猎豹</p>
+<p>——上班一定要摸鱼，不是看剧，而是搞副业</p>
+<p>下一个A9大佬就是你啦！</p>
+<p>美女写真套图-每日更新 @beautyggg</p>
+<p>星辰观察站 @web2star</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27712)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27712">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">04:56</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92933)" target="_blank">最新🍌nano banana拆解提示词来</a></div>
+  <div class="card-summary"><p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92933)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92933">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">05:22</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1623)" target="_blank">&quot;把整个项目拿 Rust 重写一遍，换 116 倍提速&quot;——这搁昨天还像吹牛，今天 GitHub 上真有人把它做成了 fast-anything（加速万物）。</a></div>
+  <div class="card-summary"><p>存量代码 95% 不用动，一条命令敲下去，程序直接窜出 116 倍提速！</p>
+<p>它压根不逼你推倒重来：只挑出最慢的 5%，给项目做一场全自动“心脏搭桥”：</p>
+<p>锁定性能瓶颈函数，把真实运行时的调用过程录上 500 次</p>
+<p>交给 Claude Code / Codex，只把这几处函数改写成 Rust</p>
+<p>拿真实数据配上极端边界做全量回放，结果 100% 对得上、也确实变快了，才放行</p>
+<p>随时一键回滚，原项目纹丝不动</p>
+<p>Python / TS / Go / PHP / Ruby / Java / C++ 一概支持，还自带 Claude Code 插件和 MCP。</p>
+<p>官方实测跑分看得人发傻：Python 4.91s → 42ms（116×）PHP 55× ｜ Go 21× ｜ TypeScript 20×——要不要把自己那摊慢代码送进去试试，答案比想象中来得快。</p>
+<p>地址：https://github.com/EL4CTEO/fast-anything</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1623)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1623">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">06:41</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92934)" target="_blank">普通人记住几条规律：1、如果没有什么背景，就往公平的地方走，只有越公平的地方，你的努力才有所回报。不要被故乡牵绊，不要被情怀束缚，不要被补贴诱惑。2、赚钱就往大的城市去，越大的城市越公平。越是陌生人组成的社会，越是不讲究关系，你反而不会被欺负。因为大家都是外地人，谁也不比谁更高贵。3、越是经济发达的地区，越是包容，越是沿海，越是外贸。越是民营经济发达的地区，越是平等。4、越是市场经济发达的地区，越是钱能买到一切东西和一切服务的地方越公平。因为钱不分等级，不靠关系，而所有小镇、县城落后的地区，没有关系，寸步难行。最后，不要被高房价吓着，高房价的背后其实是代表这个城市的能量级，代表着就业、消费、上学、医疗、服务等等一切背后的价值。在市场经济中，高房价其实是所有想去的人用脚投票出来的。</a></div>
+  <div class="card-summary"><p>外汇新闻 @xmggame</p>
+<p>独立开发 @world2048</p>
+<p>自媒体矩阵 @xmgtxt</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92934)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92934">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">06:56</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28184)" target="_blank">OpenAI 发布革命性的新产品 Skydive 跳伞</a></div>
+  <div class="card-summary"><p>比人类操作快 10 倍的速度操作你的电脑</p>
+<p>官方类比：就像思考一样快！</p>
+<p>技术上，跳过了以前需要截图、再传给模型的步骤</p>
+<p>直接将整个电脑的视频流实时接入模型进行 next token 推理</p>
+<p>让你想到什么，立刻做到</p>
+<p>这 tm 真的</p>
+<p>人类只管震惊瘫坐</p>
+<p>AI 自己动就可以了</p>
+<p>美好又吓人的世界。。。</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28184)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28184">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">07:25</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28185)" target="_blank">今日分享的虚拟产品——向日葵远程控制会员版！</a></div>
+  <div class="card-summary"><p>闲鱼上卖了上千单，永久解锁VIP，不限速、不限设备</p>
+<p>远程办公、技术支持都需要，需要的自行转存。</p>
+<p>🔗：https://pan.quark.cn/s/33ac405962c0</p>
+<p>写真花絮系列 @xiezhenhuaxu</p>
+<p>优秀設計分享 @jiaohusheji</p>
+<p>出海🚢&amp;自媒体运营秘籍 @yunying23</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28185)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28185">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">07:25</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92935)" target="_blank">今日分享的虚拟产品——向日葵远程控制会员版！</a></div>
+  <div class="card-summary"><p>闲鱼上卖了上千单，永久解锁VIP，不限速、不限设备</p>
+<p>远程办公、技术支持都需要，需要的自行转存。</p>
+<p>🔗：https://pan.quark.cn/s/33ac405962c0</p>
+<p>写真花絮系列 @xiezhenhuaxu</p>
+<p>优秀設計分享 @jiaohusheji</p>
+<p>出海🚢&amp;自媒体运营秘籍 @yunying23</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92935)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92935">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">07:27</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1624)" target="_blank">一个人领着一队 AI 程序员干活，这事真有人办成了，还开源了。</a></div>
+  <div class="card-summary"><p>Orca，stablyai 开源的 Agent IDE，GitHub 上 Stars 已经 18 万+，这周又添了将近 2 万。</p>
+<p>→ 在 Slack、Linear 或 GitHub 里甩一句「修个 bug」，回头就是一个测过的 PR</p>
+<p>→ 用的是你自己那份 Claude Code 或 Codex 订阅，不必另买一套</p>
+<p>→ 一个协调 Agent 把大任务拆开，分给几个 worker Agent，各自待在独立工作区里干</p>
+<p>→ 同一个对能在聊天界面和终端之间来回切，上下文不丢</p>
+<p>→ 能放到远程服务器、SSH 主机上跑，笔记本盖子合上了它还在干</p>
+<p>→ 手机 App 会在 Agent 需要你拍板时提醒你</p>
+<p>依我看，这类工具真正值钱的地方，不在于多开几个 Agent，而在于你能随时打开任何一个的活儿，看 diff、插一脚。并行不难，管得住才难。</p>
+<p>https://github.com/stablyai/orca</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1624)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1624">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">07:31</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92936)" target="_blank">我为什么说现在计算机还是他妈太好找工作了？</a></div>
+  <div class="card-summary"><p>北航纯机械本科（机器人工程=0.8机械+0.2 EE），南洋理工大学机械master，到处水实习，0 paper，蹭LLM，还能拿到阿里字节快手美团面试，因为自己一道leetcode没刷裸考裸面直接面挂了。</p>
+<p>国内tech圈子的工作还是他妈太好找了，这种背景的人都能拿到面试。</p>
+<p>美女写真套图-每日更新 @beautyggg</p>
+<p>副业赚钱探索指南 @text1024</p>
+<p>星辰观察站 @web2star</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92936)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92936">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">07:58</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1625)" target="_blank">我反复说过，数学是最好的structured data，所有的pure math纯数学formal proof，本质上都是lean4的一行行expression，</a></div>
+  <div class="card-summary"><p>一个70分的模型和95分的模型，用同一套agent harness在糊前端的任务上是差不多的，因为程序员是傻逼，手写的需求和设计是模糊的，需要一次次反复迭代，</p>
+<p>而数学是非常干净、 定义清晰、边界明确的闭包，95分的模型在手写lean4试错一个个formal proof证明上面，可以非常漫长地试错，可以multi agent并行，可以拆分成一个个lemma的DAG海量试错，是有天然巨大优势的。</p>
+<p>lemma DAG我讲过无数次了，1000个agent去写lean4证明一个数学，凑出一个完整的DAG图完成一个数学公式的证明，就是人类效率的1000倍，</p>
+<p>连coding编程都无法利用multi agent这种高并发来实现1000倍的提升，偏偏数学证明这件事上是完全可行的。</p>
+<p>所以我建议，如果已经进入了数学和物理这两个专业，数学就踏踏实实卷应用数学去，物理就踏踏实实做实验物理，凝聚态大炼丹，抓数据跑regression，找一点仅剩的行业专业壁垒，不要硬碰硬了。</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1625)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1625">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@chunse1024</span>
+    <span class="time-tag">07:58</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/chunse1024/12484)" target="_blank">我反复说过，数学是最好的structured data，所有的pure math纯数学formal proof，本质上都是lean4的一行行expression，</a></div>
+  <div class="card-summary"><p>一个70分的模型和95分的模型，用同一套agent harness在糊前端的任务上是差不多的，因为程序员是傻逼，手写的需求和设计是模糊的，需要一次次反复迭代，</p>
+<p>而数学是非常干净、 定义清晰、边界明确的闭包，95分的模型在手写lean4试错一个个formal proof证明上面，可以非常漫长地试错，可以multi agent并行，可以拆分成一个个lemma的DAG海量试错，是有天然巨大优势的。</p>
+<p>lemma DAG我讲过无数次了，1000个agent去写lean4证明一个数学，凑出一个完整的DAG图完成一个数学公式的证明，就是人类效率的1000倍，</p>
+<p>连coding编程都无法利用multi agent这种高并发来实现1000倍的提升，偏偏数学证明这件事上是完全可行的。</p>
+<p>所以我建议，如果已经进入了数学和物理这两个专业，数学就踏踏实实卷应用数学去，物理就踏踏实实做实验物理，凝聚态大炼丹，抓数据跑regression，找一点仅剩的行业专业壁垒，不要硬碰硬了。</p>
+<p>外汇新闻 @xmggame</p>
+<p>独立开发 @world2048</p>
+<p>自媒体矩阵 @xmgtxt</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/chunse1024/12484)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/chunse1024/12484">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@meiriyishu</span>
+    <span class="time-tag">08:02</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/meiriyishu/5786)" target="_blank">B站网盘拉新美女玩法，收益很稳定，流量大，全流程拆解</a></div>
+  <div class="card-summary"><p>https://pan.quark.cn/s/3200d38fc1d9</p>
+<p>————</p>
+<p>盘友资源库：https://pan.tgshangtian.xyz</p>
+<p>优质资源 @meiriyishu</p>
+<p>优质信息 @chunse1024</p>
+<p>付费资源 @todayisnice</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/meiriyishu/5786)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/meiriyishu/5786">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">08:12</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92938)" target="_blank">在 GitHub 发现一个有意思的项目，AI 自动量化交易机器人 UFund-Me/Qbot，完全本地部署, 文档描述 Qbot = 智能交易策略 + 回测系统 + 自动化量化交易 + 可视化分析工具 的方式，虽然 UI 一般般，但后端思路其实挺值得学习的。</a></div>
+  <div class="card-summary"><p>互联网从业者充电站 @https1024</p>
+<p>你不知道的冷知识 @knowledge1024</p>
+<p>中年人生存报告 @dogdairy</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92938)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92938">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">09:20</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45773)" target="_blank">**Meta 秘密“羊皮纸计划”曝光：买空全球新扫描仪切脊扫描 2000 万本书喂 AI</a></div>
+  <div class="card-summary"><p>**</p>
+<p>据 Politico 12 月 14 日报道，新解封的法庭文件显示，Meta 正秘密推进名为“Project Vellum”（羊皮纸计划）的项目，计划采购最多 2000 万本实体书，切脊扫描后销毁，为 Muse Spark 大模型提供训练语料。该项目重点锁定 STEM 教材（内部代号“黄金清单”），高层还评估过斥资数千万美元在数周内购入百万册的方案；内部备忘录直言，Meta 与供应商已买下或预订市面上所有新扫描仪及未来两月新机供货，开始影响全球供应链。</p>
+<p>目前，Meta 已承认首席 AI 官 Alexandr Wang 与 CFO Susan Li 参与其中，原告则指控封存证据指向 CEO 扎克伯格亦在局中。面对版权诉讼，Meta 发言人援引 2025 年 Anthropic 案裁定辩称，买书扫描供内部训练属于“合理使用”。</p>
+<p><a href="https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors">Politico</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45773)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45773">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">09:38</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28187)" target="_blank">🍚特朗普今晚将在海湖庄园举办G20领导人和科技大佬晚宴。</a></div>
+  <div class="card-summary"><p>🌃这次黄仁勋又不能来了？？</p>
+<p>受邀名单相当豪华：</p>
+<p>🚀 马斯克（SpaceX）</p>
+<p>🤖 达里奥·阿莫代伊（Anthropic）</p>
+<p>🔍 桑达尔·皮查伊（Google）</p>
+<p>💬 萨姆·奥尔特曼（OpenAI）</p>
+<p>但有一个人，居然没有出现在初步宾客名单上：</p>
+<p>英伟达CEO黄仁勋！</p>
+<p>记者问特朗普：黄仁勋会参加G20晚宴吗？</p>
+<p>特朗普回答：我得确认一下。</p>
+<p>哈哈哈！😂</p>
+<p>这就尴尬了。</p>
+<p>全球AI产业最重要的芯片供应商之一，</p>
+<p>掌握着AI算力命脉的黄仁勋，</p>
+<p>居然还得等美国总统确认有没有他的饭局位置？</p>
+<p>难道又要上演熟悉的一幕：</p>
+<p>特朗普临时想起来：</p>
+<p>「等等，英伟达那个穿皮衣的呢？赶紧打电，让他过来！」</p>
+<p>黄仁勋：我卖的是芯片，不是候补席啊🤣</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28187)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28187">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">09:43</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1627)" target="_blank">Muse 眼下能自己拉起一支 AI 公司了——谁想得到！</a></div>
+  <div class="card-summary"><p>GitHub 上宝藏开源项目 Muse4AI，Stars 已经过了 2.6K！</p>
+<p>Muse 到它手里，直接就成了个能派活儿的 AI 员工团队！</p>
+<p>1️⃣ 每位员工都带着自己的身份、记忆和 Skills</p>
+<p>2️⃣ Claude、ChatGPT 经 MCP 给这些员工派活</p>
+<p>3️⃣ 任务自动编号，执行记录和成果都搁本地存着</p>
+<p>4️⃣ 研究员、文案、设计师各干各的，图片和视频也出得来</p>
+<p>最出彩的一处：让 Claude 出任项目经理，指挥一帮 Muse 员工干活就行！https://github.com/andrew-babo/muse4ai</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1627)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1627">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">09:58</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45774)" target="_blank">🤖 **谷歌将调整 Gemini 4 提示词缓存计费，写入费为基础输入价的 1.25 倍**</a></div>
+  <div class="card-summary"><p>谷歌宣布，自 2027 年 1 月 12 日起，所有 Gemini 4 模型的提示词缓存写入费将按对应服务档位基础输入价的 1.25 倍收取。</p>
+<p>缓存默认有效期至少为 5 分钟，有效期内读取缓存按基础输入价的 5%计费。开发者可提前选择不采用新规则。</p>
+<p><a href="https://aistudio.google.com/docs/changelog">AI Studio</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45774)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45774">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">10:12</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92939)" target="_blank">中国人不割中国人</a></div>
+  <div class="card-summary"><p>中国文化出海月入 60 万美金</p>
+<p>卖课才是主流，卖工具那是边缘。</p>
+<p>草台班子世界 @zheshijieya</p>
+<p>优质信息收藏夹 @chunse1024</p>
+<p>极品风韵魅妇 @shaofu2026</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92939)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92939">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">10:25</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92941)" target="_blank">嗯，AI 聊天超级缝合怪，口号是“把所有 AI 都塞进你的 Mac 里，大力出奇迹”</a></div>
+  <div class="card-summary"><p>Chorus https://github.com/meltylabs/chorus</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92941)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92941">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">10:52</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45776)" target="_blank">🍎 **苹果发布 iOS 27.3，Apple 智能正式入华，手表 Siri Recap 与 Live Rewind 推迟**</a></div>
+  <div class="card-summary"><p>苹果发布 iOS 27.3，为 iPhone 带来重新设计的健康 App、Safari 垂直标签页和自适应深色模式，并增强 Siri AI 的查找与操作能力。Siri AI 个人语境理解扩展至健康与健身 App，但 Siri AI 不在欧盟和中国大陆提供。</p>
+<p>苹果同时推迟 Apple Watch Series 12 和 Ultra 4 的 Siri Recap 与 Live Rewind 公开发布，称将继续优化并处理反馈，功能仍保留在开发者与公测版中。两项功能原计划今年推出，可让手表成为常听设备，需最新硬件与 S11 芯片安全隔区。</p>
+<p><a href="https://9to5mac.com/2026/12/14/ios-27-3-release-notes/">9to5Mac</a> | <a href="https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind">The Verge</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45776)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45776">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">11:12</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92942)" target="_blank">真贼啊，所以不管过多少年，你捅的娄子迟早会发现……</a></div>
+  <div class="card-summary"><p>1100 年前，牛马打工人老崔在国家重点工程里藏摸鱼小纸条，堪称晚唐第一端水大师，在给老板唐懿宗赶制迎佛骨豪华周边时，顺手蹭了个佛祖头顶的免费许愿位。</p>
+<p>前半句刚表白完 想和曹氏下辈子还锁死，后半句立刻补上 先世父母解脱 和 普渡众生，属于是在严肃的帝国大项目里把个人幸福安排得明明白白。🤣</p>
+<p>GitHub开源项目 @github1024</p>
+<p>打破信息茧房 @xxjf1024</p>
+<p>潜规则信息差 @mxg02</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92942)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92942">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">11:19</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28188)" target="_blank">有点惊艳！一段提示词，不用任何参考图，直接生成了一部45秒的原创动画短片。</a></div>
+  <div class="card-summary"><p>GPT-6.3 Astra + Higgsfield Kling 4.5，人物一致性和动画叙事能力确实很不错！目前Higgsfield的生成价格还是全网最低的</p>
+<p>外汇新闻 @xmggame</p>
+<p>独立开发 @world2048</p>
+<p>自媒体矩阵 @xmgtxt</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28188)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28188">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">11:27</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28189)" target="_blank">现在 Astra 已经这么强了，真正的卡点成了怎么写提示词，把需求说清楚</a></div>
+  <div class="card-summary"><p>针对这个额外难，做了一个理清需求的 skill</p>
+<p>80% 的时候都可以解决模糊需求不清晰，提示词不会写的问。</p>
+<p>欢迎免费体验</p>
+<p>https://colaskill.com/zh/requirement-polish/</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28189)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28189">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">11:28</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28190)" target="_blank">继续聊，过去几百年人类文明的经济增长，以及各种眼花缭乱的商业大爆发，很大程度上来自持续降低人、物质、能源和信息的流动成本。</a></div>
+  <div class="card-summary"><p>铁路降低了陆地运输成本。</p>
+<p>蒸汽轮船和集装箱降低了海洋运输成本。</p>
+<p>电网降低了能源跨区域配置的成本。</p>
+<p>互联网降低了信息传输成本。</p>
+<p>AI正在降低智能的生产成本。</p>
+<p>SpaceX正在降低人类进入地外空间的成本。</p>
+<p>现在我们正处在一个非常巧妙的时间点上，AI、工业自动化和太空经济这三场革命，正在相互促进，相互振动以及赋能，形成一种正向循环♻️。AI降低设计成本，自动化降低制造成本，SpaceX降低运输成本，而轨道基础设施又可能反过来为AI提供新的能源和计算空间。</p>
+<p>如果说互联网将人类的商业活动从原子世界扩张到了比特世界，SpaceX会将人类商业活动从地球表面进一步扩张到地球之外的原子世界。最终人类经济活动的一个重要弱连接，会从过去几千年的地理距离，逐渐转变为突破地球引力所需要付出的经济成本。</p>
+<p>中年人生存报告 @dogdairy</p>
+<p>沙雕日常图鉴 @moyu2023</p>
+<p>两性知识 @liangxing365</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28190)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28190">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@chunse1024</span>
+    <span class="time-tag">11:43</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/chunse1024/12486)" target="_blank">watermarks-remover AI水印去除器 这么快就来了😂</a></div>
+  <div class="card-summary"><p>优质内容 @chunse1024</p>
+<p>优质资源 @meiriyishu</p>
+<p>信息茧房 @xxjf1024</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/chunse1024/12486)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/chunse1024/12486">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">11:43</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27714)" target="_blank">我以前经常去长江道图书批发市场买盗版巴尔扎克、莫泊桑、雨果小说，</a></div>
+  <div class="card-summary"><p>当时觉得，十九世纪资本主义太坏了，女人为了条项链和体面生活，能出卖自己一切尊严，富人拥有绝对特权。</p>
+<p>现在2026年，temu的10刀义乌项链已经跟香奈儿同款了，完全没有任何区别，周围三姐随手买几十串，你富人还靠物质装你妈呢。</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27714)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27714">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">11:52</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28191)" target="_blank">这几天一波又一波的发布，应证了那句——你大概只有失业，才能跟上AI的节奏。</a></div>
+  <div class="card-summary"><hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28191)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28191">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">12:07</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45778)" target="_blank">**OpenAI 与中国广告公司合作，在 2027 年上市前提升收入**</a></div>
+  <div class="card-summary"><p>OpenAI 已开始与中国广告公司合作，以便在 2027 年上市前提升收入。近几个月，它的合作伙伴包括蓝瀚互动、飞书深诺和钛动科技，这些公司为中国企业在大陆以外的市场投放广告。</p>
+<p>Meta 和谷歌不在中国提供服务，但长期与中国广告公司合作，OpenAI 沿用了这一做法。</p>
+<p><a href="https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo">彭博社</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45778)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45778">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">12:35</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45779)" target="_blank">**Pornhub 发布 2026 年度报告：全球平均单次访问时长增加 51 秒至 10 分 24 秒**</a></div>
+  <div class="card-summary"><p>Pornhub 于 12 月 2 日发布的 2026 年度报告显示，全球访客平均每次在该网站停留 10 分 24 秒，比 2025 年增加 51 秒。女性访客贡献了全站 41%的流量，平均单次访问时长比男性多 42 秒。</p>
+<p>在站内游戏搜索榜上，《侠盗猎车手》系列较上年上升 7 位，取代《原神》登顶。《原神》和《我的世界》分列第二、第三位。</p>
+<p><a href="https://www.pornhub.com/insights/2026-year-in-review">Pornhub Insights</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45779)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45779">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">13:17</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1628)" target="_blank">AI Berkshire，能立刻把 Claude Code / Codex 改造成属于你的私人投研班底——这套路数真值得看看，单人＋Codex / Claude Code，真能拼出个袖珍投研部。</a></div>
+  <div class="card-summary"><p>它把巴菲特、芒格、段永平、李录这四路价投心法，通通打磨成 Skills，让一群 AI Agent 绕着生意模式、护城河、管理层、估值这些层面互相抬杠，末了再端出结论。</p>
+<p>当中已塞进 20 个 Skills：个股深扒、财报剖析、行业筛人、持仓看管、投资 Checklist、异动溯源……投研这条链路基本被它一网打尽。</p>
+<p>https://github.com/xbtlin/ai-berkshire</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1628)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1628">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">13:24</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28193)" target="_blank">修补夜空的人</a></div>
+  <div class="card-summary"><p>有点惊艳！一段提示词，不用任何参考图，直接生成了一部45秒的原创动画短片</p>
+<p>GPT-6.3 Astra + Higgsfield Kling 4.5，动画叙事能力确实很不错！目前Higgsfield的生成价格全网最低</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28193)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28193">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">13:48</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1629)" target="_blank">Hindsight 是 GitHub 上的一个 Agent 记忆系统，口号是「Agent Memory That Learns」，Star 7.3 万+，这周又添了 7700 多。它管的问不在「上次说过什么」，而在「从这些经历里总结出什么」。</a></div>
+  <div class="card-summary"><p>01｜核心三个操作：retain 存信息、recall 取信息、reflect 生成新的认识</p>
+<p>02｜记忆里把世界事实、经历、观察和观点分开</p>
+<p>03｜官方称在 LongMemEval 长期记忆基准上拿到了领先成绩</p>
+<p>04｜README 里说，这项成绩由弗吉尼亚理工 Sanghani 中心和华盛顿邮报的研究者独立复现</p>
+<p>05｜支持 25+ 模型提供方，Ollama、LM Studio 这类本地服务也在里头</p>
+<p>06｜提供 Python、Node.js、Go 客户端，也能接 MCP</p>
+<p>记忆能不能记住，只是第一层；能不能把经历熬成判断，才是它想碰的问。手上做长期陪伴型 Agent 的，翻翻文档，大概就有数了。</p>
+<p>🔗https://github.com/hindsightai/hindsight</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1629)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1629">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">13:52</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27715)" target="_blank">你有钱了，千万不要向任何人透露，更不能把自己赚钱的方法告诉任何人，否则早晚要后悔，要吃大亏。二十多年前，我创业很顺利，赚到了不少钱。我丈母娘就像一个大喇叭一样在村子里吹嘘。我说过她很多次，她总是管不住自己的嘴巴。结果我岳父的侄儿找到我，反复缠着我，要跟随我做生意。我岳父也帮他说情，于是我就答应了。哪知他仅仅跟着我一个月就离开了，他的借口是：我岳母生病，要去岳阳照顾她。我当然答应，恨不得要他走。哪知他走了没有半个月就挖我的墙角，去找我的大客户。好在大客户的办公室主任把此事告诉了我，根本不给他见领导的机会。</a></div>
+  <div class="card-summary"><p>人心险恶呀！我把此事告诉了岳父、岳母、妻子。从那之后我们一家人都不理他。他想钱想疯了吧？我是他的恩人呢，他竟然挖我的墙角。这样的人，世界上有很多，为了自己的利益不惜出卖亲戚和朋友。此事是我的前车之鉴！从此之后，我对于自己的客户信息和产品信息严格保密，也不与任何人谈论生意之事。</p>
+<p>关于股票投资，我也是如此，任何一个熟人问我收益如何，我的回答是：保本，玩玩罢了。如果告诉他：我赚了很多。他会嫉妒，他会向我借钱。如果告诉他：亏了很多。他会幸灾乐祸。所以我只说没有赚也没有亏。世界很复杂，祸从口出，少说，保守自己的秘密，会减少很多烦恼。尤其不要在任何人面前说出股票名字！</p>
+<p>美女写真套图-每日更新 @beautyggg</p>
+<p>星辰观察站 @web2star</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27715)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27715">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">13:52</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92949)" target="_blank">倒退着发展的国家非南非莫属了。南非出现了一个曼德拉，就成功的让南非经济、社会发展成果倒退几十年。60、70年代的时候，南非的经济发展比肩日本，那个年代是白人控制着南非的经济，黑人也因为经济增长，医疗、教育、生活水平大福提高。但是曼德拉认为，南非应该由黑人管理国家，经过几十年的斗争，黑人取得了政权。时间又过去了几十年，南非的经济水平倒退严重，已经从发达国家沦为落后国家。占多数人口的黑人，也陷入生活贫困状态。南非出现这些现象，反应出一个问，就是像曼德拉这样的会喊口号的所谓英雄，他们的成就，只能说是个人的成功，未必是民众的红利，国家就此也开始了长期的打基础阶段。比如类似的人物:卡斯特罗、马杜罗、卡扎菲、萨达姆等。客观总结来看，只有这些人离开领导岗位，他们的国家才能完成打基础，社会才会向更高的层次发展。</a></div>
+  <div class="card-summary"><p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92949)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92949">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">14:02</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27716)" target="_blank">身边人养猪赚了三千万，两年全赔光，就败在一个“狂”字！</a></div>
+  <div class="card-summary"><p>我认识一个养猪的，2020到2023年那波行情，结结实实赚了两三千万。那几年猪价高得离谱，他扩栏、补栏、压栏，每一步都踩在点上。钱来得太快，人就飘了。</p>
+<p>飘到什么程度？逢人就说自己眼光准，酒桌上拍着胸脯教别人怎么发财，换车换房，连猪场门口的牌子都换成了烫金的。有人劝他见好就收，他大手一挥：“你懂什么，这才哪到哪。”</p>
+<p>结果2024到2025年，猪价一路往下出溜，他还在按老路子压栏赌反弹。饲料钱一天几万地烧，猪卖一头亏一头，不卖亏得更多。两三千万的利润填进去，本金也搭进去了，最后猪场抵了债，车房全卖了。</p>
+<p>事以密成，言以泄败。老祖宗这，一个字都不带错的。</p>
+<p>赚钱的时候管不住嘴，等于把运气往外推。你逢人炫耀，招来的不一定是佩服，更多是眼红、是跟风、是算计。他自己狂了，身边人一捧，更觉得自己是天才，听不进半句劝。市场一变脸，连个刹车都来不及踩。</p>
+<p>真正闷声发财的人，赚了钱不吭气，该收手就收手，该缩栏就缩栏。不是他们不贪，是他们知道：运气给的钱，市场随时能收回去。</p>
+<p>兄弟们，不管你现在干什么赚了钱，记住两句：第一，别嘚瑟，你一狂，老天爷就记账。第二，别把行情当本事，风停了，摔死的都是飞得最高的猪。</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27716)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27716">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">14:12</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27717)" target="_blank">庚金辛金记住，今年是你们很倒霉的一年，你们干什么都不顺利，搞事业不顺利，投资赚钱不顺利，执行计划不顺利，买东西不顺利，办大事小事都不顺利，这是因为，不仅有人在阻止你，天都在阻止你，所以，你们预想什么好事，一定会发生坏事，预想顺顺利利，一定坎坎坷坷，预想事情发展方向是什么，这件事一定会往相反的方向发展。</a></div>
+  <div class="card-summary"><p>庚金辛金，记住，运势差，要自认倒霉，不要想得太好，不能逆天而行。</p>
+<p>写真花絮系列 @xiezhenhuaxu</p>
+<p>优秀設計分享 @jiaohusheji</p>
+<p>出海🚢&amp;自媒体运营秘籍 @yunying23</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27717)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27717">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">14:22</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28196)" target="_blank">小宇宙银河计划第二期开启，商业科技赛道的关注点转到「年度 AI 使用心得」。</a></div>
+  <div class="card-summary"><p>播客里一线研究员和创业者有非常多前沿探讨，这次借扶持计划良机，在这个年末听听各行各业的你们到底怎么用 AI。</p>
+<p>欢迎发布作品参赛 https://h5.xiaoyuzhoufm.com/xyz-activity/yinhejihua</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28196)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28196">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">14:23</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27718)" target="_blank">身弱的人，走七杀大运流年，妖魔鬼怪容易入侵，是中邪倒霉高峰期，也生病破财失恋失业高峰期，也是被霸凌的重点阶段。这种年份，谁都会欺负你。以前的印比流年，你身不弱，他欺负不到你。一到七杀流年，他逮着你一个人使劲欺负。</a></div>
+  <div class="card-summary"><p>庚金辛金今年走到了妖魔鬼怪入侵年，还是很强的妖魔鬼怪，很强势的入侵，所以更要保护自己，防着所有人。他人即地狱，他人是最要防的，因为他人会诱发你的心魔。倘若身边没有他人呢。身边没有他人，心中也无他人，地狱则不存在。</p>
+<p>GitHub开源项目 @github1024</p>
+<p>打破信息茧房 @xxjf1024</p>
+<p>潜规则信息差 @mxg02</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27718)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27718">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">14:23</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92955)" target="_blank">女性博主深度揭秘澳门“去去妹”的一些隐秘内幕。</a></div>
+  <div class="card-summary"><p>如果你还不清楚“去去妹”是啥意思，可以去搜一搜，这个行业在各地叫法不一样而已。</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92955)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92955">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@yunying23</span>
+    <span class="time-tag">14:25</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/yunying23/13226)" target="_blank">🎯 一个人管100个视频号，月入5-10万，都用了哪些工具</a></div>
+  <div class="card-summary"><p>看了一篇做中老年书法视频号矩阵文章，里面提及最多的就是："这么多号，怎么管过来的？"</p>
+<p>今天就介绍下他这套自动化工具全家桶👇</p>
+<p>📥 素材获取</p>
+<p>江湖工具箱 - 批量下载抖音/快手/小红书视频，按点赞量自动筛选，一次囤几百个高质量素材</p>
+<p>✂️ 视频剪辑</p>
+<p>剪映批量剪辑助手 - RPA自动批量生成+导出，1次操作导出100个视频，剪视频终于不用肝了</p>
+<p>📝 内容生产</p>
+<p>飞书多维表+DeepSeek - 多线程批量生成文案</p>
+<p>海豚配音 - 批量转音频，多种音色可选</p>
+<p>文本转S工具 - 一键生成字幕文件</p>
+<p>📢 矩阵管理</p>
+<p>快视 - 虚拟iPad登录（不掉线）+ 批量发布 + 自动引流（评论/点赞全自动回复）</p>
+<p>💬 后端承接</p>
+<p>影刀RPA - 自动通过好友、自动推送企微链接</p>
+<p>微信小店 - 升级"客服"入口，用户点击直接跳转企微，转化链路最短</p>
+<p>月均软件成本 ≈ 1000元</p>
+<p>工具组合在一起，就是一台自动运转的机器。</p>
+<p>每天只需要：检查数据 + 补充素材 + 对接甲方</p>
+<p>这才是真正的"一个人，一套自动化流程" 🚀</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/yunying23/13226)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/yunying23/13226">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">14:31</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45780)" target="_blank">**英伟达暂停向中国供应四款符合美国出口管制规定的 AI 芯片**</a></div>
+  <div class="card-summary"><p>路透社援引两名知情人士的话称，英伟达已通知中国客户，暂停供应 L20、RTX Pro 5000、RTX Pro 6000D 等四款符合美国出口管制规定的 AI 芯片。</p>
+<p>知情人士称，英伟达还取消了原定于 12 月小批量交付 RTX Pro 5500 的计划。目前尚不知道暂停发货的原因和期限。</p>
+<p><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">Reuters</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45780)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45780">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">14:33</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92959)" target="_blank">最近拼多多创始人黄峥套现大约5.8亿元。拼多多创始人黄峥还是非常聪明的，年纪轻轻就功成身退。而且不贪心，套现个几个亿就足够花的了，有的互联网巨头公司创始人前前后后套现金额高达上千亿，套现这么多钱真的花得完吗？几个亿已经够花了，而且也根本花不完。所以也没有必要套现那么多。黄峥落袋预期早，不贪恋权力位置。他不是等到行业见顶、估值崩塌、各种矛盾集中爆发的时候才离场。在拼多多增长势头最强的时候交棒，把日常经营交给陈磊团队，自己躲开了后续内卷。</a></div>
+  <div class="card-summary"><p>美女写真套图-每日更新 @beautyggg</p>
+<p>副业赚钱探索指南 @text1024</p>
+<p>星辰观察站 @web2star</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92959)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92959">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">14:43</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27720)" target="_blank">本是甲辰能量＋丁卯＋甲申，亥水的能量，申金能量不弱的，火能量很弱，之前那边走9运的时候热情有礼开放，是因为9运火能量让他们那边的人谦逊有礼，9运过了走了1运恢复猥琐阴暗狭隘的本性了，什么真面目都不掩饰了</a></div>
+  <div class="card-summary"><p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27720)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27720">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">15:02</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45781)" target="_blank">**美团发布 AI 浏览器 Tabbit 2.0，启用中文名“页问”**</a></div>
+  <div class="card-summary"><p>美团宣布旗下 AI 浏览器 Tabbit 2.0 正式上线，启用中文名“页问”，并同步发布全功能 Linux 版。</p>
+<p>新版新增基于 Codex CLI 的“本地任务模式”。用户指定本地文件夹后，AI 可在本机运行代码、直接处理大文件，无需将文件上传至云端。用户还可通过“妙用”功能用自然语言描述需求，创建桌面应用。</p>
+<p><a href="https://www.tabbit.com/">Tabbit</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45781)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45781">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">15:04</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27723)" target="_blank">想要多活几年，就要远离有毒的人</a></div>
+  <div class="card-summary"><p>1、不要和事多的人在一起。</p>
+<p>2、不要和不重视你利益的人在一起。</p>
+<p>3、不要和说谎的人在一起。</p>
+<p>4、不要和负债的人在一起。</p>
+<p>5、不要和好赌的人在一起。</p>
+<p>6、谁让你不开心，就离谁远一点。</p>
+<p>7、学会独处，把省下来的时间学赚钱，多陪陪留给孩子。</p>
+<p>GitHub开源项目 @github1024</p>
+<p>打破信息茧房 @xxjf1024</p>
+<p>潜规则信息差 @mxg02</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27723)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27723">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">15:15</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92960)" target="_blank">澎湃新闻是真牛逼啊。</a></div>
+  <div class="card-summary"><p>暗访3个月，把哈尔滨病死猪这条链全挖出来了。</p>
+<p>早不报晚不报，非在哈尔滨最重要的时刻报出来。</p>
+<p>再过4天，哈尔滨冰雪大世界就开园了。</p>
+<p>全国游客正往哈尔滨赶。</p>
+<p>机票订了，酒店订了，羽绒服买了。</p>
+<p>现在问来了。</p>
+<p>你说游客去还是不去？</p>
+<p>去了吃什么？</p>
+<p>锅包肉，杀猪菜，红肠，饺子。</p>
+<p>哈尔滨的招牌菜，哪样离得开猪肉？</p>
+<p>只吃素吗？</p>
+<p>零下二十多度，啃冰糖葫芦，喝格瓦斯？</p>
+<p>冰雪大世界再好看，饭总得吃吧。</p>
+<p>游客不止看的是冰雕。</p>
+<p>也想尝尝东北菜，回去的时候带几根哈尔滨红肠。</p>
+<p>现在你告诉我。</p>
+<p>这趟哈尔滨，还去不去？</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92960)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92960">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">15:25</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28197)" target="_blank">太可爱了！谁不想要一个这样的小棉袄呢？🥹</a></div>
+  <div class="card-summary"><p>GPT-6.3 Astra + Higgsfield Kling 4.5，连这种细腻的情感都能表现出来。Higgsfield的生成价格还是目前全网最低！</p>
+<p>草台班子世界 @zheshijieya</p>
+<p>优质信息收藏夹 @chunse1024</p>
+<p>极品风韵魅妇 @shaofu2026</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28197)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28197">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">15:35</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1630)" target="_blank">家人们，这玩意儿的量级，真是顶到头了——Anthropic 官方那整套金融服务技能包，被人硬生生搬进了 A 股市场，63 个 Claude Skills 打包成一坨，白送给国内金融圈的朋友，这不离谱？</a></div>
+  <div class="card-summary"><p>1️⃣ 官方出手，底子够硬</p>
+<p>2️⃣ 从里到外做了本土化，A 股那些水土不服的毛病专治</p>
+<p>3️⃣ 63 个拿来就用，写研报、翻财报、做分析，效率蹭蹭往上窜</p>
+<p>干金融的还磨蹭啥？再不碰 AI，迟早被同行用 AI 卷得连渣都不剩。</p>
+<p>🔗 https://github.com/jwangkun/claude-for-financial-services-cn</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1630)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1630">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">15:35</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28198)" target="_blank">家人们，这玩意儿的量级，真是顶到头了——Anthropic 官方那整套金融服务技能包，被人硬生生搬进了 A 股市场，63 个 Claude Skills 打包成一坨，白送给国内金融圈的朋友，这不离谱？</a></div>
+  <div class="card-summary"><p>1️⃣ 官方出手，底子够硬</p>
+<p>2️⃣ 从里到外做了本土化，A 股那些水土不服的毛病专治</p>
+<p>3️⃣ 63 个拿来就用，写研报、翻财报、做分析，效率蹭蹭往上窜</p>
+<p>干金融的还磨蹭啥？再不碰 AI，迟早被同行用 AI 卷得连渣都不剩。</p>
+<p>🔗 https://github.com/jwangkun/claude-for-financial-services-cn</p>
+<p>📢 每日 GitHub 开源项目：@github1024</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28198)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28198">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">15:45</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1631)" target="_blank">一个 Agent 用得越久，就该比头一天更懂你。</a></div>
+  <div class="card-summary"><p>Hermes Agent 是 Nous Research 打造的 AI Agent，主打会从经验里学东西。GitHub 上 27 万+ Star，今天又添了 600 多。</p>
+<p>▸ 复杂任务收尾后，它自己会造出技能，用着用着再接着打磨</p>
+<p>▸ 能翻自己过去的对，跨会把之前聊过的东西捞回来</p>
+<p>▸ 会一点点攒起对你的了解</p>
+<p>▸ 对的地方有 Telegram、Discord、Slack、WhatsApp、Signal，外加命令行</p>
+<p>▸ 定时任务内置着，日报、备份、审计都能用自然语言来定</p>
+<p>▸ 本地、Docker、SSH 跑得动，Modal、Daytona 这类 serverless 环境也接得上</p>
+<p>不少 Agent 每开一段新对，就像重新认识你一回。把记忆和技能沉淀下来，才更像个能长期搭伙的助手。</p>
+<p>🔗 https://github.com/NousResearch/hermes-agent</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1631)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1631">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">15:46</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28199)" target="_blank">当你以为AI会把事情搞砸时……</a></div>
+  <div class="card-summary"><hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28199)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024">AI探索</a><a href="https://t.me/openclaw1024">Hermes/OpenClaw</a><a href="https://t.me/meiriyishu">优质资源</a><a href="https://t.me/chunse1024/8467">优质信息</a><a href="https://t.me/aigc1024/28199">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">15:46</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45782)" target="_blank">**俄罗斯将于 2027 年 1 月 1 日起执行 Telegram 和 YouTube 广告禁令**</a></div>
+  <div class="card-summary"><p>俄罗斯联邦反垄断局称，Telegram 和 YouTube 广告禁令的过渡期将于 2026 年 12 月 31 日结束，不再延长。自 2027 年 1 月 1 日起，在这两个平台投放广告将面临罚款。</p>
+<p>该局今年 3 月称，根据修订后的《广告法》，在访问受限的平台投放广告属违法行为，但决定暂缓罚款至年底。</p>
+<p><a href="https://www.kommersant.ru/doc/9184082">Коммерсантъ</a> | <a href="https://t.me/tginfo/4468">Telegram Info</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45782)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45782">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@yunying23</span>
+    <span class="time-tag">16:29</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/yunying23/13227)" target="_blank">IP经济，叶国富在访谈播客里讲的相当透彻。</a></div>
+  <div class="card-summary"><p>他提到了四个关键词：</p>
+<p>赛马机制、高频迭代、资本助推、羊群效应。</p>
+<p>用赛马机制降低风险，不赌单一IP，而是签约大量设计师，推出多个IP同时竞争。由市场选出表现最好的那个，公司再倾斜资源。这是腾讯孵化微信的方法，也是名创优品筛选IP的方法。</p>
+<p>做短视频的早期方法论，也是如此。</p>
+<p>用资本助推引爆声量，找顶流明星Lisa、王一博、时代少年团进行代言或“无意”的晒图。</p>
+<p>用资本购买注意力，让IP在最短时间内被最多人看见。</p>
+<p>紧接着通过隐藏款、限量款、联名款，制造稀缺性，煽动欲望。二级市场炒作，让这场大火烧的更烈一点。</p>
+<p>当明星、KOL、早期用户形成示范效应后，社交媒体会放大这种潮流。利用人性的从众心理，让市场完成从1到N的指数级增长。</p>
+<p>中年人生存报告 @dogdairy</p>
+<p>AI探索指南 @aigc1024</p>
+<p>沙雕日常图鉴 @moyu2023</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/yunying23/13227)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/yunying23/13227">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">17:24</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92965)" target="_blank">黄俄计划，正式说法是黄俄罗斯计划，是19世纪末沙皇尼古拉二世提出的远东领土扩张方案，本质是大俄罗斯沙文主义在东亚的落地。</a></div>
+  <div class="card-summary"><p>沙俄的目标，是在中国领土上划一条分界线：西起帕米尔高原的乔戈里峰，向东一直延伸到海参崴。</p>
+<p>这条线以北的大片区域，包括中国东北、外蒙古、新疆北部，全部吞并，纳入俄罗斯帝国。</p>
+<p>沙俄把这片土地命名为“黄俄罗斯”，名称里的“黄”，指当地世代居住的黄种人，沙俄想像吞并白俄罗斯、小俄罗斯（乌克兰）那样，把这片土地永久划入俄国版图。</p>
+<p>1900年庚子事变，沙俄抓住机会，出动十几万大军占领整个东北。</p>
+<p>俄军在占领期间制造了海兰泡惨案、江东六十四屯惨案，大规模屠杀、驱赶世代居住在此的中国百姓，想用血腥手段清空当地人口，方便永久占领。</p>
+<p>沙俄还逼迫清政府签订不平等条约，想要合法霸占东北。</p>
+<p>这个计划最终没能全部完成。</p>
+<p>首先，中国各地民众不断奋起抵抗；</p>
+<p>同时，英、美、日本等列强不愿意沙俄独自霸占东北这块富饶土地，联手进行牵制。</p>
+<p>1904年日俄战争爆发，沙俄战败，被迫从东北撤军。</p>
+<p>1917年罗曼诺夫王朝垮台，沙俄帝国灭亡，黄俄罗斯计划彻底破产。</p>
+<p>但，在此之前，沙俄已经通过一系列不平等条约，割走外东北、外西北一百多万平方公里的中国领土，给近代中国造成巨大的国土损失。</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92965)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92965">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@yunying23</span>
+    <span class="time-tag">17:40</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/yunying23/13228)" target="_blank">李美越不是第一次出现歪屁股的问了</a></div>
+  <div class="card-summary"><p>甲亢哥也是懂流量的</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/yunying23/13228)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/yunying23">出海赚美金</a><a href="https://t.me/meiriyishu">优质资源</a><a href="https://t.me/chunse1024/8467">优质信息</a><a href="https://t.me/inside1024">内幕消息</a><a href="https://t.me/yunying23/13228">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">17:43</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28201)" target="_blank">我最近才了解到的一个暴利生意，在抖音有大量账号在做（图一），主要是帮男性代做AI图片收取费用，一套几十到几百都有。</a></div>
+  <div class="card-summary"><p>给男的用AI生成自拍，他们不叫「写真」，而是叫「展示面」</p>
+<p>营销上和女性AI写真不同，卖方只用展示自己强悍的实力就行，出不出片是重中之重。但是卖男性展示面，这些博主都会提到形象的重要性，以及什么样的展示面是优秀的，优秀的展示面会吸引多少多少女生等等。</p>
+<p>让男性接受打扮自己这件事，目前还属于教育阶段，但利润肯定可观，不需要卖衣服、找场景、会拍摄，就能做一套自然干净的图片。</p>
+<p>突然想到我做的插件不就是干这个的么（图二），网页上找一张参考图，反推出来，上传自己的面部照片，自动生成三视图，再生成一整套图片。完全就是做这个生意的专属插件啊！</p>
+<p>后面我要针对展示面，给我的插件新增几个相关功能，让用户都能无痛出片。</p>
+<p>插件价格目前为39，主页简介链接购买。</p>
+<p>出海🚢 @xmg01</p>
+<p>AI第一生产力 @acgxmg</p>
+<p>优质壁纸图片 @likepicg</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28201)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28201">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">17:59</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92966)" target="_blank">男人不能发财发的太早，不然他很难守得住自己的财富。</a></div>
+  <div class="card-summary"><p>我们村里有一个男的，才30岁， 靠着在网上卖莆田鞋攒到了3000多万。</p>
+<p>一下子就成了暴发户，他在外面买了十几间商铺，全部建十几层出租，每年光收租金就可以过上土豪的生活了。</p>
+<p>结果有钱了，他就飘了，根本就控制不住自己。</p>
+<p>然后就是每月去澳门几次，短短一年时间就从暴发户到回到到解放前了。</p>
+<p>现在走搬回村里住老房子住了，车都没了。</p>
+<p>少年得志易翻船，大器晚成方为道。</p>
+<p>主要是太年轻了，没有经历过挫折。</p>
+<p>然后钱又来的太容易了，而且有了钱之后，那些狐朋狗友整天在诱惑他，他很难控制得住。</p>
+<p>如果他多经历一些事，多吃一些苦，他就知道珍惜钱，就不会大肆挥霍了。</p>
+<p>没有清贫过难成人。所以修德不够，驾驭不了财富。</p>
+<p>为什么说，一个男人在低谷的时期反弹力很重要，抗压力也会变强。</p>
+<p>大部分普通人三十五左右懂得社会规则。</p>
+<p>贵族家庭子女，二十几懂得社会运转，接受教育，环境，人脉，他们讲合作共赢，子女联姻。</p>
+<p>财富来的晚一点是好事。</p>
+<p>美女写真套图-每日更新 @beautyggg</p>
+<p>副业赚钱探索指南 @text1024</p>
+<p>星辰观察站 @web2star</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92966)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92966">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">18:04</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27724)" target="_blank">灵魂伴侣：最好的爱情，是彼此滋养，彼此成全</a></div>
+  <div class="card-summary"><p>一段比较喜欢的：</p>
+<p>如果一个男人知道，在他生命中，有一个欣赏他、喜欢他且爱着他的女人，那他的脊梁骨会比其他男人更挺更直。</p>
+<p>当一个女人能感受到，世界上有一个男人，无论自己什么样，都爱她、包容她、宠爱她时，这个女人就会变得很美，也会因此越来越善良、越来越有爱。</p>
+<p>男女之间的爱一定是相互的、彼此滋养的，但这样的情侣真的很少见，我们称之为灵魂伴侣。</p>
+<p>这段描绘的不是单方面的付出，而是一种被爱照亮后的生命状态。</p>
+<p>人在被真诚欣赏时，会更容易确认自己的价值；在被接纳和包容时，也会更愿意温柔地对待世界。</p>
+<p>但我们也要看清，真正的滋养不是一方无条件顺从，也不是另一方用宠爱换取依赖。</p>
+<p>它的前提是平等、尊重和双向回应。</p>
+<p>弗洛姆在《爱的艺术》中说，成熟的爱，是在保持自己完整性和独立性的条件下的结合。</p>
+<p>好的感情不是两个人互相吞噬，也不是一方把人生全部寄托在另一方身上，而是两个完整的人愿意彼此靠近、共同成长。</p>
+<p>你可以欣赏对方的能力，却不必把对方当成自己的全部；你可以享受被爱，却不能把被爱当成理所当然。</p>
+<p>钱钟书与杨绛的婚姻，常被后人看作灵魂相知的典范。</p>
+<p>他们在动荡岁月里相互扶持，也在各自的学术和文学道路上保持独立。</p>
+<p>杨绛先生说，夫妻该是终身的朋友。</p>
+<p>朋友之间最重要的，不只是甜蜜时的陪伴，还有困难时的理解、争执时的尊重，以及对彼此事业和人格的成全。</p>
+<p>真正的灵魂伴侣，未必是永远没有矛盾的人，而是在矛盾之后仍愿意沟通，在疲惫之后仍愿意承担，在看见对方缺点时仍能保留善意。</p>
+<p>周国平说，爱情是两个灵魂的相互吸引，而不是肉体的简单占有。</p>
+<p>灵魂的吸引，来自价值观的相近、精神世界的共鸣，也来自对彼此真实样子的接纳。</p>
+<p>一个人不必在对方面前永远完美，可以脆弱、笨拙、狼狈，也可以有缺点和情绪。</p>
+<p>但接纳不等于纵容，包容也不是无底线妥协。</p>
+<p>如果一方长期贬低、控制、伤害另一方，那就不是爱，而是以爱为名的消耗。</p>
+<p>很多人以为，灵魂伴侣是天生注定、一眼万年的人。</p>
+<p>其实，更深的默契往往是在长期相处中慢慢形成的。</p>
+<p>两个人要学会倾听，学会表达需求，学会在冲突中不翻旧账，也学会在对方犯错时区分“人”和“行为”。</p>
+<p>爱不是自动发生的，它需要时间、耐心和持续的行动。</p>
+<p>纪伯伦在《先知》中写道，爱虽然能让你靠近</p>
+<p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27724)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27724">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">18:26</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27726)" target="_blank">财富的规律是这样的：如果在二十年前你手上没有几套房，那就是赚不到钱。如果十年前你没有加入互联网的公司，你就是赚不到钱。如果几年前你没有用手机来赚钱，你就是赚不到钱。现在如果你还需要出门才能赚钱，那就是赚不到钱。</a></div>
+  <div class="card-summary"><p>外汇新闻 @xmggame</p>
+<p>独立开发 @world2048</p>
+<p>自媒体矩阵 @xmgtxt</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27726)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27726">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">19:36</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28204)" target="_blank">原来晾个衣服也能这么浪漫！😂</a></div>
+  <div class="card-summary"><p>太喜欢这种温暖的手绘动画质感了</p>
+<p>GPT-6.3 Astra + Higgsfield Kling 4.5 的动画表现力确实不错，而且Higgsfield目前提供全网最低的生成价格</p>
+<p>你不知道的内幕消息🅥 @inside1024</p>
+<p>互联网从业者充电站 @https1024</p>
+<p>你不知道的冷知识 @knowledge1024</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28204)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28204">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">19:49</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92967)" target="_blank">我反复讲，包括中国美国欧洲澳洲日本韩国，全世界大学校长有一套共同的KPI：</a></div>
+  <div class="card-summary"><ol>
+<li>
+<p>大学排名上升多少；</p>
+</li>
+<li>
+<p>经费上升多少；</p>
+</li>
+<li>
+<p>热门领域开设本硕博专业多少，录取上升多少；</p>
+</li>
+<li>
+<p>前沿领域能不能憋出重大成果和世界级大奖。</p>
+</li>
+</ol>
+<p>这是一个铁KPI，从清华到MIT到美国中国澳洲各种乱七八糟学校，都是这一套逻辑。</p>
+<p>文科开设这些专业的大前提，就是大学不能裁员。大学依然是终身制，并且不能停止招生，任何一所综合类大学必须维持大大小小三五十个本科专业和学院建制，才能维持住大学的整体排名。</p>
+<p>这套全球排名体系和tenure-track实际上从20世纪下半页开始直接绑架了全世界所有大学的运营方式。</p>
+<p>中年人生存报告 @dogdairy</p>
+<p>AI探索指南 @aigc1024</p>
+<p>沙雕日常图鉴 @moyu2023</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92967)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92967">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">21:39</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28208)" target="_blank">受够了 AI 生成的千篇一律的设计？这个开源 Skill 就是专门来治 AI 审美的！</a></div>
+  <div class="card-summary"><p>GitHub 上一个拿下 1.4K Stars 的项目 AntiAlgorithm，让 AI 主动避开最常见、最套路化的设计方案。</p>
+<p>做海报、Logo、UI、品牌命名甚至故事创作时，它会先识别最平庸的选择，再寻找更有创意的方向。</p>
+<p>还内置随机创意种子、设计去重、SVG 手工质感处理和排版检查，减少 AI 作品的模板味。</p>
+<p>https://github.com/mankidev/antialgorithm</p>
+<p>📢 每日 GitHub 开源项目：@github1024</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28208)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28208">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">21:50</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28209)" target="_blank">These Eastern fantasy arena battles are so much fun!</a></div>
+  <div class="card-summary"><p>Love the action choreography from GPT-6.3 Astra and Higgsfield Kling 4.5. Higgsfield</p>
+<p>offers the lowest price on the market.</p>
+<p>两性知识 @liangxing365</p>
+<p>成人小说推荐 @crxstj2023</p>
+<p>美好的小姐姐 @niceness1024</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28209)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28209">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@text1024</span>
+    <span class="time-tag">22:14</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/text1024/27727)" target="_blank">最真实的社会七大真相：当一个人进入社会，发现靠自己单打独斗根本就立不起来。社会上，能让你看到的都是表象。接触人多了，会发现人性是绚丽多彩的就像彩虹一样。领悟赚钱之道后，才知道自私是最大的财富之源。当认知提升到一定高度后，才发现所有的事物都是分等级的。专注于搞钱，再谈其他。发现人生的最高境界是大智若愚，放下执念活在当下，富人是最勤劳的，每天算计做局，劳心者治人，劳力者治于人。人之所以能成大事，都是激发了身体里被隐藏的野性与血性。</a></div>
+  <div class="card-summary"><p>每日吃瓜【人间观察实录】 @doubannew</p>
+<p>Personal Agent @openclaw1024</p>
+<p>优质「资源」收藏夹 @meiriyishu</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/text1024/27727)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/text1024/27727">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@inside1024</span>
+    <span class="time-tag">22:16</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/inside1024/92971)" target="_blank">#内幕消息</a></div>
+  <div class="card-summary"><p>西安美术培训机构，卖方案偷流量，私欲含泪 500 万！</p>
+<p>群响私教课的案例，有意思，告诉我一个趋势，B2B to B 是一个非常重要的方向，赚取利润的方向。</p>
+<p>一、</p>
+<p>这对宝宝是西安的一对发小，</p>
+<p>自己是陕西的美术学院毕业的学生，美术教育原先做机构培训的，</p>
+<p>但是后来发现，自己如何做培训机构这一套方法论，干了 500 万，净利率很高，10 个人不到的小团队啊。</p>
+<p>这也是超级个体户啊。</p>
+<p>就一句话，割客户，不如割同行，自己做的牛逼，就应该直接卖自己的解决方案！！！！</p>
+<p>二、</p>
+<p>产品线到底是什么？</p>
+<p>自己的解决方案，是可以用来卖，不仅 to C 也 to B，于是就变成了两个业务线。</p>
+<p>一条线是 to C 会员，卖课和更新，1999 元；</p>
+<p>一条线是师训，2899 元，2 天线下课，回放 + 直播；</p>
+<p>一条线是课程加盟，34800 元，一揽子计划，全部卖给想学的。</p>
+<p>线下美育机构也是，也是一个超级超级超级多，但是长尾化、毛细血管存在般的个体户人群啊啊啊啊啊！！！！！！</p>
+<p>他们在十八线城市自己干，自己开班，需要体系化的内容和服务，用来抄作业。</p>
+<p>简单来说就是卖项目。</p>
+<p>三、</p>
+<p>to B 私欲香在哪里，他们的私欲量才 4 万个，公司 20 个，私欲 8 个，没有任何 IP 居然都可以转化？？？</p>
+<p>一个月新增 1500 个，在小红书和抖音偷流量，都是 to B 的流量，于是客单价会更高。</p>
+<p>给他的建议就只有一个，做一个自己的真人 IP，然后多发朋友圈，疯狂发票圈，疯狂收割。</p>
+<p>四、</p>
+<p>这个案例给我的启发是啥呢。</p>
+<p>第一，卖 to C 的同时要考虑 to B，自己项目做得好，可以卖项目的方法论。</p>
+<p>第二，原来全国各地有这么多十八线城市，原来有这么多各行各业的小卡拉米，这些小卡拉米赚钱不多。</p>
+<p>第三，创业最佳体位：个体户做不了，大公司看不上，他们自己开发了 App，用 App 承载解决方案卖给比自己小的小地方的宝宝。</p>
+<p>以上。</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/inside1024/92971)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/inside1024/92971">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">22:24</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1632)" target="_blank">本周 GitHub 上涨星最猛的 AI 仓库，前十都在这了⬇️：</a></div>
+  <div class="card-summary"><ol>
+<li>Orca（本周 +19,479 🌟）</li>
+</ol>
+<p>一个入口统一调度 Claude Code、Grok、Codex 等编程 Agent，自动拆解任务、并行开发，手机和电脑都能远程指挥。</p>
+<p>https://github.com/stablyai/orca</p>
+<ol start="2">
+<li>dsh-Go（+12,530 🌟）</li>
+</ol>
+<p>把 DeepSeek Harness 装进手机，既能在手机端运行 Agent，也能远程操控电脑上的开发任务，出门照样 Vibe Coding。</p>
+<p>https://github.com/ccch1mneyyy/dsh-Go</p>
+<ol start="3">
+<li>Sculta（+11,142 🌟）</li>
+</ol>
+<p>仅约 1.7MB 的纯 Rust 3D 建模引擎，专为 AI Agent 打造，支持 CLI 和 MCP，无需启动庞大的 Blender 就能完成建模任务。</p>
+<p>https://github.com/wrong-nebula/sculta</p>
+<ol start="4">
+<li>Claude-BugHunter（+9,864 🌟）</li>
+</ol>
+<p>专为 Claude Code 打造的安全测试技能包，集成 85 个 Skills、16 条命令和 681 种已公开漏洞报告模式，辅助授权安全审计。</p>
+<p>https://github.com/elementalsouls/Claude-BugHunter</p>
+<ol start="5">
+<li>FreeHand（ +7,602 🌟）</li>
+</ol>
+<p>微软开源的极简 Agent 框架，只保留一个 Bash 工具、约 200 词的提示词和上下文管理，把任务执行交给模型自主决策。</p>
+<p>https://github.com/microsoft/FreeHand</p>
+<ol start="6">
+<li>REA（+6,996 🌟）</li>
+</ol>
+<p>给 AI 编程助手装上逆向分析能力，辅助理解 App、游戏、网站的功能设计、软件架构和底层运行逻辑。</p>
+<ol start="7">
+<li>Ponytail（+6,229 🌟）</li>
+</ol>
+<p>专治 AI 编程过度设计、疯狂堆代码的毛病。让 Agent 像资深工程师一样思考，能复用就复用，能少写就少写。</p>
+<ol start="8">
+<li>Game-Anything（+6,104 🌟）</li>
+</ol>
+<p>把枯燥的知识点、学习资料变成真正可以游玩的互动游戏，直接通过游戏掌握知识。</p>
+<ol start="9">
+<li>HyperFrames（+5,454 🌟）</li>
+</ol>
+<p>HeyGen 开源的 AI 视频制作工具，让 Claude Code、Codex 通过编写 HTML 制作动画、营销视频，并直接渲染成 MP4。</p>
+<ol start="10">
+<li>ECC（+4</li>
+</ol>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1632)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1632">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">22:24</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1634)" target="_blank">,713 🌟）</a></div>
+  <div class="card-summary"><p>一整套 Agent 能力增强系统，集成 Skills、长期记忆、行为规则、安全机制和开发工作流，支持 Claude Code、Codex、Cursor 等工具。</p>
+<p>搞 AI 编程、视频创作和 Agent 自动化的兄弟，建议先收藏，里面不少项目都能直接用到自己的工作流里！🔖</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1634)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1634">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">22:37</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1635)" target="_blank">有人把 Notion、Obsidian、Office、记账软件和 AI 助手，直接塞进了一个开源项目！</a></div>
+  <div class="card-summary"><p>这个项目叫 Nowen Note（弄文笔记），支持 Markdown、富文本、Word、Excel、PPT、思维导图，还能管理任务、日记、财务和个人资产。</p>
+<p>最狠的是，内置 AI 知识库问答和 MCP Server，能直接连接 Claude Code、Cursor，让 AI 帮你管理笔记和任务！</p>
+<p>支持 Windows、macOS、Linux、Android，还能通过 Docker 部署到飞牛、绿联 NAS，离线可用，数据自己掌控。</p>
+<p>想搭建私人知识库、摆脱一堆订阅软件的，建议收藏！</p>
+<p>https://github.com/cropflre/nowen-note</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1635)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1635">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@aigc1024</span>
+    <span class="time-tag">22:38</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/aigc1024/28210)" target="_blank">发布不到 12 小时就冒出十个 “OpenSkydive”，真挺能代表现在的 AI 圈的。</a></div>
+  <div class="card-summary"><p>OpenAI 花了一年，把原生音视频流式模型和实时推理栈打通，就是为了干掉回合制的截屏操作循环。结果一夜之间，一群人拿语音转文字、截屏轮询再套个悬浮球，就敢叫开源版 Skydive。</p>
+<p>抄了个 UI 外壳，却在真正的技术趋势上往反方向狂奔，纯属东施效颦。</p>
+<p>行业里真的该停停这股见什么都要加个 “Open” 的风潮了。先专心把一项技术搞明白再开始模仿，行吗？</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/aigc1024/28210)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/aigc1024/28210">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">22:40</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45791)" target="_blank">**首批美国组装 Mac mini 开始发货**</a></div>
+  <div class="card-summary"><p>苹果宣布，在其得克萨斯州休斯敦工厂完成组装的首批 Mac mini 已开始发货，将于下周起陆续送达用户。此次发货机型为搭载 M6 与 M5 Pro 芯片的新款 Mac mini。</p>
+<p>苹果今年早些时候公布该机型在美组装计划，零部件来自全球，最终组装在休斯敦工厂完成。中国和越南的生产仍在进行，苹果未披露休斯敦工厂产量占比。该工厂同时为苹果数据中心生产用于 Apple Intelligence 的 AI 服务器。</p>
+<p><a href="https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/">9to5Mac</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45791)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45791">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">22:57</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1636)" target="_blank">博导十年攒下的科研经验、顶会投稿和审稿门道，被 Supervisor-Skills 硬生生“炼”成了一整套现成的 AI Skills——博导压箱底的经验，谁不想伸手就取？</a></div>
+  <div class="card-summary"><p>从攒 Idea、深挖文献、动手写论文、润色打磨、画科研图，一路到投出去之前的自审、Rebuttal，科研这条路上的环节差不多从头到尾都罩住了。</p>
+<p>SIGMOD、VLDB、ICML、NeurIPS 这些顶会上揉出来的方法论，如今 Claude Code、Codex 伸手就能取。</p>
+<p>https://github.com/HKUSTDial/Supervisor-Skills</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1636)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1636">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@openclaw1024</span>
+    <span class="time-tag">23:08</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/openclaw1024/1637)" target="_blank">让 AI 替你干活没问，但你得清楚它到底动了哪些东西。</a></div>
+  <div class="card-summary"><p>OpenWorker 是吴恩达账号下的桌面 AI 助手项目，用来做调研、写作、审代码，以及跨工具处理日常任务。GitHub</p>
+<p>2.3 万+ Star</p>
+<p>1️⃣ 笔记、文件、调研材料到它手里，能整理成简报、文档、表格和报告</p>
+<p>1️⃣ 连 GitHub、Slack、邮件、日历这些工具都行，还能经 MCP 再加工具</p>
+<p>1️⃣ 在 Slack 里</p>
+<p>1️⃣ 晨间简报、周报这类重复活，可以定时去做</p>
+<p>1️⃣ 模型既能走云端 API，也能用 Ollama 跑本地模型</p>
+<p>1️⃣ 操作默认要审批，每次工具调用都记下谁批的；危险操作始终得有人确认</p>
+<p>Agent 越能干，权限就越敏感。OpenWorker 把审批和审计搁在设计的核心位置，这个取舍我觉得是对的。</p>
+<p>直达https://github.com/andrewyng/openworker</p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/openclaw1024/1637)" target="_blank">查看原文</a><div class="channel-links"><a href="https://t.me/openclaw1024/1637">查看原文</a></div></div>
+</div>
+<div class="card">
+  <div class="card-meta">
+    <span class="channel-tag">@zaihuapd</span>
+    <span class="time-tag">23:39</span>
+  </div>
+  <div class="card-title"><a href="https://t.me/zaihuapd/45792)" target="_blank">**Epic Games 首席运营官称 AI 数月就能做出《GTA 6》级游戏，遭玩家批评**</a></div>
+  <div class="card-summary"><p>Epic Games 首席运营官 Daniel Vogel 在 X 上称，《GTA 6》的各项内容 AI 都能做到：2 月或 3 月开工，几个月后完成，再花几个月"打磨乐趣"，前提是有足够多的 AI 智能体和算力。他还说，Astra 6.3 大幅降低了 3D 内容制作的门槛，美术不必再手工建模。</p>
+<p>这番言论随即招致批评。反对者担心，企业会要求美术在同样的工时内产出更多素材，最终做出粗制滥造的"AI 游戏"。</p>
+<p><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware">Tom's Hardware</a></p>
+<hr /></div>
+  <div class="card-footer"><a class="source-link" href="https://t.me/zaihuapd/45792)" target="_blank">查看原文</a><div class="channel-links"><a href="http://t.me/zaihuanews">科技圈</a><a href="https://t.me/zaihuachat">茶馆</a><a href="http://t.me/ZaiHuabot">投稿</a><a href="https://t.me/zaihuapd/45792">查看原文</a></div></div>
+</div></div>
+
+    <div class="footer">TG 频道日报 · 自动生成</div>
+</div>
+
+</body>
+</html>
