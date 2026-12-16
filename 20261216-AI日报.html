@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>🤖 AI 日报</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #060814;
+    color: #e8eaf0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+}
+
+a { color: #9ecca0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-wrap {
+    width: 100%;
+    max-width: 860px;
+    padding: 48px 40px 80px;
+}
+
+.hero {
+    padding-bottom: 36px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hero-vol { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #30d498; margin-bottom: 10px; }
+.hero-title { font-size: 38px; font-weight: 800; line-height: 1.15; color: #fff; margin-bottom: 10px; }
+.hero-date { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; }
+.hero-stats { display: flex; gap: 28px; }
+.stat-item { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; color: #fff; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section { margin-bottom: 40px; }
+.section-head {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-num { font-size: 28px; font-weight: 800; color: #30d498; line-height: 1; }
+.section-title { font-size: 18px; font-weight: 700; color: #fff; }
+.section-count {
+    margin-left: auto; font-size: 12px; font-weight: 600; color: #6ea0ff;
+    background: rgba(110,160,255,0.12); padding: 2px 10px; border-radius: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 10px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.card:hover { border-color: rgba(48,212,152,0.25); background: rgba(48,212,152,0.03); }
+
+.card-title {
+    font-size: 15px; font-weight: 700; color: #fff;
+    margin-bottom: 8px; line-height: 1.5;
+}
+.card-title a { color: inherit; }
+.card-title a:hover { color: #30d498; text-decoration: none; }
+
+.card-summary {
+    font-size: 14px; color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+}
+.card-summary p { margin-bottom: 6px; }
+.card-summary p:last-child { margin-bottom: 0; }
+
+.card-meta { margin-top: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.source-tag {
+    font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.06); padding: 2px 8px; border-radius: 4px;
+    white-space: nowrap;
+}
+.source-text { font-size: 11px; color: rgba(255,255,255,0.3); }
+
+pre { background: rgba(0,0,0,0.4); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 13px; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 0.88em; }
+p code { background: rgba(48,212,152,0.1); color: #7ed8a6; padding: 1px 6px; border-radius: 4px; }
+
+.footer {
+    text-align: center; font-size: 12px; color: rgba(255,255,255,0.2);
+    padding: 30px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-wrap { padding: 28px 20px 60px; }
+    .hero-title { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<div class="main-wrap">
+    <div class="hero">
+        <div class="hero-vol">VOL.20261216</div>
+        <h1 class="hero-title">🤖 AI 日报</h1>
+        <div class="hero-date">2026年12月16日 · 星期三 · 5 个板块 · 22 条内容</div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">22</span><span class="stat-label">条内容</span></div>
+            <div class="stat-item"><span class="stat-num">5</span><span class="stat-label">个板块</span></div>
+        </div>
+    </div>
+
+    <div class="section"><div class="section-head"><span class="section-num">01</span><span class="section-title">⚡ 精选快讯</span><span class="section-count">10 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" target="_blank">Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">TechCrunch</span><span class="source-text">AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/ChatGPT/status/2132955232338424057" target="_blank">ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">ChatGPT (@ChatGPT)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/PixVerse/status/2132648926906097676" target="_blank">PixVerse V7 正式上线</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">PixVerse (@PixVerse)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank">Anthropic Economic Index 报告：AI 高暴露行业生产率增长加速但失业与薪资未见变化</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Research（发表成果 · 网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" target="_blank">Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Newsroom（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://metr.org/blog/2026-12-15-monitorability/" target="_blank">METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">METR</span><span class="source-text">Research（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://claude.com/blog/claude-science-easier-to-use-and-share" target="_blank">Claude Science 并入 Claude 网页和桌面端</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Claude</span><span class="source-text">Blog（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank">OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">OpenAI 官网动态</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with" target="_blank">斯坦福 HAI 专家提出 AI 网络安全政策需面对的五个问题</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Stanford HAI News（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026" target="_blank">Anthropic 经济指数 2026 年 12 月数据发布：Claude 使用向更广任务扩散</a></div>
+  <div class="card-summary"></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Research（发表成果 · 网页）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">02</span><span class="section-title">模型发布/更新</span><span class="section-count">3 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank">Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作</a></div>
+  <div class="card-summary"><p>Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。</p></div>
+  <div class="card-meta"><span class="source-tag">Google Blog</span><span class="source-text">AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" target="_blank">Google DeepMind 发布 Gemini Decision 2 决策模型</a></div>
+  <div class="card-summary"><p>Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。</p></div>
+  <div class="card-meta"><span class="source-tag">Google DeepMind</span><span class="source-text">Blog（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/" target="_blank">NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型</a></div>
+  <div class="card-summary"><p>NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。该模型在 Decision Index 上单卡中位延迟约 18 ms，为 5B–10B 参数模型中最快，并支持 fast 与 accurate 两种模式。</p></div>
+  <div class="card-meta"><span class="source-tag">NVIDIA Technical Blog</span><span class="source-text">Agentic AI / Generative AI</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">03</span><span class="section-title">产品发布/更新</span><span class="section-count">3 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/WorkBuddy_AI/status/2132880959481803040" target="_blank">WorkBuddy 现已支持体验 GPT-6.3 Astra</a></div>
+  <div class="card-summary"><p>WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Tencent WorkBuddy (@WorkBuddy_AI)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/" target="_blank">OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍</a></div>
+  <div class="card-summary"><p>OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。</p></div>
+  <div class="card-meta"><span class="source-tag">Latent Space（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://sakana.ai/sakana-code-release/" target="_blank">Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型</a></div>
+  <div class="card-summary"><p>Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。</p></div>
+  <div class="card-meta"><span class="source-tag">Sakana AI</span><span class="source-text">Blog（网页）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">04</span><span class="section-title">行业动态</span><span class="section-count">4 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" target="_blank">Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003</a></div>
+  <div class="card-summary"><p>Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。</p></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">Newsroom（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank">Nvidia 据报道暂停向中国出口部分 AI 芯片</a></div>
+  <div class="card-summary"><p>据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。</p></div>
+  <div class="card-meta"><span class="source-tag">TechCrunch</span><span class="source-text">AI（RSS）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw" target="_blank">千问随 Apple 智能在中国正式上线，用户可经 Siri 调用</a></div>
+  <div class="card-summary"><p>12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。</p></div>
+  <div class="card-meta"><span class="source-tag">公众号</span><span class="source-text">千问APP（阿里）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/" target="_blank">开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭</a></div>
+  <div class="card-summary"><p>软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。</p></div>
+  <div class="card-meta"><span class="source-tag">The Decoder</span><span class="source-text">AI News（RSS）</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">05</span><span class="section-title">论文研究</span><span class="section-count">2 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://www.anthropic.com/institute/scaling-agents" target="_blank">Anthropic 发布智能体团队规模化研究报告</a></div>
+  <div class="card-summary"><p>Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。</p></div>
+  <div class="card-meta"><span class="source-tag">Anthropic</span><span class="source-text">The Institute（旗舰研究长文 · 网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank">OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行</a></div>
+  <div class="card-summary"><p>OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。</p></div>
+  <div class="card-meta"><span class="source-tag">OpenAI 官网动态</span></div>
+</div></div>
+
+    <div class="footer">AI 日报 · 自动生成</div>
+</div>
+
+</body>
+</html>
