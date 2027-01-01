@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>🤖 AI 日报</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #060814;
+    color: #e8eaf0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex; justify-content: center;
+}
+
+a { color: #9ecca0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-wrap {
+    width: 100%;
+    max-width: 860px;
+    padding: 48px 40px 80px;
+}
+
+.hero {
+    padding-bottom: 36px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hero-vol { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; color: #30d498; margin-bottom: 10px; }
+.hero-title { font-size: 38px; font-weight: 800; line-height: 1.15; color: #fff; margin-bottom: 10px; }
+.hero-date { font-size: 13px; color: rgba(255,255,255,0.4); margin-bottom: 16px; }
+.hero-stats { display: flex; gap: 28px; }
+.stat-item { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; color: #fff; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section { margin-bottom: 40px; }
+.section-head {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.section-num { font-size: 28px; font-weight: 800; color: #30d498; line-height: 1; }
+.section-title { font-size: 18px; font-weight: 700; color: #fff; }
+.section-count {
+    margin-left: auto; font-size: 12px; font-weight: 600; color: #6ea0ff;
+    background: rgba(110,160,255,0.12); padding: 2px 10px; border-radius: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 10px; padding: 16px 20px; margin-bottom: 10px;
+    transition: border-color 0.2s, background 0.2s;
+}
+.card:hover { border-color: rgba(48,212,152,0.25); background: rgba(48,212,152,0.03); }
+
+.card-title {
+    font-size: 15px; font-weight: 700; color: #fff;
+    margin-bottom: 8px; line-height: 1.5;
+}
+.card-title a { color: inherit; }
+.card-title a:hover { color: #30d498; text-decoration: none; }
+
+.card-summary {
+    font-size: 14px; color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+}
+.card-summary p { margin-bottom: 6px; }
+.card-summary p:last-child { margin-bottom: 0; }
+
+.card-meta { margin-top: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.source-tag {
+    font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.45);
+    background: rgba(255,255,255,0.06); padding: 2px 8px; border-radius: 4px;
+    white-space: nowrap;
+}
+.source-text { font-size: 11px; color: rgba(255,255,255,0.3); }
+
+pre { background: rgba(0,0,0,0.4); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: 13px; }
+code { font-family: "SF Mono", Consolas, monospace; font-size: 0.88em; }
+p code { background: rgba(48,212,152,0.1); color: #7ed8a6; padding: 1px 6px; border-radius: 4px; }
+
+.footer {
+    text-align: center; font-size: 12px; color: rgba(255,255,255,0.2);
+    padding: 30px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .main-wrap { padding: 28px 20px 60px; }
+    .hero-title { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+
+<div class="main-wrap">
+    <div class="hero">
+        <div class="hero-vol">VOL.20270101</div>
+        <h1 class="hero-title">🤖 AI 日报</h1>
+        <div class="hero-date">2027年01月01日 · 星期五 · 4 个板块 · 8 条内容</div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">条内容</span></div>
+            <div class="stat-item"><span class="stat-num">4</span><span class="stat-label">个板块</span></div>
+        </div>
+    </div>
+
+    <div class="section"><div class="section-head"><span class="section-num">01</span><span class="section-title">模型发布/更新</span><span class="section-count">4 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://spacexsi.com/news/grok-5" target="_blank">xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作</a></div>
+  <div class="card-summary"><p>xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。</p></div>
+  <div class="card-meta"><span class="source-tag">xAI</span><span class="source-text">News（网页）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA" target="_blank">千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款</a></div>
+  <div class="card-summary"><p>通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。</p></div>
+  <div class="card-meta"><span class="source-tag">公众号</span><span class="source-text">通义实验室（千问）</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/ArtificialAnlys/status/2138740972381184323" target="_blank">Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当</a></div>
+  <div class="card-summary"><p>Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Artificial Analysis (@ArtificialAnlys)</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF" target="_blank">蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话</a></div>
+  <div class="card-summary"><p>蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。</p></div>
+  <div class="card-meta"><span class="source-tag">蚂蚁 inclusionAI</span><span class="source-text">HuggingFace 新模型</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">02</span><span class="section-title">产品发布/更新</span><span class="section-count">1 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/adocomplete/status/2138726896280191485" target="_blank">Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具</a></div>
+  <div class="card-summary"><p>Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">03</span><span class="section-title">行业动态</span><span class="section-count">2 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://www.ithome.com/1/050/634.htm" target="_blank">《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5</a></div>
+  <div class="card-summary"><p>《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。</p></div>
+  <div class="card-meta"><span class="source-tag">IT之家·人工智能</span></div>
+</div>
+<div class="card">
+  <div class="card-title"><a href="https://x.com/thsottiaux/status/2138705110570336332" target="_blank">OpenAI 回应 Codex 关闭分析后仍上传 Git diff</a></div>
+  <div class="card-summary"><p>OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。</p></div>
+  <div class="card-meta"><span class="source-tag">X</span><span class="source-text">Tibo (@thsottiaux)</span></div>
+</div></div><div class="section"><div class="section-head"><span class="section-num">04</span><span class="section-title">技巧与观点</span><span class="section-count">1 条</span></div>
+<div class="card">
+  <div class="card-title"><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank">TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生</a></div>
+  <div class="card-summary"><p>据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。</p></div>
+  <div class="card-meta"><span class="source-tag">TechCrunch</span><span class="source-text">AI（RSS）</span></div>
+</div></div>
+
+    <div class="footer">AI 日报 · 自动生成</div>
+</div>
+
+</body>
+</html>
